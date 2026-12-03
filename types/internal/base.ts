@@ -82,7 +82,8 @@ export type Unit =
       condition?: string;
     };
 
-export type ReprintedAs = string | { uid: string; tag?: string; edition?: string };
+export type ReprintTag = 'item' | 'variantrule' | 'boon' | 'feat' | 'hazard';
+export type ReprintedAs = string | { uid: string; tag?: ReprintTag; edition?: string };
 
 // util.json#/$defs/prerequisite
 export interface Prerequisite {
