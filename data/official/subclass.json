@@ -1693,6 +1693,7 @@
   "source": "WoW",
   "className": "Rogue",
   "classSource": "WoW",
+  "page": 56,
   "_copy": {
    "name": "Assassin",
    "source": "XPHB",
@@ -1813,6 +1814,7 @@
   "source": "WoW",
   "className": "Warrior",
   "classSource": "WoW",
+  "page": 67,
   "_copy": {
    "name": "Battle Master",
    "source": "XPHB",
@@ -2012,6 +2014,7 @@
   "source": "WoW",
   "className": "Hunter",
   "classSource": "WoW",
+  "page": 35,
   "_copy": {
    "name": "Beast Master",
    "source": "XPHB",
@@ -2304,6 +2307,7 @@
   "source": "WoW",
   "className": "Warrior",
   "classSource": "WoW",
+  "page": 67,
   "_copy": {
    "name": "Champion",
    "source": "XPHB",
@@ -2911,6 +2915,7 @@
   "source": "WoW",
   "className": "Druid",
   "classSource": "WoW",
+  "page": 25,
   "_copy": {
    "name": "Circle of the Land",
    "source": "XPHB",
@@ -3076,6 +3081,7 @@
   "source": "WoW",
   "className": "Druid",
   "classSource": "WoW",
+  "page": 25,
   "_copy": {
    "name": "Circle of the Moon",
    "source": "XPHB",
@@ -3220,6 +3226,7 @@
   "source": "WoW",
   "className": "Druid",
   "classSource": "WoW",
+  "page": 23,
   "_copy": {
    "name": "Circle of the Stars",
    "source": "XPHB",
@@ -4190,6 +4197,7 @@
   "source": "WoW",
   "className": "Demon Hunter",
   "classSource": "WoW",
+  "page": 18,
   "edition": "one",
   "additionalSpells": [
    {
@@ -4347,6 +4355,7 @@
   "source": "WoW",
   "className": "Cleric",
   "classSource": "XPHB",
+  "page": 53,
   "edition": "one",
   "additionalSpells": [
    {
@@ -4857,6 +4866,7 @@
   "source": "WoW",
   "className": "Evoker",
   "classSource": "WoW",
+  "page": 29,
   "_copy": {
    "name": "Draconic Sorcery",
    "source": "XPHB",
@@ -5817,6 +5827,7 @@
   "source": "WoW",
   "className": "Mage",
   "classSource": "WoW",
+  "page": 39,
   "_copy": {
    "name": "Evoker",
    "source": "XPHB",
@@ -6006,6 +6017,7 @@
   "source": "WoW",
   "className": "Warlock",
   "classSource": "WoW",
+  "page": 64,
   "_copy": {
    "name": "Fiend Patron",
    "source": "XPHB",
@@ -6441,6 +6453,7 @@
   "source": "WoW",
   "className": "Warlock",
   "classSource": "WoW",
+  "page": 63,
   "_copy": {
    "name": "Great Old One Patron",
    "source": "XPHB",
@@ -6639,6 +6652,7 @@
   "source": "WoW",
   "className": "Hunter",
   "classSource": "WoW",
+  "page": 36,
   "_copy": {
    "name": "Hunter",
    "source": "XPHB",
@@ -7060,6 +7074,7 @@
   "source": "WoW",
   "className": "Priest",
   "classSource": "WoW",
+  "page": 51,
   "_copy": {
    "name": "Life Domain",
    "source": "XPHB",
@@ -7728,6 +7743,7 @@
   "source": "WoW",
   "className": "Paladin",
   "classSource": "WoW",
+  "page": 48,
   "_copy": {
    "name": "Oath of Devotion",
    "source": "XPHB",
@@ -8155,6 +8171,7 @@
   "source": "WoW",
   "className": "Death Knight",
   "classSource": "WoW",
+  "page": 12,
   "edition": "one",
   "additionalSpells": [
    {
@@ -8266,6 +8283,7 @@
   "source": "WoW",
   "className": "Paladin",
   "classSource": "XPHB",
+  "page": 48,
   "edition": "one",
   "additionalSpells": [
    {
@@ -8489,6 +8507,7 @@
   "source": "WoW",
   "className": "Paladin",
   "classSource": "WoW",
+  "page": 48,
   "_copy": {
    "name": "Oath of Vengeance",
    "source": "XPHB",
@@ -9016,6 +9035,7 @@
   "source": "WoW",
   "className": "Shaman",
   "classSource": "WoW",
+  "page": 67,
   "_copy": {
    "name": "Path of the Berserker",
    "source": "XPHB",
@@ -9047,6 +9067,7 @@
   "source": "WoW",
   "className": "Barbarian",
   "classSource": "XPHB",
+  "page": 60,
   "edition": "one",
   "additionalSpells": [
    {
@@ -9164,6 +9185,7 @@
   "source": "WoW",
   "className": "Barbarian",
   "classSource": "XPHB",
+  "page": 61,
   "edition": "one",
   "additionalSpells": [
    {
@@ -9359,6 +9381,7 @@
   "source": "WoW",
   "className": "Shaman",
   "classSource": "WoW",
+  "page": 60,
   "_copy": {
    "name": "Path of the World Tree",
    "source": "XPHB",
@@ -10556,6 +10579,7 @@
   "source": "WoW",
   "className": "Cleric",
   "classSource": "XPHB",
+  "page": 53,
   "edition": "one",
   "additionalSpells": [
    {
@@ -10852,6 +10876,7 @@
   "source": "WoW",
   "className": "Rogue",
   "classSource": "WoW",
+  "page": 57,
   "_copy": {
    "name": "Soulknife",
    "source": "XPHB",
@@ -11250,6 +11275,7 @@
   "source": "WoW",
   "className": "Rogue",
   "classSource": "XPHB",
+  "page": 57,
   "edition": "one",
   "subclassFeatures": [
    "Swashbuckler|Rogue|XPHB|Swashbuckler|WoW|3",
@@ -12754,6 +12780,7 @@
   "source": "WoW",
   "className": "Priest",
   "classSource": "WoW",
+  "page": 47,
   "_copy": {
    "name": "War Domain",
    "source": "XPHB",
@@ -12861,6 +12888,7 @@
   "source": "WoW",
   "className": "Monk",
   "classSource": "WoW",
+  "page": 43,
   "_copy": {
    "name": "Warrior of Mercy",
    "source": "XPHB",
@@ -12908,6 +12936,7 @@
   "source": "WoW",
   "className": "Monk",
   "classSource": "XPHB",
+  "page": 44,
   "edition": "one",
   "subclassFeatures": [
    "Warrior of Mystic Brews|Monk|XPHB|Mystic Brews|WoW|3",
@@ -13292,6 +13321,7 @@
   "source": "WoW",
   "className": "Monk",
   "classSource": "WoW",
+  "page": 43,
   "_copy": {
    "name": "Warrior of the Open Hand",
    "source": "XPHB",

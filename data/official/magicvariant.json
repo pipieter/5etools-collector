@@ -4408,6 +4408,9 @@
    "page": 263,
    "srd52": true,
    "basicRules2024": true,
+   "resist": [
+    "fire"
+   ],
    "rarity": "very rare",
    "reqAttune": true,
    "entries": [
@@ -5370,6 +5373,9 @@
    "namePrefix": "Mind Carapace ",
    "source": "VGM",
    "page": 81,
+   "conditionImmune": [
+    "frightened"
+   ],
    "rarity": "uncommon",
    "reqAttune": "by a specific individual",
    "entries": [

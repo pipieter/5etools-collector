@@ -3869,6 +3869,9 @@
   "conditionInflict": [
    "incapacitated"
   ],
+  "savingThrow": [
+   "charisma"
+  ],
   "miscTags": [
    "AAD"
   ]
@@ -6716,6 +6719,10 @@
     ]
    }
   ],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [
    "charisma"
   ],
@@ -9279,11 +9286,7 @@
   },
   "duration": [
    {
-    "type": "timed",
-    "duration": {
-     "type": "minute",
-     "amount": 1
-    }
+    "type": "instant"
    }
   ],
   "meta": {
@@ -11316,6 +11319,21 @@
      "The creature begins to bleed uncontrollably. The creature has disadvantage on Constitution checks and Constitution saving throws. In addition, whenever the creature takes damage, it is {@condition stunned} until the end of its next turn."
     ]
    }
+  ],
+  "damageVulnerable": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
   ],
   "conditionInflict": [
    "blinded",
@@ -13815,6 +13833,9 @@
    "This spell creates a sphere centered on a point you choose within range. The sphere can have a radius of up to 40 feet. The area within this sphere is filled with magical darkness and crushing gravitational force.",
    "For the duration, the spell's area is {@quickref difficult terrain||3}. A creature with {@sense darkvision} can't see through the magical darkness, and nonmagical light can't illuminate it. No sound can be created within or pass through the area. Any creature or object entirely inside the sphere is immune to thunder damage, and creatures are {@condition deafened} while entirely inside it. Casting a spell that includes a verbal component is impossible there.",
    "Any creature that enters the spell's area for the first time on a turn or starts its turn there must make a Constitution saving throw. The creature takes {@damage 8d10} force damage on a failed save, or half as much damage on a successful one. A creature reduced to 0 hit points by this damage is disintegrated. A disintegrated creature and everything it is wearing and carrying, except magic items, are reduced to a pile of fine gray dust."
+  ],
+  "damageImmune": [
+   "thunder"
   ],
   "damageInflict": [
    "force"
@@ -17680,10 +17701,7 @@
    }
   ],
   "range": {
-   "type": "point",
-   "distance": {
-    "type": "self"
-   }
+   "type": "special"
   },
   "components": {
    "v": true,
@@ -18972,6 +18990,13 @@
      "The number of spheres increases by 1 for every spell slot level above 6."
     ]
    }
+  ],
+  "damageResist": [
+   "acid",
+   "cold",
+   "fire",
+   "lightning",
+   "thunder"
   ],
   "damageInflict": [
    "acid",
@@ -20339,7 +20364,8 @@
     "type": "timed",
     "duration": {
      "type": "hour",
-     "amount": 8
+     "amount": 8,
+     "upTo": true
     }
    }
   ],
@@ -23072,6 +23098,13 @@
    },
    "As a bonus action on subsequent turns, you can move the field to another creature within 60 feet of the field."
   ],
+  "damageResist": [
+   "acid",
+   "cold",
+   "fire",
+   "lightning",
+   "poison"
+  ],
   "miscTags": [
    "UBA"
   ]
@@ -25230,6 +25263,11 @@
      "You can target one additional creature for each spell slot level above 3."
     ]
    }
+  ],
+  "damageResist": [
+   "bludgeoning",
+   "piercing",
+   "slashing"
   ],
   "conditionImmune": [
    "prone"
@@ -28158,6 +28196,10 @@
    "radiant",
    "thunder"
   ],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [
    "charisma"
   ],
@@ -28298,27 +28340,37 @@
   ],
   "damageResist": [
    "acid",
+   "bludgeoning",
    "cold",
    "fire",
    "force",
    "lightning",
    "necrotic",
+   "piercing",
    "poison",
    "psychic",
    "radiant",
+   "slashing",
    "thunder"
   ],
   "damageVulnerable": [
    "acid",
+   "bludgeoning",
    "cold",
    "fire",
    "force",
    "lightning",
    "necrotic",
+   "piercing",
    "poison",
    "psychic",
    "radiant",
+   "slashing",
    "thunder"
+  ],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
   ],
   "affectsCreatureType": [
    "aberration",
@@ -29370,7 +29422,7 @@
    "You conjure a feast that appears on a surface in an unoccupied 10-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} next to you. The feast takes 1 hour to consume and disappears at the end of that time, and the beneficial effects don't set in until this hour is over. Up to twelve creatures can partake of the feast.",
    "A creature that partakes gains several benefits, which last for 24 hours. The creature has {@variantrule Resistance|XPHB} to Poison damage, and it has {@variantrule Immunity|XPHB} to the {@condition Frightened|XPHB} and {@condition Poisoned|XPHB} conditions. Its {@variantrule Hit Points|XPHB|Hit Point} maximum also increases by {@dice 2d10}, and it gains the same number of {@variantrule Hit Points|XPHB}."
   ],
-  "damageImmune": [
+  "damageResist": [
    "poison"
   ],
   "conditionImmune": [
@@ -30183,6 +30235,10 @@
    "You create a glowing mote of energy that hovers above you for the duration. The mote sheds {@variantrule Bright Light|XPHB} in a 5-foot radius and {@variantrule Dim Light|XPHB} for an additional 5 feet.",
    "When you cast this spell and as a {@variantrule Bonus Action|XPHB} on later turns, you can unleash a shining bolt from the mote, targeting one creature within 120 feet of yourself. Make a ranged spell attack. On a hit, the target takes Force or Radiant damage (your choice) equal to {@damage 4d10} plus your spellcasting ability modifier.",
    "In addition, while the mote is present, you have {@variantrule Cover|XPHB|Three-Quarters Cover}, and if you succeed on a saving throw against a spell of level 7 or lower that targeted only you and didn't create an area of effect, you can take a {@variantrule Reaction|XPHB} to deflect that spell back at the spell's caster; the caster makes a saving throw against that spell using that caster's own spell save DC."
+  ],
+  "damageInflict": [
+   "force",
+   "radiant"
   ],
   "spellAttack": [
    "R"
@@ -31173,6 +31229,21 @@
    "When the illusion appears, any of your enemies that can see it must succeed on a Wisdom saving throw or become {@condition frightened} of it for 1 minute. If a {@condition frightened} creature ends its turn in a location where it doesn't have line of sight to the illusion, it can repeat the saving throw, ending the effect on itself on a success.",
    "As a bonus action on your turn, you can move the illusion up to 60 feet. At any point during its movement, you can cause it to exhale a blast of energy in a 60-foot cone originating from its space. When you create the dragon, choose a damage type: acid, cold, fire, lightning, necrotic, or poison. Each creature in the cone must make an Intelligence saving throw, taking {@damage 7d6} damage of the chosen damage type on a failed save, or half as much damage on a successful one.",
    "The illusion is tangible because of the shadow stuff used to create it, but attacks miss it automatically, it succeeds on all saving throws, and it is immune to all damage and conditions. A creature that uses an action to examine the dragon can determine that it is an illusion by succeeding on an Intelligence ({@skill Investigation}) check against your spell save DC. If a creature discerns the illusion for what it is, the creature can see through it and has advantage on saving throws against its breath."
+  ],
+  "damageImmune": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
   ],
   "damageInflict": [
    "acid",
@@ -32884,6 +32955,21 @@
   ],
   "entries": [
    "You are immune to all damage until the spell ends."
+  ],
+  "damageImmune": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
   ]
  },
  {
@@ -35599,6 +35685,10 @@
     ]
    }
   ],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "savingThrow": [
    "charisma"
   ],
@@ -35676,6 +35766,10 @@
      "The duration increases by 1 hour for each spell slot level above 3."
     ]
    }
+  ],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
   ],
   "savingThrow": [
    "charisma"
@@ -38168,7 +38262,11 @@
   },
   "duration": [
    {
-    "type": "instant"
+    "type": "timed",
+    "duration": {
+     "type": "round",
+     "amount": 1
+    }
    }
   ],
   "entries": [
@@ -42728,7 +42826,8 @@
     "type": "timed",
     "duration": {
      "type": "hour",
-     "amount": 1
+     "amount": 1,
+     "upTo": true
     }
    }
   ],
@@ -43883,6 +43982,10 @@
    "Until the spell ends, one willing creature you touch is protected against certain types of creatures: aberrations, celestials, elementals, fey, fiends, and undead.",
    "The protection grants several benefits. Creatures of those types have disadvantage on attack rolls against the target. The target also can't be {@condition charmed}, {@condition frightened}, or possessed by them. If the target is already {@condition charmed}, {@condition frightened}, or possessed by such a creature, the target has advantage on any new saving throw against the relevant effect."
   ],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
+  ],
   "affectsCreatureType": [
    "aberration",
    "celestial",
@@ -43943,6 +44046,10 @@
   ],
   "entries": [
    "Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have {@variantrule Disadvantage|XPHB} on attack rolls against the target. The target also can't be possessed by or gain the {@condition Charmed|XPHB} or {@condition Frightened|XPHB} conditions from them. If the target is already possessed, {@condition Charmed|XPHB}, or {@condition Frightened|XPHB} by such a creature, the target has {@variantrule Advantage|XPHB} on any new saving throw against the relevant effect."
+  ],
+  "conditionImmune": [
+   "charmed",
+   "frightened"
   ],
   "affectsCreatureType": [
    "aberration",
@@ -50213,6 +50320,13 @@
      "When the spell is cast, each secondary caster must expend a level 2+ spell slot; otherwise, the spell fails."
     ]
    }
+  ],
+  "damageResist": [
+   "acid",
+   "cold",
+   "fire",
+   "lightning",
+   "thunder"
   ],
   "damageInflict": [
    "acid",
@@ -56505,7 +56619,8 @@
     "type": "timed",
     "duration": {
      "type": "minute",
-     "amount": 1
+     "amount": 1,
+     "upTo": true
     }
    }
   ],
@@ -58046,6 +58161,10 @@
      "The spell save DC of your {@class Druid|WoW} spells increases by 1, and you have {@variantrule Advantage|XPHB} on the attack rolls of {@class Druid|WoW} spells you cast."
     ]
    }
+  ],
+  "conditionImmune": [
+   "paralyzed",
+   "restrained"
   ],
   "miscTags": [
    "ADV",
@@ -59781,6 +59900,21 @@
    "An invisible wall of force springs into existence at a point you choose within range. The wall appears in any orientation you choose, as a horizontal or vertical barrier or at an angle. It can be free floating or resting on a solid surface. You can form it into a hemispherical dome or a sphere with a radius of up to 10 feet, or you can shape a flat surface made up of ten 10-foot-by-10-foot panels. Each panel must be contiguous with another panel. In any form, the wall is 1/4 inch thick. It lasts for the duration. If the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (your choice which side).",
    "Nothing can physically pass through the wall. It is immune to all damage and can't be dispelled by {@spell dispel magic}. A {@spell disintegrate} spell destroys the wall instantly, however. The wall also extends into the Ethereal Plane, blocking ethereal travel through the wall."
   ],
+  "damageImmune": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "areaTags": [
    "W"
   ]
@@ -59824,6 +59958,21 @@
   "entries": [
    "An {@condition Invisible|XPHB} wall of force springs into existence at a point you choose within range. The wall appears in any orientation you choose, as a horizontal or vertical barrier or at an angle. It can be free floating or resting on a solid surface. You can form it into a hemispherical dome or a globe with a radius of up to 10 feet, or you can shape a flat surface made up of ten 10-foot-by-10-foot panels. Each panel must be contiguous with another panel. In any form, the wall is 1/4 inch thick and lasts for the duration. If the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (you choose which side).",
    "Nothing can physically pass through the wall. It is immune to all damage and can't be dispelled by {@spell Dispel Magic|XPHB}. A {@spell Disintegrate|XPHB} spell destroys the wall instantly, however. The wall also extends into the Ethereal Plane and blocks ethereal travel through the wall."
+  ],
+  "damageImmune": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
   ],
   "areaTags": [
    "W"
@@ -59886,6 +60035,9 @@
     ]
    }
   ],
+  "damageVulnerable": [
+   "fire"
+  ],
   "damageInflict": [
    "cold"
   ],
@@ -59947,6 +60099,14 @@
      "The damage the wall deals when it appears increases by {@scaledamage 10d6|6-9|2d6} and the damage from passing through the sheet of frigid air increases by {@scaledamage 5d6|6-9|1d6} for each spell slot level above 6."
     ]
    }
+  ],
+  "damageImmune": [
+   "cold",
+   "poison",
+   "psychic"
+  ],
+  "damageVulnerable": [
+   "fire"
   ],
   "damageInflict": [
    "cold"
@@ -60197,6 +60357,10 @@
    "If you create a span greater than 20 feet in length, you must halve the size of each panel to create supports. You can crudely shape the wall to create battlements and the like.",
    "The wall is an object made of stone that can be damaged and thus breached. Each panel has AC 15 and 30 {@variantrule Hit Points|XPHB} per inch of thickness, and it has {@variantrule Immunity|XPHB} to Poison and Psychic damage. Reducing a panel to 0 {@variantrule Hit Points|XPHB} destroys it and might cause connected panels to collapse at the DM's discretion.",
    "If you maintain your {@status Concentration|XPHB} on this spell for its full duration, the wall becomes permanent and can't be dispelled. Otherwise, the wall disappears when the spell ends."
+  ],
+  "damageImmune": [
+   "poison",
+   "psychic"
   ],
   "savingThrow": [
    "dexterity"
@@ -60498,6 +60662,21 @@
    "This spell wards a willing creature you touch and creates a mystic connection between you and the target until the spell ends. While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws, and it has resistance to all damage. Also, each time it takes damage, you take the same amount of damage.",
    "The spell ends if you drop to 0 hit points or if you and the target become separated by more than 60 feet. It also ends if the spell is cast again on either of the connected creatures. You can also dismiss the spell as an action."
   ],
+  "damageResist": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
+  ],
   "miscTags": [
    "MAC",
    "WLT"
@@ -60546,6 +60725,21 @@
   "entries": [
    "You touch another creature that is willing and create a mystic connection between you and the target until the spell ends. While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws, and it has {@variantrule Resistance|XPHB} to all damage. Also, each time it takes damage, you take the same amount of damage.",
    "The spell ends if you drop to 0 {@variantrule Hit Points|XPHB} or if you and the target become separated by more than 60 feet. It also ends if the spell is cast again on either of the connected creatures."
+  ],
+  "damageResist": [
+   "acid",
+   "bludgeoning",
+   "cold",
+   "fire",
+   "force",
+   "lightning",
+   "necrotic",
+   "piercing",
+   "poison",
+   "psychic",
+   "radiant",
+   "slashing",
+   "thunder"
   ],
   "miscTags": [
    "MAC",
@@ -61425,6 +61619,14 @@
   "entries": [
    "You and up to ten willing creatures of your choice within range assume gaseous forms for the duration, appearing as wisps of cloud. While in this cloud form, a target has a {@variantrule Fly Speed|XPHB} of 300 feet and can hover; it has {@variantrule Immunity|XPHB} to the {@condition Prone|XPHB} condition; and it has {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage. The only actions a target can take in this form are the {@action Dash|XPHB} action or a {@action Magic|XPHB} action to begin reverting to its normal form. Reverting takes 1 minute, during which the target has the {@condition Stunned|XPHB} condition. Until the spell ends, the target can revert to cloud form, which also requires a {@action Magic|XPHB} action followed by a 1-minute transformation.",
    "If a target is in cloud form and flying when the effect ends, the target descends 60 feet per round for 1 minute until it lands, which it does safely. If it can't land after 1 minute, it falls the remaining distance."
+  ],
+  "damageResist": [
+   "bludgeoning",
+   "piercing",
+   "slashing"
+  ],
+  "conditionImmune": [
+   "prone"
   ],
   "conditionInflict": [
    "stunned"

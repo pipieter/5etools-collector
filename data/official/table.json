@@ -6611,6 +6611,7 @@
  },
  {
   "caption": "Affliction Warlock Spells",
+  "page": 63,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -7408,6 +7409,7 @@
  },
  {
   "caption": "Alliance Languages",
+  "page": 68,
   "colLabels": [
    "{@dice 1d12}",
    "Language",
@@ -9885,6 +9887,7 @@
  },
  {
   "caption": "Arcane Mage Spells",
+  "page": 39,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -13011,6 +13014,7 @@
  },
  {
   "caption": "Dig Sites",
+  "page": 97,
   "colLabels": [
    "Origin",
    "Regions"
@@ -14069,6 +14073,7 @@
  },
  {
   "caption": "Augmentation Evoker Spells",
+  "page": 30,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -14611,6 +14616,7 @@
  },
  {
   "caption": "Azjol-Nerub Adventure Hooks",
+  "page": 166,
   "colLabels": [
    "1d4",
    "Adventure Hook"
@@ -14650,6 +14656,7 @@
  },
  {
   "caption": "Azjol-Nerub Treasure",
+  "page": 167,
   "colLabels": [
    "4d6",
    "Treasure"
@@ -16476,6 +16483,7 @@
  },
  {
   "caption": "Balance Druid Spells",
+  "page": 23,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -17234,6 +17242,7 @@
  },
  {
   "caption": "Beast Mastery Hunter Spells",
+  "page": 35,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -19046,6 +19055,7 @@
  },
  {
   "caption": "Blackfathom Deeps Adventure Hooks",
+  "page": 172,
   "colLabels": [
    "1d4",
    "Adventure Hook"
@@ -19085,6 +19095,7 @@
  },
  {
   "caption": "Blackfathom Deeps Encounters",
+  "page": 174,
   "colLabels": [
    "1d20",
    "Encounter"
@@ -19128,6 +19139,7 @@
  },
  {
   "caption": "Blackfathom Deeps Treasure",
+  "page": 174,
   "colLabels": [
    "2d6 or 4d6",
    "Treasure"
@@ -42415,6 +42427,7 @@
  },
  {
   "caption": "Deadmines Adventure Hooks",
+  "page": 178,
   "colLabels": [
    "1d4",
    "Adventure Hook"
@@ -42454,6 +42467,7 @@
  },
  {
   "caption": "Deadmines Treasure",
+  "page": 181,
   "colLabels": [
    "2d6 or 4d6",
    "Treasure"
@@ -42569,6 +42583,7 @@
   ]
  },
  {
+  "page": 14,
   "colLabels": [
    "Level",
    "Spell",
@@ -44596,6 +44611,7 @@
  },
  {
   "caption": "Demon Hunter Spells",
+  "page": 19,
   "colLabels": [
    "Level",
    "Spell",
@@ -44726,6 +44742,7 @@
  },
  {
   "caption": "Demonology Warlock Spells",
+  "page": 64,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -45857,6 +45874,7 @@
  },
  {
   "caption": "Destruction Warlock Spells",
+  "page": 64,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -47044,6 +47062,7 @@
  },
  {
   "caption": "Devastation Evoker Spells",
+  "page": 30,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -47653,6 +47672,7 @@
  },
  {
   "caption": "Dire Maul Adventure Hooks",
+  "page": 184,
   "colLabels": [
    "1d6",
    "Adventure Hook"
@@ -47672,7 +47692,7 @@
    ],
    [
     "3",
-    "A Highborne archmage named Mordent Evenshade casts {@spell Sending|XPHB}, begging the characters for rescue. He tried to flee Prince Tortheldrin's reign of terror but was captured by ogres (see \"Gordok's Seat\" in \"{@area North Wing: Gordok Commons|46e|x}\"). (Renown: +2 with the {@area Kirin Tor|30e|x})"
+    "A Highborne archmage named Mordent Evenshade casts {@spell Sending|XPHB}, begging the characters for rescue. He tried to flee Prince Tortheldrin's reign of terror but was captured by ogres (see \"{@area Gordok's Seat|471|x}\" in \"{@area North Wing: Gordok Commons|46e|x}\"). (Renown: +2 with the {@area Kirin Tor|30e|x})"
    ],
    [
     "4",
@@ -47700,6 +47720,7 @@
  },
  {
   "caption": "Dire Maul Treasure",
+  "page": 188,
   "colLabels": [
    "2d6 or 4d6",
    "Treasure"
@@ -47863,6 +47884,7 @@
  },
  {
   "caption": "Discipline Priest Spells",
+  "page": 51,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -47985,6 +48007,7 @@
   }
  },
  {
+  "page": 101,
   "colLabels": [
    "Item Rarity",
    "Skill Required",
@@ -51973,6 +51996,7 @@
  },
  {
   "caption": "Druid Spells",
+  "page": 26,
   "colLabels": [
    "Level",
    "Spell",
@@ -52696,23 +52720,23 @@
    ],
    [
     "51-58",
-    "Dungeon hazard (see \"Random Dungeon Hazards\") with incidental treasure"
+    "Dungeon hazard (see \"{@area Random Dungeon Hazards|3a5|x}\") with incidental treasure"
    ],
    [
     "59-63",
-    "Obstacle (see \"Random Obstacles\")"
+    "Obstacle (see \"{@area Random Obstacles|3a6|x}\")"
    ],
    [
     "64-73",
-    "Trap (see \"Random Traps\")"
+    "Trap (see \"{@area Random Traps|3a7|x}\")"
    ],
    [
     "74-76",
-    "Trap (see \"Random Traps\") protecting treasure"
+    "Trap (see \"{@area Random Traps|3a7|x}\") protecting treasure"
    ],
    [
     "77-80",
-    "Trick (see \"Random Tricks\")"
+    "Trick (see \"{@area Random Tricks|3a8|x}\")"
    ],
    [
     "81-88",
@@ -52720,7 +52744,7 @@
    ],
    [
     "89-94",
-    "Empty room with dungeon hazard (see \"Random Dungeon Hazards\")"
+    "Empty room with dungeon hazard (see \"{@area Random Dungeon Hazards|3a5|x}\")"
    ],
    [
     "95-00",
@@ -60576,7 +60600,7 @@
    ],
    [
     "9",
-    "Explosion (see \"Siege Climax\")."
+    "Explosion (see \"{@area Siege Climax|165|x}\")."
    ]
   ],
   "name": "Encounters; Siege Events by Round",
@@ -61756,6 +61780,7 @@
  },
  {
   "caption": "Evoker Spells",
+  "page": 30,
   "colLabels": [
    "Level",
    "Spell",
@@ -64684,6 +64709,7 @@
  },
  {
   "caption": "Feral Druid Spells",
+  "page": 24,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -66322,6 +66348,7 @@
  },
  {
   "caption": "Fire Mage Spells",
+  "page": 40,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -71005,6 +71032,7 @@
  },
  {
   "caption": "Frost Mage Spells",
+  "page": 40,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -71127,6 +71155,7 @@
   }
  },
  {
+  "page": 239,
   "colLabels": [
    "Role",
    "Stat Block"
@@ -71564,6 +71593,7 @@
  },
  {
   "caption": "Gathering Professions",
+  "page": 96,
   "colLabelRows": [
    [
     "",
@@ -79564,6 +79594,7 @@
  },
  {
   "caption": "Guardian Druid Spells",
+  "page": 25,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -85024,7 +85055,7 @@
   "rows": [
    [
     "1",
-    "Kissethkashaan is on the hunt. See \"Kissethkashaan's Lair\" below."
+    "Kissethkashaan is on the hunt. See \"{@area Kissethkashaan's Lair|0e8|x}\" below."
    ],
    [
     "2",
@@ -85052,7 +85083,7 @@
    ],
    [
     "8",
-    "The party crosses paths with the Cyric cultists. See \"Cyric Cultists\" below."
+    "The party crosses paths with the Cyric cultists. See \"{@area Cyric Cultists|0e9|x}\" below."
    ]
   ],
   "data": {
@@ -86399,6 +86430,7 @@
  },
  {
   "caption": "Holy Paladin Spells",
+  "page": 47,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -86442,6 +86474,7 @@
  },
  {
   "caption": "Holy Priest Spells",
+  "page": 52,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -86584,6 +86617,7 @@
  },
  {
   "caption": "Horde Languages",
+  "page": 70,
   "colLabels": [
    "{@dice 1d12}",
    "Language",
@@ -95355,6 +95389,7 @@
  },
  {
   "caption": "Pet Families",
+  "page": 36,
   "colLabels": [
    "Family",
    "Stat Block",
@@ -95667,6 +95702,7 @@
  },
  {
   "caption": "Hunter Spells",
+  "page": 37,
   "colLabels": [
    "Level",
    "Spell",
@@ -99825,7 +99861,7 @@
    ],
    [
     "20",
-    "The first time your Renown Score reaches 20, Olfsvenn gifts you a Norlander Longship (see \"Moonshae Vehicles\" earlier in the chapter)."
+    "The first time your Renown Score reaches 20, Olfsvenn gifts you a Norlander Longship (see \"{@area Moonshae Vehicles|334|x}\" earlier in the chapter)."
    ],
    [
     "30+",
@@ -105261,6 +105297,7 @@
  },
  {
   "caption": "Mage Spells",
+  "page": 41,
   "colLabels": [
    "Level",
    "Spell",
@@ -110515,6 +110552,7 @@
  },
  {
   "caption": "Marksmanship Hunter Spells",
+  "page": 36,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -122122,6 +122160,7 @@
  },
  {
   "caption": "Onyxia's Lair Art Objects",
+  "page": 197,
   "colLabels": [
    "2d6",
    "Art Object"
@@ -122157,6 +122196,7 @@
  },
  {
   "caption": "Onyxia's Lair Magic Items",
+  "page": 197,
   "colLabels": [
    "1d8",
    "Magic Item"
@@ -124958,6 +124998,7 @@
  },
  {
   "caption": "Paladin Spells",
+  "page": 49,
   "colLabels": [
    "Level",
    "Spell",
@@ -129408,6 +129449,7 @@
  },
  {
   "caption": "Preservation Evoker Spells",
+  "page": 30,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -129627,6 +129669,7 @@
  },
  {
   "caption": "Priest Spells",
+  "page": 54,
   "colLabels": [
    "Level",
    "Spell",
@@ -130283,6 +130326,7 @@
  },
  {
   "caption": "Profession Levels",
+  "page": 96,
   "colLabels": [
    "Proficiency Bonus",
    "Proficiency Level",
@@ -130759,6 +130803,7 @@
  },
  {
   "caption": "Protection Paladin Spells",
+  "page": 48,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -135667,6 +135712,7 @@
  },
  {
   "caption": "Rare Languages",
+  "page": 70,
   "colLabels": [
    "Language",
    "Origin"
@@ -138516,6 +138562,7 @@
  },
  {
   "caption": "Restoration Druid Spells",
+  "page": 25,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -138571,6 +138618,7 @@
  },
  {
   "caption": "Retribution Paladin Spells",
+  "page": 48,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -140920,6 +140968,7 @@
  },
  {
   "caption": "Armory Encounters (Tier 3)",
+  "page": 200,
   "colLabels": [
    "1d4",
    "Encounter"
@@ -140946,6 +140995,10 @@
     "Reckless {@creature Mage|XMM} and {@dice 1d4 + 4} pyromaniac {@creature Knight|XMM|Knights}† eager to defend her"
    ]
   ],
+  "footnotes": [
+   "*Can cast {@spell Hold Person|XPHB} ({@dc 13}) once",
+   "{@sup †}Can cast {@spell Cure Wounds|XPHB} (level 4 version) once"
+  ],
   "name": "Sample Encounters; Armory Encounters (Tier 3)",
   "source": "WoW",
   "chapter": {
@@ -140959,6 +141012,7 @@
  },
  {
   "caption": "Capital Gardens Encounters",
+  "page": 188,
   "colLabels": [
    "1d4",
    "Encounter"
@@ -140998,6 +141052,7 @@
  },
  {
   "caption": "Cathedral Encounters (Tier 3)",
+  "page": 200,
   "colLabels": [
    "1d4",
    "Result"
@@ -141025,7 +141080,8 @@
    ]
   ],
   "footnotes": [
-   "*Can cast {@spell Hold Person|XPHB} ({@dc 13}) once"
+   "*Can cast {@spell Hold Person|XPHB} ({@dc 13}) once",
+   "{@sup †}Can cast {@spell Cure Wounds|XPHB} (level 4 version) once"
   ],
   "name": "Sample Encounters; Cathedral Encounters (Tier 3)",
   "source": "WoW",
@@ -141040,6 +141096,7 @@
  },
  {
   "caption": "Gordok Commons Encounters",
+  "page": 188,
   "colLabels": [
    "1d4",
    "Encounter"
@@ -141079,6 +141136,7 @@
  },
  {
   "caption": "Graveyard Encounters (Tier 2)",
+  "page": 200,
   "colLabels": [
    "1d6",
    "Encounter"
@@ -141101,6 +141159,10 @@
     "{@dice 1d4 + 2} {@creature Flaming Skeleton|XMM|Flaming Skeletons} from a body pile"
    ]
   ],
+  "footnotes": [
+   "*Can cast {@spell Hold Person|XPHB} ({@dc 13}) once",
+   "{@sup †}Can cast {@spell Cure Wounds|XPHB} (level 4 version) once"
+  ],
   "name": "Sample Encounters; Graveyard Encounters (Tier 2)",
   "source": "WoW",
   "chapter": {
@@ -141114,6 +141176,7 @@
  },
  {
   "caption": "Ironclad Cove Encounters",
+  "page": 180,
   "colLabels": [
    "1d4",
    "Encounter"
@@ -141153,6 +141216,7 @@
  },
  {
   "caption": "Library Encounters (Tier 2)",
+  "page": 200,
   "colLabels": [
    "1d6",
    "Encounter"
@@ -141175,6 +141239,10 @@
     "An {@creature Elemental Cultist|XMM} purifying a relic from the {@area Plaguelands|36a|x} with {@dice 1d6} {@creature Priest|XMM|Priests}"
    ]
   ],
+  "footnotes": [
+   "*Can cast {@spell Hold Person|XPHB} ({@dc 13}) once",
+   "{@sup †}Can cast {@spell Cure Wounds|XPHB} (level 4 version) once"
+  ],
   "name": "Sample Encounters; Library Encounters (Tier 2)",
   "source": "WoW",
   "chapter": {
@@ -141188,6 +141256,7 @@
  },
  {
   "caption": "Mine Tunnels Encounters",
+  "page": 180,
   "colLabels": [
    "1d4",
    "Encounter"
@@ -141227,6 +141296,7 @@
  },
  {
   "caption": "Warpwood Quarter Encounters",
+  "page": 187,
   "colLabels": [
    "1d4",
    "Encounter"
@@ -141589,6 +141659,7 @@
  },
  {
   "caption": "Scarlet Monastery Adventure Hooks",
+  "page": 198,
   "colLabels": [
    "1d6",
    "Adventure Hook"
@@ -141636,6 +141707,7 @@
  },
  {
   "caption": "Scarlet Monastery Treasure",
+  "page": 200,
   "colLabels": [
    "2d6 or 4d6",
    "Treasure"
@@ -146257,6 +146329,7 @@
  },
  {
   "caption": "Shadow Priest Spells",
+  "page": 52,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -146316,6 +146389,7 @@
  },
  {
   "caption": "Shadowfang Keep Adventure Hooks",
+  "page": 206,
   "colLabels": [
    "1d6",
    "Adventure Hook"
@@ -146363,6 +146437,7 @@
  },
  {
   "caption": "Shadowfang Keep Encounters",
+  "page": 207,
   "colLabels": [
    "1d6",
    "Encounter"
@@ -146410,6 +146485,7 @@
  },
  {
   "caption": "Shadowfang Keep Treasure",
+  "page": 207,
   "colLabels": [
    "2d6 or 4d6",
    "Treasure"
@@ -151481,6 +151557,7 @@
  },
  {
   "caption": "Mounts for Purchase",
+  "page": 104,
   "colLabels": [
    "Mount",
    "Prerequisite",
@@ -151628,6 +151705,7 @@
  },
  {
   "caption": "Powered Vehicles",
+  "page": 105,
   "colLabels": [
    "Vehicle",
    "Prerequisite",
@@ -156700,6 +156778,7 @@
  },
  {
   "caption": "Survival Hunter Spells",
+  "page": 36,
   "colLabels": [
    "Spell Level",
    "Spells"
@@ -157479,6 +157558,133 @@
   "source": "XScreen"
  },
  {
+  "caption": "Alliance Languages and Factions",
+  "colLabels": [
+   "{@dice 1d12}",
+   "Language",
+   "Origin",
+   "Faction"
+  ],
+  "colStyles": [
+   "col-3 text-center",
+   "col-3",
+   "col-3",
+   "col-3"
+  ],
+  "rows": [
+   [
+    "—",
+    "{@language Common|WoW}",
+    "{@race Human|WoW|Humans}",
+    "Stormwind"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 1
+     }
+    },
+    "{@language Common Sign Language|WoW}",
+    "{@race Human|WoW|Humans}",
+    "Stormwind"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "min": 2,
+      "max": 3
+     }
+    },
+    "{@language Darnassian|WoW}",
+    "{@race Elf|WoW|Night Elves}",
+    "Darnassus"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 4
+     }
+    },
+    "{@language Draconic|WoW}",
+    "Dragons",
+    "Obsidian Warders"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "min": 5,
+      "max": 6
+     }
+    },
+    "{@language Draenei|WoW}",
+    "{@race Draenei|WoW|Draenei}",
+    "{@i Exodar}"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "min": 7,
+      "max": 8
+     }
+    },
+    "{@language Dwarven|WoW}",
+    "{@race Dwarf|WoW|Dwarves}",
+    "Ironforge"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 9
+     }
+    },
+    "{@language Gnomish|WoW}",
+    "{@race Gnome|WoW|Gnomes}",
+    "Gnomeregan"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 10
+     }
+    },
+    "{@language Hara'ni|WoW}",
+    "{@race Haranir|WoW}",
+    "—"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 11
+     }
+    },
+    "{@language Pandaren|WoW}",
+    "{@race Pandaren|WoW}",
+    "Tushui"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 12
+     }
+    },
+    "{@language Thalassian|WoW}",
+    "{@race Elf|WoW|High Elves}",
+    "Darnassus"
+   ]
+  ],
+  "name": "Tables; Alliance Languages and Factions",
+  "source": "XScreenWoW"
+ },
+ {
   "caption": "Audible Distance",
   "colLabels": [
    "Noise",
@@ -157719,6 +157925,243 @@
   ],
   "name": "Tables; Food, Drink, and Lodging",
   "source": "XScreen"
+ },
+ {
+  "caption": "Gathering Professions",
+  "colLabels": [
+   "Region Levels",
+   "Gathering DC",
+   "Rare DC",
+   "Common Value",
+   "Rare Value"
+  ],
+  "colStyles": [
+   "col-2",
+   "col-2 text-center",
+   "col-2 text-center",
+   "col-2 text-center",
+   "col-2 text-center"
+  ],
+  "rows": [
+   [
+    "1–4",
+    "10",
+    "15",
+    "10 GP",
+    "25 GP"
+   ],
+   [
+    "5–10",
+    "12",
+    "17",
+    "50 GP",
+    "100 GP"
+   ],
+   [
+    "11–16",
+    "15",
+    "20",
+    "250 GP",
+    "500 GP"
+   ],
+   [
+    "17–20",
+    "17",
+    "22",
+    "1,000 GP",
+    "2,500 GP"
+   ],
+   [
+    "Endgame",
+    "20",
+    "25",
+    "5,000 GP",
+    "7,500 GP"
+   ]
+  ],
+  "footnotes": [
+   "Characters make a Wisdom ({@skill Survival|XPHB}) check using a gathering profession once per journey stage, finding one resource per day on a successful check. If the check exceeds the gathering DC by 5 or more (as shown in the Rare DC column), one resource is rare."
+  ],
+  "name": "Tables; Gathering Professions",
+  "source": "XScreenWoW"
+ },
+ {
+  "caption": "General Renown Perks",
+  "colLabels": [
+   "Renown Score",
+   "Benefit"
+  ],
+  "colStyles": [
+   "col-2",
+   "col-10"
+  ],
+  "rows": [
+   [
+    "Friendly (3+)",
+    "Other members of the faction are {@variantrule Friendly [Attitude]|XPHB|Friendly} to you by default."
+   ],
+   [
+    "Honored (10+)",
+    "10% discount from faction merchants (up to Uncommon magic items)"
+   ],
+   [
+    "Revered (25+)",
+    "15% discount (up to Rare magic items)"
+   ],
+   [
+    "Exalted (50+)",
+    "25% discount (up to Very Rare magic items)"
+   ]
+  ],
+  "name": "Tables; General Renown Perks",
+  "source": "XScreenWoW"
+ },
+ {
+  "caption": "Horde Languages and Factions",
+  "colLabels": [
+   "{@dice 1d12}",
+   "Language",
+   "Origin",
+   "Faction"
+  ],
+  "colStyles": [
+   "col-3 text-center",
+   "col-3",
+   "col-3",
+   "col-3"
+  ],
+  "rows": [
+   [
+    "—",
+    "{@language Orcish|WoW}",
+    "{@race Orc|WoW|Orcs}",
+    "Orgrimmar"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 1
+     }
+    },
+    "{@language Orcish Sign Language|WoW}",
+    "{@race Orc|WoW|Orcs}",
+    "Orgrimmar"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 2
+     }
+    },
+    "{@language Draconic|WoW}",
+    "Dragons",
+    "Dark Talons"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 3
+     }
+    },
+    "{@language Goblin|WoW}",
+    "{@race Goblin|WoW|Goblins}",
+    "Bilgewater Cartel"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 4
+     }
+    },
+    "{@language Forsaken|WoW}",
+    "{@race Forsaken|WoW}",
+    "Undercity"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 5
+     }
+    },
+    "{@language Hara'ni|WoW}",
+    "{@race Haranir|WoW}",
+    "—"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 6
+     }
+    },
+    "{@language Pandaren|WoW}",
+    "{@race Pandaren|WoW}",
+    "Huojin"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 7
+     }
+    },
+    "{@language Shalassian|WoW}",
+    "{@race Elf|WoW|Nightborne}",
+    "Silvermoon City"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "min": 8,
+      "max": 9
+     }
+    },
+    "{@language Taur-ahe|WoW}",
+    "{@race Tauren|WoW|Tauren}",
+    "Thunder Bluff"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 10
+     }
+    },
+    "{@language Thalassian|WoW}",
+    "{@race Elf|WoW|High Elves}",
+    "Silvermoon City"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 11
+     }
+    },
+    "{@language Vulpera|WoW}",
+    "{@race Vulpera|WoW|Vulpera}",
+    "Orgrimmar"
+   ],
+   [
+    {
+     "type": "cell",
+     "roll": {
+      "exact": 12
+     }
+    },
+    "{@language Zandali|WoW}",
+    "{@race Troll|WoW|Trolls}",
+    "Darkspear Tribe"
+   ]
+  ],
+  "name": "Tables; Horde Languages and Factions",
+  "source": "XScreenWoW"
  },
  {
   "caption": "Horror Encounters",
@@ -158206,6 +158649,81 @@
   "source": "XScreen"
  },
  {
+  "caption": "Rare Languages",
+  "colLabels": [
+   "Language",
+   "Origin"
+  ],
+  "colStyles": [
+   "col-6",
+   "col-6"
+  ],
+  "rows": [
+   [
+    "{@language Cyphers of the First Ones|WoW}",
+    "First Ones"
+   ],
+   [
+    "{@language Druidic|WoW}",
+    "Druidic Circles"
+   ],
+   [
+    "{@language Eredun|WoW}",
+    "Demons of the Burning Legion"
+   ],
+   [
+    "{@language Furbolg|WoW}",
+    "Furbolgs"
+   ],
+   [
+    "{@language Kalimag|WoW}",
+    "Elementals"
+   ],
+   [
+    "{@language Nathrezim|WoW}",
+    "Nathrezim"
+   ],
+   [
+    "{@language Nazja|WoW}",
+    "Naga"
+   ],
+   [
+    "{@language Nerglish|WoW}",
+    "Murlocs"
+   ],
+   [
+    "{@language Nerubian|WoW}",
+    "Nerubians"
+   ],
+   [
+    "{@language Ogre|WoW}",
+    "Ogres"
+   ],
+   [
+    "{@language Qiraji|WoW}",
+    "Qiraji"
+   ],
+   [
+    "{@language Shath'Yar|WoW}",
+    "Old Gods"
+   ],
+   [
+    "{@language Thieves' Cant|WoW}",
+    "Various criminal guilds"
+   ],
+   [
+    "{@language Titan|WoW}",
+    "Titans"
+   ],
+   [
+    "{@language Vrykul|WoW}",
+    "Vrykul"
+   ]
+  ],
+  "name": "Tables; Rare Languages",
+  "source": "XScreenWoW"
+ },
+ {
   "caption": "Skills",
   "colLabels": [
    "Skill",
@@ -158345,6 +158863,67 @@
   ],
   "name": "Tables; Travel Pace",
   "source": "XScreen"
+ },
+ {
+  "caption": "Travel Pace",
+  "colLabelRows": [
+   [
+    "",
+    {
+     "type": "cellHeader",
+     "style": "th-skewer",
+     "width": 3,
+     "entry": "Distance Traveled Per..."
+    }
+   ],
+   [
+    "Pace",
+    "Minute",
+    "Hour",
+    "Day",
+    "Wis*",
+    "Dex*"
+   ]
+  ],
+  "colStyles": [
+   "col-2",
+   "col-2 text-center",
+   "col-2 text-center",
+   "col-2 text-center",
+   "col-2 text-center",
+   "col-2 text-center"
+  ],
+  "rows": [
+   [
+    "Fast",
+    "400 feet",
+    "4 miles",
+    "30 miles",
+    "D",
+    "D"
+   ],
+   [
+    "Normal",
+    "300 feet",
+    "3 miles",
+    "24 miles",
+    "—",
+    "D"
+   ],
+   [
+    "Slow",
+    "200 feet",
+    "2 miles",
+    "18 miles",
+    "A",
+    "—"
+   ]
+  ],
+  "footnotes": [
+   "*Advantage (A) or Disadvantage (D) applies to Wisdom ({@skill Perception|XPHB} or {@skill Survival|XPHB}) (Wis.) and Dexterity ({@skill Stealth|XPHB}) (Dex.) checks."
+  ],
+  "name": "Tables; Travel Pace",
+  "source": "XScreenWoW"
  },
  {
   "caption": "Travel Terrain",
@@ -173737,6 +174316,7 @@
  },
  {
   "caption": "Warlock Spells",
+  "page": 64,
   "colLabels": [
    "Level",
    "Spell",

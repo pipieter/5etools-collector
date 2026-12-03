@@ -2413,6 +2413,7 @@
  {
   "name": "Aspect of the Horsemen",
   "source": "WoW",
+  "page": 13,
   "className": "Death Knight",
   "classSource": "WoW",
   "subclassShortName": "Ebon Blade",
@@ -2610,6 +2611,7 @@
  {
   "name": "Atonement",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Discipline",
@@ -2675,6 +2677,7 @@
  {
   "name": "Aura of Deathly Endurance",
   "source": "WoW",
+  "page": 13,
   "className": "Death Knight",
   "classSource": "WoW",
   "subclassShortName": "Ebon Blade",
@@ -3501,6 +3504,7 @@
  {
   "name": "Beacon of Light",
   "source": "WoW",
+  "page": 48,
   "className": "Paladin",
   "classSource": "XPHB",
   "subclassShortName": "Holy",
@@ -4845,6 +4849,7 @@
  {
   "name": "Bonus Proficiencies",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -8726,6 +8731,7 @@
  {
   "name": "Consult the Spirits",
   "source": "WoW",
+  "page": 61,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Spiritual Guardian",
@@ -9255,6 +9261,7 @@
  {
   "name": "Dashing Strikes",
   "source": "WoW",
+  "page": 57,
   "className": "Rogue",
   "classSource": "XPHB",
   "subclassShortName": "Swashbuckler",
@@ -9637,6 +9644,7 @@
  {
   "name": "Demon Hunter",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -9662,6 +9670,7 @@
  {
   "name": "Demon Hunter Spells",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -9784,6 +9793,7 @@
  {
   "name": "Devouring Plague",
   "source": "WoW",
+  "page": 54,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Shadow",
@@ -9884,6 +9894,7 @@
  {
   "name": "Discipline Domain",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Discipline",
@@ -9909,6 +9920,7 @@
  {
   "name": "Discipline Spells",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Discipline",
@@ -9966,6 +9978,7 @@
  {
   "name": "Dispersion",
   "source": "WoW",
+  "page": 54,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Shadow",
@@ -9980,6 +9993,7 @@
  {
   "name": "Disrupt",
   "source": "WoW",
+  "page": 19,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -10447,6 +10461,7 @@
  {
   "name": "Double Jump",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -10625,6 +10640,7 @@
  {
   "name": "Draconic Sorcery",
   "source": "WoW",
+  "page": 30,
   "className": "Evoker",
   "classSource": "WoW",
   "subclassShortName": "Draconic",
@@ -11209,6 +11225,7 @@
  {
   "name": "Drunken Technique",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -11366,6 +11383,7 @@
  {
   "name": "Echo of the Elements",
   "source": "WoW",
+  "page": 60,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Elements",
@@ -11934,6 +11952,7 @@
  {
   "name": "Elemental Overload",
   "source": "WoW",
+  "page": 60,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Elements",
@@ -12325,6 +12344,7 @@
  {
   "name": "Enhancing a Magical Beverage",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -12560,6 +12580,7 @@
  {
   "name": "Evoker Spells",
   "source": "WoW",
+  "page": 29,
   "className": "Evoker",
   "classSource": "WoW",
   "subclassShortName": "Draconic",
@@ -12570,6 +12591,7 @@
    {
     "type": "table",
     "caption": "Evoker Spells",
+    "page": 29,
     "colLabels": [
      "Sorcerer Level",
      "Spells (All)",
@@ -13200,6 +13222,7 @@
  {
   "name": "Fancy Footwork",
   "source": "WoW",
+  "page": 57,
   "className": "Rogue",
   "classSource": "XPHB",
   "subclassShortName": "Swashbuckler",
@@ -15827,6 +15850,7 @@
  {
   "name": "Holy Bolt",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Discipline",
@@ -15842,6 +15866,7 @@
  {
   "name": "Holy Deliverance",
   "source": "WoW",
+  "page": 49,
   "className": "Paladin",
   "classSource": "XPHB",
   "subclassShortName": "Holy",
@@ -16370,6 +16395,7 @@
  {
   "name": "Illidari Knowledge",
   "source": "WoW",
+  "page": 19,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -17233,6 +17259,7 @@
  {
   "name": "Infusion of Light",
   "source": "WoW",
+  "page": 49,
   "className": "Paladin",
   "classSource": "XPHB",
   "subclassShortName": "Holy",
@@ -17497,6 +17524,7 @@
  {
   "name": "Intoxicated Frenzy",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -17966,6 +17994,7 @@
  {
   "name": "Leap to Your Feet",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -18311,6 +18340,7 @@
  {
   "name": "Lightbringer's Aura",
   "source": "WoW",
+  "page": 49,
   "className": "Paladin",
   "classSource": "XPHB",
   "subclassShortName": "Holy",
@@ -18419,6 +18449,7 @@
  {
   "name": "Luminous Barrier",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Discipline",
@@ -19402,6 +19433,7 @@
  {
   "name": "Master Brewer",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -19415,6 +19447,7 @@
  {
   "name": "Master Duelist",
   "source": "WoW",
+  "page": 57,
   "className": "Rogue",
   "classSource": "XPHB",
   "subclassShortName": "Swashbuckler",
@@ -20220,6 +20253,7 @@
  {
   "name": "Mystic Brew",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -21205,6 +21239,7 @@
  {
   "name": "Oath of the Ebon Blade",
   "source": "WoW",
+  "page": 12,
   "className": "Death Knight",
   "classSource": "WoW",
   "subclassShortName": "Ebon Blade",
@@ -21230,6 +21265,7 @@
  {
   "name": "Oath of the Ebon Blade Spells",
   "source": "WoW",
+  "page": 12,
   "className": "Death Knight",
   "classSource": "WoW",
   "subclassShortName": "Ebon Blade",
@@ -21297,6 +21333,7 @@
  {
   "name": "Oath of the Holy",
   "source": "WoW",
+  "page": 48,
   "className": "Paladin",
   "classSource": "XPHB",
   "subclassShortName": "Holy",
@@ -21327,6 +21364,7 @@
  {
   "name": "Oath of the Holy Spells",
   "source": "WoW",
+  "page": 48,
   "className": "Paladin",
   "classSource": "XPHB",
   "subclassShortName": "Holy",
@@ -21337,6 +21375,7 @@
    {
     "type": "table",
     "caption": "Oath of the Holy Spells",
+    "page": 48,
     "colLabels": [
      "Paladin Level",
      "Spells"
@@ -22525,6 +22564,7 @@
  {
   "name": "Panache",
   "source": "WoW",
+  "page": 57,
   "className": "Rogue",
   "classSource": "XPHB",
   "subclassShortName": "Swashbuckler",
@@ -22692,6 +22732,7 @@
  {
   "name": "Path of the Elements",
   "source": "WoW",
+  "page": 60,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Elements",
@@ -22771,6 +22812,7 @@
  {
   "name": "Path of the Spiritual Guardian",
   "source": "WoW",
+  "page": 61,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Spiritual Guardian",
@@ -23796,6 +23838,7 @@
  {
   "name": "Primordial Bond",
   "source": "WoW",
+  "page": 60,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Elements",
@@ -24895,6 +24938,7 @@
  {
   "name": "Raging Elements",
   "source": "WoW",
+  "page": 60,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Elements",
@@ -24961,6 +25005,7 @@
  {
   "name": "Rakish Audacity",
   "source": "WoW",
+  "page": 57,
   "className": "Rogue",
   "classSource": "XPHB",
   "subclassShortName": "Swashbuckler",
@@ -25248,6 +25293,7 @@
  {
   "name": "Redirect Attack",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -25814,6 +25860,7 @@
  {
   "name": "Runeforging",
   "source": "WoW",
+  "page": 12,
   "className": "Death Knight",
   "classSource": "WoW",
   "subclassShortName": "Ebon Blade",
@@ -25862,6 +25909,7 @@
  {
   "name": "Runic Mastery",
   "source": "WoW",
+  "page": 13,
   "className": "Death Knight",
   "classSource": "WoW",
   "subclassShortName": "Ebon Blade",
@@ -25896,6 +25944,7 @@
  {
   "name": "Runic Power",
   "source": "WoW",
+  "page": 13,
   "className": "Death Knight",
   "classSource": "WoW",
   "subclassShortName": "Ebon Blade",
@@ -26723,6 +26772,7 @@
  {
   "name": "Shadow Domain",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Shadow",
@@ -26929,6 +26979,7 @@
  {
   "name": "Shadow Spells",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Shadow",
@@ -27027,6 +27078,7 @@
  {
   "name": "Shadowform",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Shadow",
@@ -27523,6 +27575,7 @@
  {
   "name": "Soul Cleave",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -27538,6 +27591,7 @@
  {
   "name": "Soul Fragments",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -27660,6 +27714,7 @@
  {
   "name": "Soul Shatter",
   "source": "WoW",
+  "page": 19,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -27748,6 +27803,7 @@
  {
   "name": "Spectral Sight",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -28405,6 +28461,7 @@
  {
   "name": "Spirit Shield",
   "source": "WoW",
+  "page": 61,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Spiritual Guardian",
@@ -28574,6 +28631,7 @@
  {
   "name": "Spirits' Fury",
   "source": "WoW",
+  "page": 61,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Spiritual Guardian",
@@ -28603,6 +28661,7 @@
  {
   "name": "Spiritual Protectors",
   "source": "WoW",
+  "page": 61,
   "className": "Barbarian",
   "classSource": "XPHB",
   "subclassShortName": "Spiritual Guardian",
@@ -30006,6 +30065,7 @@
  {
   "name": "Swashbuckler",
   "source": "WoW",
+  "page": 57,
   "className": "Rogue",
   "classSource": "XPHB",
   "subclassShortName": "Swashbuckler",
@@ -32096,6 +32156,7 @@
  {
   "name": "Tipsy Sway",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -32467,6 +32528,7 @@
  {
   "name": "Torment",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -33275,6 +33337,7 @@
  {
   "name": "Ultimate Penitence",
   "source": "WoW",
+  "page": 53,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Discipline",
@@ -33826,6 +33889,7 @@
  {
   "name": "Vampiric Embrace",
   "source": "WoW",
+  "page": 54,
   "className": "Cleric",
   "classSource": "XPHB",
   "subclassShortName": "Shadow",
@@ -34632,6 +34696,7 @@
  {
   "name": "Warglaive Mastery",
   "source": "WoW",
+  "page": 19,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "subclassShortName": "Demon Hunter",
@@ -34708,6 +34773,7 @@
  {
   "name": "Warrior of Mystic Brews",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",
@@ -35847,6 +35913,7 @@
  {
   "name": "Wizened Brewer",
   "source": "WoW",
+  "page": 44,
   "className": "Monk",
   "classSource": "XPHB",
   "subclassShortName": "Mystic Brews",

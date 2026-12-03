@@ -136,11 +136,13 @@ export interface SubclassBase extends Base, SRD {
   subclassTableGroups?: SubclassTable[];
 }
 
-export interface SubclassFeature extends ClassFeature {
+export interface SubclassFeatureBase extends ClassFeature {
   subclassShortName: string;
   subclassName?: string;
   subclassSource: string;
 }
+
+export type SubclassFeature = SubclassFeatureBase | Copyable<SubclassFeatureBase>;
 
 export type ReskinBaseClass = ClassBase & {
   // Used for WoW classes
