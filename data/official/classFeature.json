@@ -1435,7 +1435,7 @@
   "classSource": "XPHB",
   "level": 8,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1448,7 +1448,7 @@
   "classSource": "XPHB",
   "level": 12,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1461,7 +1461,7 @@
   "classSource": "XPHB",
   "level": 16,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1617,7 +1617,7 @@
   "classSource": "XPHB",
   "level": 8,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1630,7 +1630,7 @@
   "classSource": "XPHB",
   "level": 12,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1643,7 +1643,7 @@
   "classSource": "XPHB",
   "level": 16,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1838,7 +1838,7 @@
   "classSource": "XPHB",
   "level": 8,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1851,7 +1851,7 @@
   "classSource": "XPHB",
   "level": 12,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1864,7 +1864,7 @@
   "classSource": "XPHB",
   "level": 16,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1890,7 +1890,7 @@
   "classSource": "XPHB",
   "level": 8,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1903,7 +1903,7 @@
   "classSource": "XPHB",
   "level": 12,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -1916,7 +1916,7 @@
   "classSource": "XPHB",
   "level": 16,
   "entries": [
-   "You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+   "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
   ]
  },
  {
@@ -3133,6 +3133,7 @@
  {
   "name": "Death Coil",
   "source": "WoW",
+  "page": 12,
   "className": "Death Knight",
   "classSource": "WoW",
   "level": 1,
@@ -3146,6 +3147,7 @@
  {
   "name": "Death Knight Subclass",
   "source": "WoW",
+  "page": 12,
   "className": "Death Knight",
   "classSource": "WoW",
   "level": 3,
@@ -3242,6 +3244,7 @@
  {
   "name": "Deft Explorer",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "level": 2,
@@ -3342,6 +3345,7 @@
  {
   "name": "Demon Hunter Subclass",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "level": 3,
@@ -4829,6 +4833,7 @@
  {
   "name": "Faithful Steed",
   "source": "WoW",
+  "page": 13,
   "className": "Death Knight",
   "classSource": "WoW",
   "level": 5,
@@ -5177,6 +5182,7 @@
  {
   "name": "Fighting Style",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "level": 2,
@@ -5735,6 +5741,7 @@
  {
   "name": "Improved Death Coil",
   "source": "WoW",
+  "page": 13,
   "className": "Death Knight",
   "classSource": "WoW",
   "level": 14,
@@ -5802,6 +5809,7 @@
  {
   "name": "Improved Spectral Sight",
   "source": "WoW",
+  "page": 19,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "level": 18,
@@ -7712,6 +7720,7 @@
  {
   "name": "Pet Specialization",
   "source": "WoW",
+  "page": 35,
   "className": "Ranger",
   "classSource": "XPHB",
   "level": 6,
@@ -8912,6 +8921,7 @@
  {
   "name": "Runic Smite",
   "source": "WoW",
+  "page": 12,
   "className": "Death Knight",
   "classSource": "WoW",
   "level": 2,
@@ -8923,6 +8933,7 @@
  {
   "name": "Runic Strikes",
   "source": "WoW",
+  "page": 13,
   "className": "Death Knight",
   "classSource": "WoW",
   "level": 11,
@@ -10318,6 +10329,7 @@
  {
   "name": "Spellcasting",
   "source": "WoW",
+  "page": 18,
   "className": "Demon Hunter",
   "classSource": "WoW",
   "level": 1,
@@ -11787,6 +11799,7 @@
  {
   "name": "Totems",
   "source": "WoW",
+  "page": 59,
   "className": "Barbarian",
   "classSource": "XPHB",
   "level": 3,

@@ -65408,6 +65408,7 @@
  {
   "name": "Bear Form",
   "source": "WoW",
+  "page": 24,
   "size": [
    "L"
   ],
@@ -96205,6 +96206,7 @@
  {
   "name": "Cat Form",
   "source": "WoW",
+  "page": 24,
   "size": [
    "M"
   ],
@@ -182054,6 +182056,7 @@
  {
   "name": "Fel Imp",
   "source": "WoW",
+  "page": 227,
   "size": [
    "T"
   ],
@@ -182363,6 +182366,7 @@
  {
   "name": "Felhound",
   "source": "WoW",
+  "page": 228,
   "size": [
    "M"
   ],
@@ -268699,6 +268703,7 @@
  {
   "name": "Infernal",
   "source": "WoW",
+  "page": 233,
   "size": [
    "H"
   ],
@@ -364508,6 +364513,50 @@
   "hasFluffImages": true
  },
  {
+  "name": "Onyxia",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "WoW",
+  "page": 196,
+  "_copy": {
+   "name": "Black Dragonflight Dragon",
+   "source": "WoW",
+   "_mod": {
+    "*": {
+     "mode": "replaceTxt",
+     "replace": "the dragon",
+     "with": "Onyxia",
+     "flags": "i"
+    },
+    "trait": {
+     "mode": "replaceArr",
+     "replace": "Legendary Resistance (4/Day)",
+     "items": {
+      "name": "Legendary Resistance (4/Day, or 5/Day in Lair)",
+      "entries": [
+       "If Onyxia fails a saving throw, she can choose to succeed instead."
+      ]
+     }
+    },
+    "legendary": {
+     "mode": "replaceArr",
+     "replace": "Pounce",
+     "items": {
+      "name": "Tail Swipe",
+      "entries": [
+       "{@atkr m} {@hit 16} to hit, reach 20 ft. {@h}36 ({@damage 6d8 + 9}) Bludgeoning damage, and the target is pushed 60 feet straight away from Onyxia."
+      ]
+     }
+    }
+   }
+  },
+  "cr": {
+   "cr": "22",
+   "xpLair": 50000
+  },
+  "legendaryActionsLair": 4
+ },
+ {
   "name": "Ooze Master",
   "source": "TftYP",
   "page": 241,
@@ -378268,6 +378317,9 @@
  },
  {
   "name": "Pit Lord",
+  "alias": [
+   "Annihilan"
+  ],
   "source": "WoW",
   "page": 246,
   "size": [
@@ -391648,7 +391700,7 @@
    {
     "name": "Mask of the Wild",
     "entries": [
-     "Rahadin can attempt to hide even when he is only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+     "Rahadin can attempt to {@action hide} even when he is only {@quickref Vision and Light||2||lightly obscured} by foliage, heavy rain, falling snow, mist, and other natural phenomena."
     ]
    }
   ],
@@ -424064,6 +424116,7 @@
  {
   "name": "Shadowstalker Satyr",
   "source": "WoW",
+  "page": 252,
   "size": [
    "M"
   ],
@@ -511444,7 +511497,7 @@
    {
     "name": "Mask of the Wild",
     "entries": [
-     "Walnut can attempt to hide even when she is only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena."
+     "Walnut can attempt to {@action hide} even when she is only {@quickref Vision and Light||2||lightly obscured} by foliage, heavy rain, falling snow, mist, and other natural phenomena."
     ]
    },
    {
