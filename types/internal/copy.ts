@@ -141,6 +141,9 @@ export type ModBody = {
   shortName?: string;
   className?: string;
   classSource?: string;
+  level?: number;
+  subclassShortName?: string;
+  subclassSource?: string;
   source: string;
   _mod?: Mods;
   _preserve?: Record<string, boolean>;
