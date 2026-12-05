@@ -6088,6 +6088,120 @@
   }
  },
  {
+  "name": "Flaming Fist Outcast",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "edition": "one",
+  "ability": [
+   {
+    "choose": {
+     "weighted": {
+      "from": [
+       "str",
+       "dex",
+       "int"
+      ],
+      "weights": [
+       2,
+       1
+      ]
+     }
+    }
+   },
+   {
+    "choose": {
+     "weighted": {
+      "from": [
+       "str",
+       "dex",
+       "int"
+      ],
+      "weights": [
+       1,
+       1,
+       1
+      ]
+     }
+    }
+   }
+  ],
+  "feats": [
+   {
+    "savage attacker|xphb": true
+   }
+  ],
+  "skillProficiencies": [
+   {
+    "athletics": true,
+    "history": true
+   }
+  ],
+  "toolProficiencies": [
+   {
+    "smith's tools": true
+   }
+  ],
+  "startingEquipment": [
+   {
+    "a": [
+     "mace|xphb",
+     "smith's tools|xphb",
+     "blanket|xphb",
+     "lamp|xphb",
+     {
+      "item": "oil|xphb",
+      "quantity": 5
+     },
+     "tinderbox|xphb",
+     "traveler's clothes|xphb",
+     {
+      "value": 2100
+     }
+    ],
+    "b": [
+     {
+      "value": 5000
+     }
+    ]
+   }
+  ],
+  "entries": [
+   {
+    "type": "list",
+    "style": "list-hang-notitle",
+    "items": [
+     {
+      "type": "item",
+      "name": "Ability Scores:",
+      "entry": "Strength, Dexterity, Intelligence"
+     },
+     {
+      "type": "item",
+      "name": "Feat:",
+      "entry": "{@feat Savage Attacker|XPHB}"
+     },
+     {
+      "type": "item",
+      "name": "Skill Proficiencies:",
+      "entry": "{@skill Athletics|XPHB} and {@skill History|XPHB}"
+     },
+     {
+      "type": "item",
+      "name": "Tool Proficiencies:",
+      "entry": "{@item Smith's Tools|XPHB}"
+     },
+     {
+      "type": "item",
+      "name": "Equipment:",
+      "entry": "Choose A or B: (A) {@item Mace|XPHB}, {@item Smith's Tools|XPHB}, {@item Blanket|XPHB}, {@item Lamp|XPHB}, {@item Oil|XPHB} (5 flasks), {@item Tinderbox|XPHB}, {@item Traveler's Clothes|XPHB}, 21 GP; or (B) 50 GP"
+     }
+    ]
+   }
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true
+ },
+ {
   "name": "Forest-Dweller",
   "source": "TLotRR",
   "page": 40,
@@ -7473,6 +7587,113 @@
         "I find hard to trust other birdfolk."
        ]
       ]
+     }
+    ]
+   }
+  ],
+  "hasFluff": true
+ },
+ {
+  "name": "Guild Debtor",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "edition": "one",
+  "ability": [
+   {
+    "choose": {
+     "weighted": {
+      "from": [
+       "dex",
+       "wis",
+       "cha"
+      ],
+      "weights": [
+       2,
+       1
+      ]
+     }
+    }
+   },
+   {
+    "choose": {
+     "weighted": {
+      "from": [
+       "dex",
+       "wis",
+       "cha"
+      ],
+      "weights": [
+       1,
+       1,
+       1
+      ]
+     }
+    }
+   }
+  ],
+  "feats": [
+   {
+    "skilled|xphb": true
+   }
+  ],
+  "skillProficiencies": [
+   {
+    "stealth": true,
+    "survival": true
+   }
+  ],
+  "toolProficiencies": [
+   {
+    "disguise kit": true
+   }
+  ],
+  "startingEquipment": [
+   {
+    "a": [
+     "dagger|xphb",
+     "disguise kit|xphb",
+     "costume|xphb",
+     "traveler's clothes|xphb",
+     {
+      "value": 1600
+     }
+    ],
+    "b": [
+     {
+      "value": 5000
+     }
+    ]
+   }
+  ],
+  "entries": [
+   {
+    "type": "list",
+    "style": "list-hang-notitle",
+    "items": [
+     {
+      "type": "item",
+      "name": "Ability Scores:",
+      "entry": "Dexterity, Wisdom, Charisma"
+     },
+     {
+      "type": "item",
+      "name": "Feat:",
+      "entry": "{@feat Skilled|XPHB}"
+     },
+     {
+      "type": "item",
+      "name": "Skill Proficiencies:",
+      "entry": "{@skill Stealth|XPHB} and {@skill Survival|XPHB}"
+     },
+     {
+      "type": "item",
+      "name": "Tool Proficiencies:",
+      "entry": "{@item Disguise Kit|XPHB}"
+     },
+     {
+      "type": "item",
+      "name": "Equipment:",
+      "entry": "Choose A or B: (A) {@item Dagger|XPHB}, {@item Disguise Kit|XPHB}, {@item Costume|XPHB}, {@item Traveler's Clothes|XPHB}, 16 GP; or (B) 50 GP"
      }
     ]
    }

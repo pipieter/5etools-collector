@@ -4902,6 +4902,104 @@
   "foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowPG24/Foundry/Spells/Boil%20Blood.webp"
  },
  {
+  "name": "Bolster from Death",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "level": 3,
+  "school": "N",
+  "time": [
+   {
+    "number": 1,
+    "unit": "bonus"
+   }
+  ],
+  "range": {
+   "type": "point",
+   "distance": {
+    "type": "touch"
+   }
+  },
+  "components": {
+   "v": true,
+   "s": true,
+   "m": {
+    "text": "2 Silver Pieces, which the spell consumes",
+    "consume": true,
+    "cost": 20
+   }
+  },
+  "duration": [
+   {
+    "type": "timed",
+    "duration": {
+     "type": "minute",
+     "amount": 10
+    }
+   }
+  ],
+  "entries": [
+   "You touch the corpse of a creature other than a Construct or Undead that has died within the last minute to draw upon its lingering life. You gain 15 {@variantrule Temporary Hit Points|XPHB}; the spell ends early if you have no {@variantrule Temporary Hit Points|XPHB}.",
+   "For the duration, you gain the following benefits.",
+   {
+    "type": "entries",
+    "name": "Speed",
+    "entries": [
+     "Your {@variantrule Speed|XPHB} increases by 15 feet."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Strengthened Resolve",
+    "entries": [
+     "You have {@variantrule Advantage|XPHB} on Strength, Dexterity, and Constitution saving throws."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Bolstered Attacks",
+    "entries": [
+     "Once per round when you hit a creature with an attack roll, the target takes an extra {@damage 2d6} Necrotic damage."
+    ]
+   }
+  ],
+  "entriesHigherLevel": [
+   {
+    "type": "entries",
+    "name": "Using a Higher-Level Spell Slot",
+    "entries": [
+     "For each spell slot level above 3, the number of {@variantrule Temporary Hit Points|XPHB} you gain from this spell increases by 5, and the damage of Bolstered Attacks increases by {@dice 1d6}."
+    ]
+   }
+  ],
+  "classes": {
+   "fromClassList": [
+    {
+     "name": "Cleric",
+     "source": "XPHB"
+    },
+    {
+     "name": "Druid",
+     "source": "XPHB"
+    },
+    {
+     "name": "Sorcerer",
+     "source": "XPHB"
+    },
+    {
+     "name": "Warlock",
+     "source": "XPHB"
+    }
+   ]
+  },
+  "damageInflict": [
+   "necrotic"
+  ],
+  "miscTags": [
+   "ADV",
+   "THP"
+  ]
+ },
+ {
   "name": "Bone Cage",
   "source": "HelianasGuidetoMonsterHunting",
   "page": 503,
@@ -7983,6 +8081,75 @@
   ]
  },
  {
+  "name": "Chilling Fog",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "level": 3,
+  "school": "C",
+  "time": [
+   {
+    "number": 1,
+    "unit": "action"
+   }
+  ],
+  "range": {
+   "type": "emanation",
+   "distance": {
+    "type": "feet",
+    "amount": 20
+   }
+  },
+  "components": {
+   "v": true,
+   "s": true
+  },
+  "duration": [
+   {
+    "type": "timed",
+    "duration": {
+     "type": "minute",
+     "amount": 10
+    },
+    "concentration": true
+   }
+  ],
+  "entries": [
+   "A wave of cold fog radiates in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} from you for the duration of the spell. When you cast the spell, you can designate one or more creatures. You and creatures you designate can see normally within the {@variantrule Emanation [Area of Effect]|XPHB|Emanation}. The {@variantrule Emanation [Area of Effect]|XPHB|Emanation} is {@variantrule Heavily Obscured|XPHB} for all other creatures.",
+   "Additionally, all creatures within the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} have {@variantrule Resistance|XPHB} to Fire damage."
+  ],
+  "entriesHigherLevel": [
+   {
+    "type": "entries",
+    "name": "Using a Higher-Level Spell Slot",
+    "entries": [
+     "The {@variantrule Emanation [Area of Effect]|XPHB|Emanation} increases by 10 feet for each spell slot level above 3."
+    ]
+   }
+  ],
+  "classes": {
+   "fromClassList": [
+    {
+     "name": "Cleric",
+     "source": "XPHB"
+    },
+    {
+     "name": "Druid",
+     "source": "XPHB"
+    },
+    {
+     "name": "Ranger",
+     "source": "XPHB"
+    }
+   ]
+  },
+  "damageResist": [
+   "fire"
+  ],
+  "miscTags": [
+   "OBS"
+  ]
+ },
+ {
   "name": "Chorus of the Lost",
   "source": "CrookedMoon14",
   "page": 126,
@@ -9670,6 +9837,78 @@
     }
    ]
   }
+ },
+ {
+  "name": "Conjure Vermin",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "level": 4,
+  "school": "C",
+  "time": [
+   {
+    "number": 1,
+    "unit": "action"
+   }
+  ],
+  "range": {
+   "type": "point",
+   "distance": {
+    "type": "feet",
+    "amount": 60
+   }
+  },
+  "components": {
+   "v": true,
+   "s": true
+  },
+  "duration": [
+   {
+    "type": "timed",
+    "duration": {
+     "type": "minute",
+     "amount": 10
+    },
+    "concentration": true
+   }
+  ],
+  "entries": [
+   "You conjure a group of unruly spirits that appear as a Large swarm of urban pests in an unoccupied space you can see within range. The swarm lasts for the duration, and you choose the spirits' form, such as insects, rodents, or bats.",
+   "You have {@variantrule Cover|XPHB|Half Cover} while you're within 5 feet of the swarm, and when you move on your turn, you can also move the swarm up to 15 feet to an unoccupied space you can see.",
+   "Whenever a creature you can see enters the swarm's space or starts its turn within 5 feet of the swarm, you can force that creature to make a Dexterity saving throw. On a failed save, the target takes {@damage 3d10} Piercing damage and has the {@condition Poisoned|XPHB} condition until the start of their next turn. On a successful save, the target takes half as much damage only. A creature makes this save only once per turn."
+  ],
+  "entriesHigherLevel": [
+   {
+    "type": "entries",
+    "name": "Using a Higher-Level Spell Slot",
+    "entries": [
+     "The damage increases by {@dice 1d10} for each spell slot level above 4."
+    ]
+   }
+  ],
+  "classes": {
+   "fromClassList": [
+    {
+     "name": "Druid",
+     "source": "XPHB"
+    },
+    {
+     "name": "Ranger",
+     "source": "XPHB"
+    }
+   ]
+  },
+  "damageInflict": [
+   "piercing"
+  ],
+  "conditionInflict": [
+   "poisoned"
+  ],
+  "savingThrow": [
+   "dexterity"
+  ],
+  "miscTags": [
+   "SGT"
+  ]
  },
  {
   "name": "Consume Mind",

@@ -15480,6 +15480,156 @@
   "hasFluffImages": true
  },
  {
+  "name": "Arcanasmith",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "size": [
+   "M"
+  ],
+  "type": "construct",
+  "alignment": [
+   "N"
+  ],
+  "ac": [
+   13
+  ],
+  "hp": {
+   "average": 58,
+   "formula": "9d8 + 18"
+  },
+  "speed": {
+   "walk": 30
+  },
+  "str": 10,
+  "dex": 14,
+  "con": 14,
+  "int": 16,
+  "wis": 16,
+  "cha": 6,
+  "save": {
+   "int": "+5",
+   "wis": "+5"
+  },
+  "skill": {
+   "arcana": "+5",
+   "perception": "+5",
+   "sleight of hand": "+4"
+  },
+  "senses": [
+   "Darkvision 60 ft."
+  ],
+  "passive": 15,
+  "immune": [
+   "poison",
+   "psychic"
+  ],
+  "conditionImmune": [
+   "charmed",
+   "exhaustion",
+   "paralyzed",
+   "petrified",
+   "poisoned"
+  ],
+  "languages": [
+   "understands Common plus one other language but can't speak"
+  ],
+  "cr": "3",
+  "trait": [
+   {
+    "name": "Magic Resistance",
+    "entries": [
+     "The arcanasmith has {@variantrule Advantage|XPHB} on saving throws against spells and other magical effects."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The arcanasmith makes two Misused Tool attacks."
+    ]
+   },
+   {
+    "name": "Misused Tool",
+    "entries": [
+     "{@atkr m,r} {@hit 4}, reach 5 ft. or range 30/60 ft. {@h}9 ({@damage 2d6 + 2}) Bludgeoning damage plus 5 ({@damage 1d10}) Force damage. {@hom}The tool magically returns to the arcanasmith immediately after a ranged attack."
+    ]
+   }
+  ],
+  "reaction": [
+   {
+    "name": "Disruptive Tinkering",
+    "entries": [
+     "{@actTrigger} A creature the arcanasmith can see within 5 feet of it makes an attack roll against it with a nonmagical weapon. {@actResponse} The arcanasmith gives the weapon one of the following drawbacks (choose or roll randomly). A weapon can have only one drawback at a time. The drawback lasts for 1 minute, but it ends early if a creature holding the weapon takes the {@action Utilize|XPHB} action to remove the drawback.",
+     {
+      "type": "table",
+      "colLabels": [
+       "1d4",
+       "Drawback"
+      ],
+      "colStyles": [
+       "col-2 text-center",
+       "col-10"
+      ],
+      "rows": [
+       [
+        "1",
+        "{@b Blunt.} Whenever a creature hits with an attack roll using this weapon, it subtracts {@dice 1d4} from the total damage of that attack."
+       ],
+       [
+        "2",
+        "{@b Sear.} A creature holding this weapon at the end of its turn takes 2 ({@damage 1d4}) Fire damage."
+       ],
+       [
+        "3",
+        "{@b Shine.} While holding this weapon, a creature has a -5 penalty to Wisdom ({@skill Perception|XPHB}) checks and its {@variantrule Passive Perception|XPHB}."
+       ],
+       [
+        "4",
+        "{@b Unbalance.} Attack rolls with the weapon have {@variantrule Disadvantage|XPHB}."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "environment": [
+   "urban"
+  ],
+  "treasure": [
+   "arcana"
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Arcanasmith.webp"
+  },
+  "traitTags": [
+   "Magic Resistance"
+  ],
+  "senseTags": [
+   "D"
+  ],
+  "actionTags": [
+   "Multiattack"
+  ],
+  "languageTags": [
+   "C",
+   "CS",
+   "X"
+  ],
+  "damageTags": [
+   "B",
+   "F",
+   "O"
+  ],
+  "miscTags": [
+   "MA",
+   "RA"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true
+ },
+ {
   "name": "Arcane Amalgam",
   "source": "FleeMortals",
   "page": 328,
@@ -119058,6 +119208,111 @@
   "hasFluffImages": true
  },
  {
+  "name": "Grimlock Thrasher",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "size": [
+   "L"
+  ],
+  "type": "aberration",
+  "alignment": [
+   "C",
+   "E"
+  ],
+  "ac": [
+   14
+  ],
+  "hp": {
+   "average": 85,
+   "formula": "9d10 + 36"
+  },
+  "speed": {
+   "walk": 35,
+   "climb": 30
+  },
+  "initiative": {
+   "proficiency": 1
+  },
+  "str": 19,
+  "dex": 14,
+  "con": 18,
+  "int": 10,
+  "wis": 9,
+  "cha": 6,
+  "save": {
+   "str": "+6",
+   "con": "+6"
+  },
+  "senses": [
+   "Blindsight 60 ft."
+  ],
+  "passive": 11,
+  "resist": [
+   "psychic"
+  ],
+  "cr": "4",
+  "trait": [
+   {
+    "name": "Relentless",
+    "entries": [
+     "If the grimlock hits a creature and deals damage to it, the grimlock has {@variantrule Advantage|XPHB} on attack rolls it makes against that creature until the end of the grimlock's next turn."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The grimlock makes two Smash attacks."
+    ]
+   },
+   {
+    "name": "Smash",
+    "entries": [
+     "{@atkr m} {@hit 6}, reach 5 ft. {@h}13 ({@damage 2d8 + 4}) Bludgeoning damage."
+    ]
+   },
+   {
+    "name": "Rend Mind {@recharge 5}",
+    "entries": [
+     "{@actSave int} {@dc 10}, one creature within 5 feet of the grimlock. {@actSaveFail} 22 ({@damage 4d10}) Psychic damage, and the target has the {@condition Incapacitated|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+    ]
+   }
+  ],
+  "environment": [
+   "underdark",
+   "urban"
+  ],
+  "treasure": [
+   "any"
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Grimlock Thrasher.webp"
+  },
+  "senseTags": [
+   "B"
+  ],
+  "actionTags": [
+   "Multiattack"
+  ],
+  "damageTags": [
+   "B",
+   "Y"
+  ],
+  "miscTags": [
+   "MA"
+  ],
+  "conditionInflict": [
+   "incapacitated"
+  ],
+  "savingThrowForced": [
+   "intelligence"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true
+ },
+ {
   "name": "Grog Strongjaw",
   "shortName": "Grog",
   "group": [
@@ -202379,6 +202634,76 @@
   "hasFluffImages": true
  },
  {
+  "name": "Peacock Scrapper",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "size": [
+   "M"
+  ],
+  "type": "beast",
+  "alignment": [
+   "U"
+  ],
+  "ac": [
+   10
+  ],
+  "hp": {
+   "average": 22,
+   "formula": "4d8 + 4"
+  },
+  "speed": {
+   "walk": 30
+  },
+  "initiative": {
+   "proficiency": 1
+  },
+  "str": 14,
+  "dex": 10,
+  "con": 13,
+  "int": 2,
+  "wis": 8,
+  "cha": 12,
+  "passive": 9,
+  "cr": "1/2",
+  "action": [
+   {
+    "name": "Beak",
+    "entries": [
+     "{@atkr m} {@hit 4}, reach 5 ft. {@h}11 ({@damage 2d8 + 2}) Piercing damage."
+    ]
+   },
+   {
+    "name": "Tailfeathers Display",
+    "entries": [
+     "{@actSave cha} {@dc 11}, one creature the peacock scrapper can see within 30 feet. {@actSaveFail} 4 ({@damage 1d8}) Psychic damage and the target has the {@condition Charmed|XPHB} condition until the end of the peacock scrapper's next turn. {@actSaveSuccess} Half damage only."
+    ]
+   }
+  ],
+  "environment": [
+   "grassland",
+   "urban"
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Peacock Scrapper.webp"
+  },
+  "damageTags": [
+   "P",
+   "Y"
+  ],
+  "miscTags": [
+   "MA"
+  ],
+  "conditionInflict": [
+   "charmed"
+  ],
+  "savingThrowForced": [
+   "charisma"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true
+ },
+ {
   "name": "Peeper",
   "source": "HelianasGuidetoMonsterHunting",
   "page": 246,
@@ -254674,6 +254999,137 @@
    "dexterity",
    "strength",
    "wisdom"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true
+ },
+ {
+  "name": "Spite Sludge",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "size": [
+   "L"
+  ],
+  "type": "undead",
+  "alignment": [
+   "C",
+   "E"
+  ],
+  "ac": [
+   14
+  ],
+  "hp": {
+   "average": 119,
+   "formula": "14d10 + 42"
+  },
+  "speed": {
+   "walk": 30,
+   "fly": 40
+  },
+  "str": 20,
+  "dex": 18,
+  "con": 16,
+  "int": 8,
+  "wis": 12,
+  "cha": 6,
+  "save": {
+   "str": "+8",
+   "wis": "+4"
+  },
+  "senses": [
+   "Blindsight 120 ft."
+  ],
+  "passive": 11,
+  "resist": [
+   "slashing"
+  ],
+  "immune": [
+   "necrotic",
+   "poison"
+  ],
+  "conditionImmune": [
+   "charmed",
+   "exhaustion",
+   "frightened",
+   "grappled",
+   "poisoned",
+   "prone",
+   "restrained"
+  ],
+  "languages": [
+   "understands Common but can't speak"
+  ],
+  "cr": "6",
+  "trait": [
+   {
+    "name": "Amorphous",
+    "entries": [
+     "The spite sludge can move through a space as narrow as 1 inch without expending extra movement to do so."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The spite sludge makes two attacks, using Fetid Strike or Slime Spurt in any combination."
+    ]
+   },
+   {
+    "name": "Fetid Strike",
+    "entries": [
+     "{@atkr m} {@hit 8}, reach 10 ft. {@h}18 ({@damage 4d8}) Bludgeoning damage plus 10 ({@damage 3d6}) Poison damage."
+    ]
+   },
+   {
+    "name": "Slime Spurt",
+    "entries": [
+     "{@actSave con} {@dc 14}, one creature the spite sludge can see within 30 feet. {@actSaveFail} The target takes 21 ({@damage 4d8 + 3}) Necrotic damage and the target has the {@condition Poisoned|XPHB} condition until the start of its next turn. {@actSaveSuccess} Half damage."
+    ]
+   },
+   {
+    "name": "Rancid Wave {@recharge 4}",
+    "entries": [
+     "{@actSave dex} {@dc 14}, each creature in a 60-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the spite sludge. {@actSaveFail} 9 ({@damage 2d8}) Necrotic damage plus 9 ({@damage 2d8}) Poison damage, and the target is pushed 20 feet away from the origin point of this attack. {@actSaveSuccess} Half damage only."
+    ]
+   }
+  ],
+  "environment": [
+   "underdark",
+   "urban"
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/tokens/Spite Sludge.webp"
+  },
+  "traitTags": [
+   "Amorphous"
+  ],
+  "senseTags": [
+   "B"
+  ],
+  "actionTags": [
+   "Multiattack"
+  ],
+  "languageTags": [
+   "C",
+   "CS"
+  ],
+  "damageTags": [
+   "B",
+   "I",
+   "N"
+  ],
+  "miscTags": [
+   "MA",
+   "RCH"
+  ],
+  "conditionInflict": [
+   "poisoned"
+  ],
+  "savingThrowForced": [
+   "constitution",
+   "dexterity"
   ],
   "hasFluff": true,
   "hasFluffImages": true

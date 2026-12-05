@@ -5378,6 +5378,32 @@
   ]
  },
  {
+  "name": "Arcanasmith",
+  "source": "DnDBeyondDrops",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "{@i Self-Aware Mechanical Tinkerer}",
+     "Across the various rooms and workshops in the High House of Wonders and other magic-infused workshops, constructs labor with technical precision, assisting crafters in assembling, mending, or deconstructing inventions. Arcanasmiths fuse magic and mechanisms into a more useful type of assistant with limited awareness.",
+     "Upon a rare spark of erratic magic or a peculiar slippage of their internal gears, some arcanasmiths gain greater sentience but perform their assigned tasks only erratically at best. Some of these unpredictable arcanasmiths become confrontational, territorial, or even violent."
+    ]
+   }
+  ],
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Arcanasmith.webp"
+    },
+    "width": 795,
+    "height": 1000,
+    "credit": "Irina Nordsol"
+   }
+  ]
+ },
+ {
   "name": "Arcane Guardian",
   "source": "ToB1-2023",
   "entries": [
@@ -37361,6 +37387,31 @@
   ]
  },
  {
+  "name": "Grimlock Thrasher",
+  "source": "DnDBeyondDrops",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "{@i Transmogrified Humanoid with Psychic Power}",
+     "{@creature Grimlock|XMM|Grimlocks} are the tortured aberrations created when {@creature Mind Flayer|XMM|mind flayers} expose Humanoids to Underdark radiation known as faerzress. Thrashers are a particularly erratic and reckless form of {@creature Grimlock|XMM}, who lash out with psychic energy remaining from their transformation, overwhelming their victims with it. Unlike other grimlocks, a thrasher fixates on a single foe, reducing it to nothing but pulp before moving on."
+    ]
+   }
+  ],
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Grimlock Thrasher.webp"
+    },
+    "width": 879,
+    "height": 1000,
+    "credit": "Michele Giorgi"
+   }
+  ]
+ },
+ {
   "name": "Grog Strongjaw",
   "source": "TalDoreiCampaignSettingReborn",
   "_copy": {
@@ -61292,6 +61343,32 @@
   ]
  },
  {
+  "name": "Peacock Scrapper",
+  "source": "DnDBeyondDrops",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "{@i Tempting but Feral Bird}",
+     "To keep Baldur's Gate clean, the ruling council long ago instituted a rule that no animal larger than a peacock may enter the city's walls. Ever since then, both merchants and criminals have attempted to skate by this rule. The most popular method has been to breed increasingly large peacocks, so that even larger animals like goats can be smaller than a peacock.",
+     "Once these bigger peacocks are presented to gate guards for measurement, the owner often has no use for them and leaves the burly peacocks to fend for themselves in the city. These peacocks become aggressive and feral nuisances called peacock scrappers. Locals know to stay away from these aggressive avians, as their beautiful feathers tempt the unwary within range of a nasty pecking."
+    ]
+   }
+  ],
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Peacock Scrapper.webp"
+    },
+    "width": 803,
+    "height": 1000,
+    "credit": "Irina Nordsol"
+   }
+  ]
+ },
+ {
   "name": "Peeper",
   "source": "HelianasGuidetoMonsterHunting",
   "entries": [
@@ -77143,6 +77220,62 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/TGS1/Spirit-of-Dendallen.webp"
     }
+   }
+  ]
+ },
+ {
+  "name": "Spite Sludge",
+  "source": "DnDBeyondDrops",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "{@i Sewage Haunted by the Spiteful and Betrayed}",
+     "Spite sludges are haunted viscous masses that stalk the sewers of Baldur's Gate. Formed from the fluids of discarded corpses mingled with sewer sludge, the trauma-infused mass stalks the sewer systems, searching for those who robbed them of their lives. Unfortunately, spite sludges are unable to distinguish between living creatures and therefore attack anything they encounter, regardless of their innocence.",
+     "Shifting between semi-solid masses and waves of rancid slurry, spite sludges are difficult to fight and nearly impossible to contain. Roll on or choose a result on the Spite Sludge Appearance table to inspire a grisly detail about a spite sludge's appearance.",
+     {
+      "type": "table",
+      "caption": "Spite Sludge Appearance",
+      "colLabels": [
+       "1d4",
+       "This Spite Sludge..."
+      ],
+      "colStyles": [
+       "col-2 text-center",
+       "col-10"
+      ],
+      "rows": [
+       [
+        "1",
+        "Is a deep crimson reminiscent of congealed blood."
+       ],
+       [
+        "2",
+        "Has a swarm of rats desperately trying to break free of its surface."
+       ],
+       [
+        "3",
+        "Clatters loudly as the bones trapped within it rattle against the sewer floors."
+       ],
+       [
+        "4",
+        "Is a translucent yellow, revealing floating waste and flesh trapped within."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/bestiary/Spite Sludge.webp"
+    },
+    "width": 924,
+    "height": 1000,
+    "credit": "Michele Giorgi"
    }
   ]
  },
