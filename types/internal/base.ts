@@ -400,6 +400,13 @@ export type HP =
 export interface CR {
   cr: string;
   xp?: number;
+  /**
+   * XP granted when creature is ran as a mythic encounter.
+   *
+   * Example: Aku'Mai (WoW) has a Mythic variant which gives more xp.
+   * https://5e.tools/bestiary.html#aku'mai_wow
+   */
+  xpMythic?: number;
   xpLair?: number;
   lair?: string;
   coven?: string;
