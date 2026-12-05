@@ -7799,6 +7799,110 @@
   ]
  },
  {
+  "name": "Circle of Vermin",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "className": "Druid",
+  "classSource": "XPHB",
+  "subclassShortName": "Vermin",
+  "subclassSource": "DnDBeyondDrops",
+  "level": 3,
+  "entries": [
+   "{@i Find Power in Pernicious Pests}",
+   "Druids of the Circle of Vermin find solace and power in the company of creatures shunned by polite society. They are friends with and champions of the tiny, unobserved beasts living in the shadows beneath our feet and lurking in our walls.",
+   {
+    "type": "table",
+    "caption": "Vermin Connection",
+    "colLabels": [
+     "1d6",
+     "You Are Drawn to Vermin Because..."
+    ],
+    "colStyles": [
+     "col-2 text-center",
+     "col-10"
+    ],
+    "rows": [
+     [
+      "1",
+      "They were your closest friends and companions growing up in the city streets."
+     ],
+     [
+      "2",
+      "You believe the power of many is always mightier than the strength of a few."
+     ],
+     [
+      "3",
+      "You, like they, are often feared and misunderstood."
+     ],
+     [
+      "4",
+      "You are fascinated by their incredible diversity."
+     ],
+     [
+      "5",
+      "They are the unsung heroes that steward the natural and necessary cycles of life and death."
+     ],
+     [
+      "6",
+      "You draw immense comfort in knowing that wherever you go, one of your friends is always nearby."
+     ]
+    ]
+   },
+   {
+    "type": "refSubclassFeature",
+    "subclassFeature": "Circle of Vermin Spells|Druid|XPHB|Vermin|DnDBeyondDrops|3"
+   },
+   {
+    "type": "refSubclassFeature",
+    "subclassFeature": "Vermin Companions|Druid|XPHB|Vermin|DnDBeyondDrops|3"
+   }
+  ]
+ },
+ {
+  "name": "Circle of Vermin Spells",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "className": "Druid",
+  "classSource": "XPHB",
+  "subclassShortName": "Vermin",
+  "subclassSource": "DnDBeyondDrops",
+  "level": 3,
+  "header": 1,
+  "entries": [
+   "When you reach a Druid level specified in the Circle of Vermin Spells table, you thereafter always have the listed spells prepared.",
+   {
+    "type": "table",
+    "caption": "Circle of Vermin Spells",
+    "colLabels": [
+     "Druid Level",
+     "Circle Spells"
+    ],
+    "colStyles": [
+     "col-1 text-center",
+     "col-11"
+    ],
+    "rows": [
+     [
+      "3",
+      "{@spell Animal Friendship|XPHB}, {@spell Animal Messenger|XPHB}, {@spell Expeditious Retreat|XPHB}, {@spell Pass Without Trace|XPHB}"
+     ],
+     [
+      "5",
+      "{@spell Conjure Animals|XPHB}, {@spell Fear|XPHB}"
+     ],
+     [
+      "7",
+      "{@spell Conjure Vermin|DnDBeyondDrops}, {@spell Phantasmal Killer|XPHB}"
+     ],
+     [
+      "9",
+      "{@spell Insect Plague|XPHB}, {@spell Yolande's Regal Presence|XPHB}"
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "name": "Circle of Wicker",
   "source": "CrookedMoon14",
   "page": 76,
@@ -36006,6 +36110,41 @@
   ]
  },
  {
+  "name": "Strengthened Swarm",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "className": "Druid",
+  "classSource": "XPHB",
+  "subclassShortName": "Vermin",
+  "subclassSource": "DnDBeyondDrops",
+  "level": 6,
+  "header": 2,
+  "entries": [
+   "Your {@subclassFeature Vermin Companions|Druid|XPHB|Vermin|DnDBeyondDrops|3} feature grants the following benefits while you have a familiar with a swarm form summoned.",
+   {
+    "type": "entries",
+    "name": "Greater Vigor",
+    "entries": [
+     "When you summon your swarm familiar, its {@variantrule Hit Points|XPHB} and {@variantrule Hit Points|XPHB|Hit Point} maximum increases by a number equal to three times your Druid level. In addition, it gains a bonus to its {@variantrule Armor Class|XPHB|AC} equal to your Wisdom modifier."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Scamper",
+    "entries": [
+     "You gain the ability to move up, down, and across vertical surfaces and along ceilings, while leaving your hands free. You also gain a {@variantrule Climb Speed|XPHB} equal to your {@variantrule Speed|XPHB}."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Vile Bites",
+    "entries": [
+     "Your swarm familiar's Biting Menace can deal its normal damage type or Necrotic damage. You make this choice each time your swarm familiar deals damage."
+    ]
+   }
+  ]
+ },
+ {
   "name": "Strike from the Dark",
   "source": "IllriggerRevised",
   "className": "Illrigger",
@@ -39817,6 +39956,62 @@
   ]
  },
  {
+  "name": "Vermin Companions",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "className": "Druid",
+  "classSource": "XPHB",
+  "subclassShortName": "Vermin",
+  "subclassSource": "DnDBeyondDrops",
+  "level": 3,
+  "header": 1,
+  "entries": [
+   "When you use your {@classFeature Wild Companion|Druid|XPHB|2|XPHB} feature to cast {@spell Find Familiar|XPHB}, you can choose one of the normal forms for your familiar or one of the following special forms: {@creature Swarm of Bats|XMM}, {@creature Swarm of Piranhas|XMM}, or {@creature Swarm of Rats|XMM}. In addition to the normal benefits of the {@spell Find Familiar|XPHB} spell, when your familiar uses a swarm form, it gains the following benefits.",
+   {
+    "type": "entries",
+    "name": "Biting Menace",
+    "entries": [
+     "If the swarm is occupying another creature's space when the swarm ends its turn, that creature takes {@damage 1d10} Piercing damage."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Underfoot",
+    "entries": [
+     "The space within a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the swarm is {@variantrule Difficult Terrain|XPHB} for your enemies, unless the swarm has the {@condition Incapacitated|XPHB} condition or its {@variantrule Speed|XPHB} is reduced to 0."
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vermin Dominion",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "className": "Druid",
+  "classSource": "XPHB",
+  "subclassShortName": "Vermin",
+  "subclassSource": "DnDBeyondDrops",
+  "level": 14,
+  "header": 2,
+  "entries": [
+   "Your {@subclassFeature Vermin Companions|Druid|XPHB|Vermin|DnDBeyondDrops|3} feature grants the following benefits while you have a familiar with a swarm form summoned.",
+   {
+    "type": "entries",
+    "name": "Biting Assault",
+    "entries": [
+     "When your swarm familiar deals damage using Biting Menace, the target must succeed on a Strength saving throw against your spell save DC or have the {@condition Prone|XPHB} condition."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Swarm Defense",
+    "entries": [
+     "While {@subclassFeature Vermin Protectors|Druid|XPHB|Vermin|DnDBeyondDrops|10} is active, you gain {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage."
+    ]
+   }
+  ]
+ },
+ {
   "name": "Vermin Lord",
   "source": "GrimHollowPG24",
   "page": 87,
@@ -39888,6 +40083,35 @@
      ]
     ]
    }
+  ]
+ },
+ {
+  "name": "Vermin Protectors",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "className": "Druid",
+  "classSource": "XPHB",
+  "subclassShortName": "Vermin",
+  "subclassSource": "DnDBeyondDrops",
+  "level": 10,
+  "header": 2,
+  "entries": [
+   "As a {@variantrule Bonus Action|XPHB}, you can manifest a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} that appears as a swarm of intangible nature spirits (appearing as vermin of your choice) that surrounds you for 10 minutes. It ends early if you dismiss it (no action required), manifest it again, or have the {@condition Incapacitated|XPHB} condition. While active, the spirits confer the following benefits.",
+   {
+    "type": "entries",
+    "name": "Cloak of Scurrying Limbs",
+    "entries": [
+     "When you manifest the {@variantrule Emanation [Area of Effect]|XPHB|Emanation}, you can take the {@action Disengage|XPHB} and {@action Dash|XPHB} actions as part of that {@variantrule Bonus Action|XPHB}. While the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} is active, you can take a {@variantrule Bonus Action|XPHB} to take both of those actions."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Infectious Bites",
+    "entries": [
+     "When you hit a creature with a melee or ranged attack roll or your swarm familiar deals damage using Biting Menace, you can confer an infestation of your spirit swarm to the target. The target must succeed on a Constitution saving throw against your spell save DC, or it takes {@damage 1d8} Necrotic damage and is pushed 10 feet away from you."
+    ]
+   },
+   "Once you use this feature, you can't do so again until you finish a {@variantrule Long Rest|XPHB}. You can also restore a use of the feature by expending a use of {@classFeature Wild Shape|Druid|XPHB|2|XPHB} (no action required)."
   ]
  },
  {

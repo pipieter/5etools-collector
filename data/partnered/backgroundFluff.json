@@ -2056,6 +2056,25 @@
   ]
  },
  {
+  "name": "Flaming Fist Outcast",
+  "source": "DnDBeyondDrops",
+  "entries": [
+   "Whether you joined the Flaming Fist's ranks or only aspired to don the red and gold heraldry, you are unwelcome within that mercenary company. You might have been rejected for political disagreements with those leading in Ulder Ravengard's absence or even with the grand duke himself; you might have been deemed incapable of following orders. Turned away by the Flaming Fist, you now must find a different path to survive."
+  ],
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/backgrounds/Flaming Fist Outcast.webp"
+    },
+    "width": 1700,
+    "height": 631,
+    "credit": "Luca Bancone"
+   }
+  ]
+ },
+ {
   "name": "Forest-Dweller",
   "source": "TLotRR",
   "entries": [
@@ -2347,6 +2366,13 @@
   "source": "HumblewoodCampaignSetting",
   "entries": [
    "Despite the inherent vertical aspects of birdfolk culture, you have always felt safer and more at peace with your feet firmly planted on the soil. You are practical and level-headed, but due to your different perspective on the world, other bird-folk see you as quirky or unsettling. Your unique insight allows you to connect with the humblefolk who live under the forest canopy in ways perch-dwelling birdfolk cannot."
+  ]
+ },
+ {
+  "name": "Guild Debtor",
+  "source": "DnDBeyondDrops",
+  "entries": [
+   "You owe the Guild, a criminal syndicate that runs the Lower City of Baldur's Gate. The Guild might have granted you something valuable, such as an important item or the life of a loved one. Or maybe you borrowed money from a kingpin, who now demands your service or coin, whichever you can provide. Until you settle things with The Guild, you have concealed your identity and live in fear of premature discovery."
   ]
  },
  {

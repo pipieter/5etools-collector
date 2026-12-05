@@ -2355,6 +2355,46 @@
   "hasFluffImages": true
  },
  {
+  "name": "Circle of Vermin",
+  "shortName": "Vermin",
+  "source": "DnDBeyondDrops",
+  "className": "Druid",
+  "classSource": "XPHB",
+  "page": "2026-12-03",
+  "edition": "one",
+  "additionalSpells": [
+   {
+    "prepared": {
+     "3": [
+      "animal friendship|xphb",
+      "animal messenger|xphb",
+      "expeditious retreat|xphb",
+      "pass without trace|xphb"
+     ],
+     "5": [
+      "conjure animals|xphb",
+      "fear|xphb"
+     ],
+     "7": [
+      "conjure vermin|dndbeyonddrops",
+      "phantasmal killer|xphb"
+     ],
+     "9": [
+      "insect plague|xphb",
+      "yolande's regal presence|xphb"
+     ]
+    }
+   }
+  ],
+  "subclassFeatures": [
+   "Circle of Vermin|Druid|XPHB|Vermin|DnDBeyondDrops|3",
+   "Strengthened Swarm|Druid|XPHB|Vermin|DnDBeyondDrops|6",
+   "Vermin Protectors|Druid|XPHB|Vermin|DnDBeyondDrops|10",
+   "Vermin Dominion|Druid|XPHB|Vermin|DnDBeyondDrops|14"
+  ],
+  "hasFluffImages": true
+ },
+ {
   "name": "Circle of Wicker",
   "shortName": "Wicker",
   "source": "CrookedMoon14",

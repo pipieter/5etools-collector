@@ -25940,6 +25940,22 @@
   }
  },
  {
+  "name": "Foiling Wedge",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "rarity": "common",
+  "wondrous": true,
+  "entries": [
+   "This coin-size wedge is as thin as parchment paper yet appears to be made of impossibly hard wood. As a {@action Magic|XPHB} action, you can insert the wedge into the seam at which an unlocked chest, door, window, or other lockable container or fixture opens. Thereafter, if the wedged object is locked or affected by the {@spell Arcane Lock|XPHB} spell, you can remove the wedge to cast the {@spell Knock|XPHB} spell, targeting the object. The wedge is destroyed as soon as it is removed."
+  ],
+  "attachedSpells": [
+   "knock|xphb"
+  ],
+  "miscTags": [
+   "CNS"
+  ]
+ },
+ {
   "name": "Fool's Lamp",
   "source": "GriffonsSaddlebag2",
   "page": 82,
@@ -51093,6 +51109,19 @@
   }
  },
  {
+  "name": "Portable Window",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "rarity": "common",
+  "wondrous": true,
+  "entries": [
+   "As a {@action Magic|XPHB} action, you can attach this flat, circular, 5-inch-diameter disc to a flat surface. The disc then disappears, and the surface it was attached to becomes semipermeable to a depth or thickness of 5 feet. Air, gases, and sound can pass through this opening, but liquids and solids can't. The opening is imperceptible and can't be seen through. After 8 hours, the surface reconstitutes itself."
+  ],
+  "miscTags": [
+   "CNS"
+  ]
+ },
+ {
   "name": "Pot Lid",
   "source": "ObojimaTallGrass",
   "page": 157,
@@ -58323,6 +58352,62 @@
   "wondrous": true,
   "entries": [
    "You can use a {@action Magic|XPHB} action to spread this salt on a {@b 5-foot} square area within {@b 10 feet} of you. Ice up to 1-foot thick in that area instantly melts."
+  ]
+ },
+ {
+  "name": "Salting Stick",
+  "source": "DnDBeyondDrops",
+  "page": "2026-12-03",
+  "type": "M|XPHB",
+  "rarity": "rare",
+  "reqAttune": "by a Druid or Ranger",
+  "reqAttuneTags": [
+   {
+    "class": "druid"
+   },
+   {
+    "class": "ranger"
+   }
+  ],
+  "weight": 4,
+  "weaponCategory": "simple",
+  "property": [
+   "V|XPHB"
+  ],
+  "mastery": [
+   "Topple|XPHB"
+  ],
+  "dmg1": "1d6",
+  "dmgType": "B",
+  "dmg2": "1d8",
+  "recharge": "dawn",
+  "rechargeAmount": "{@dice 1d6 + 1}",
+  "charges": 6,
+  "staff": true,
+  "entries": [
+   "While holding this sturdy walking stick, you gain the following benefits.",
+   {
+    "type": "entries",
+    "name": "Spellcasting Focus",
+    "entries": [
+     "You can use the stick as a {@item Druidic Focus|XPHB} for your spells."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Thirst Quencher",
+    "entries": [
+     "You need to drink only one-eighth of a gallon of water per day to avoid gaining {@condition Exhaustion|XPHB} levels from dehydration."
+    ]
+   },
+   {
+    "type": "entries",
+    "name": "Wounding Salt",
+    "entries": [
+     "This sturdy walking stick has 6 charges. While holding the stick, you can take a {@action Magic|XPHB} action and expend 1 charge to spray magical salt in a 15-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. Each creature in the {@variantrule Cone [Area of Effect]|XPHB|Cone} makes a {@dc 15} Dexterity saving throw, taking {@damage 4d8} Acid damage on a failed save or half as much damage on a successful one.",
+     "The stick regains {@dice 1d6 + 1} expended charges daily at dawn. If you expend the last charge, roll {@dice 1d20}. On a 1, the stick crumbles into a pile of salt and is destroyed."
+    ]
+   }
   ]
  },
  {
