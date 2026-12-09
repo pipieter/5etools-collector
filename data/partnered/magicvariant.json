@@ -8719,6 +8719,112 @@
   }
  },
  {
+  "name": "Weapon of Blasting",
+  "type": "GV|XDMG",
+  "requires": [
+   {
+    "weaponCategory": "simple"
+   },
+   {
+    "weaponCategory": "martial"
+   }
+  ],
+  "inherits": {
+   "nameSuffix": " of Blasting",
+   "source": "PartneredFPW1",
+   "rarity": "unknown (magic)",
+   "reqAttune": true,
+   "entries": [
+    "When you hit a creature with this weapon, the target must succeed on a DC 15 Strength saving throw or be moved 15 feet away from you in a straight line. You must be laughing maniacally while using the weapon to activate the blasting effect. {@i ({@adventure Everybody Dies at Turtle Bay|PartneredFPW1|12})}"
+   ]
+  }
+ },
+ {
+  "name": "Weapon of Cruelty",
+  "type": "GV|XDMG",
+  "requires": [
+   {
+    "weaponCategory": "simple"
+   },
+   {
+    "weaponCategory": "martial"
+   }
+  ],
+  "inherits": {
+   "nameSuffix": " of Cruelty",
+   "source": "PartneredFPW1",
+   "rarity": "unknown (magic)",
+   "reqAttune": true,
+   "entries": [
+    "When you hit a creature with this weapon, it screams out a horrible insult at the target. In addition to taking normal damage, the target must succeed on a DC 15 Wisdom saving throw or suffer Disadvantage on its next attack, saving throw, or ability check. {@i ({@adventure Everybody Dies at Turtle Bay|PartneredFPW1|12})}"
+   ]
+  },
+  "hasFluffImages": true
+ },
+ {
+  "name": "Weapon of Destruction",
+  "type": "GV|XDMG",
+  "requires": [
+   {
+    "weaponCategory": "simple"
+   },
+   {
+    "weaponCategory": "martial"
+   }
+  ],
+  "inherits": {
+   "nameSuffix": " of Destruction",
+   "source": "PartneredFPW1",
+   "rarity": "unknown (magic)",
+   "reqAttune": true,
+   "entries": [
+    "You can invoke great destructive power when you wield this weapon, causing triple damage on a successful hit. The power requires a magical word or phrase to be uttered, which you choose when you attune to it. Once used, this power cannot be used again until you finish a Long Rest. {@i ({@adventure Everybody Dies at Turtle Bay|PartneredFPW1|12})}"
+   ]
+  }
+ },
+ {
+  "name": "Weapon of Floating",
+  "type": "GV|XDMG",
+  "requires": [
+   {
+    "weaponCategory": "simple"
+   },
+   {
+    "weaponCategory": "martial"
+   }
+  ],
+  "inherits": {
+   "nameSuffix": " of Floating",
+   "source": "PartneredFPW1",
+   "rarity": "unknown (magic)",
+   "reqAttune": true,
+   "entries": [
+    "When you hit a creature with this weapon, you are subjected to the effects of the {@spell Levitate|XPHB} spell, rising vertically up to 20 feet and remaining there for 10 minutes or until you end the spell as a free action. Once used, this power cannot be used again until you finish a Long Rest. {@i ({@adventure Everybody Dies at Turtle Bay|PartneredFPW1|12})}"
+   ]
+  }
+ },
+ {
+  "name": "Weapon of Living Through It",
+  "type": "GV|XDMG",
+  "requires": [
+   {
+    "weaponCategory": "simple"
+   },
+   {
+    "weaponCategory": "martial"
+   }
+  ],
+  "inherits": {
+   "nameSuffix": " of Living Through It",
+   "source": "PartneredFPW1",
+   "rarity": "unknown (magic)",
+   "reqAttune": true,
+   "entries": [
+    "While holding this weapon, you receive a +5 bonus to AC and gain 5 {@variantrule Temporary Hit Points|XPHB}, which last until they are depleted or you finish a Long Rest. While holding the weapon, you suffer the unfortunate side effect of sounding wildly overconfident, no matter what you say. {@i ({@adventure Everybody Dies at Turtle Bay|PartneredFPW1|12})}"
+   ]
+  }
+ },
+ {
   "name": "Weapon of Mooring",
   "type": "GV|XDMG",
   "requires": [
@@ -8859,6 +8965,45 @@
     ]
    }
   }
+ },
+ {
+  "name": "Weapon of Unrealized Ambition",
+  "type": "GV|XDMG",
+  "requires": [
+   {
+    "weaponCategory": "simple"
+   },
+   {
+    "weaponCategory": "martial"
+   }
+  ],
+  "inherits": {
+   "nameSuffix": " of Unrealized Ambition",
+   "source": "PartneredFPW1",
+   "rarity": "very rare",
+   "reqAttune": true,
+   "entries": [
+    "When you attune to this item, it appears as a weapon in which you have proficiency and remains in that form until another creature attunes to it. As a free action once per Long Rest, you can Awaken the weapon with a command word, at which point the weapon becomes sentient for 1 hour with the following traits:",
+    {
+     "type": "entries",
+     "name": "Sentience",
+     "entries": [
+      "The weapon is a sentient, Neutral Good weapon with an Intelligence of 8, a Wisdom of 7, and a Charisma of 8. It has hearing and {@sense Darkvision|XPHB} out to a range of 120 feet."
+     ]
+    },
+    "The weapon can speak, read, and understand all the languages you know, and it can communicate with you telepathically.",
+    {
+     "type": "entries",
+     "name": "Personality",
+     "entries": [
+      "Forged by Huzzah the Maddening, the weapon believes itself to be all-powerful and expects perfection from its wielder. The weapon is unwise and has no patience for its wielder or understanding of the wider world."
+     ]
+    },
+    "While Awakened, the weapon deals an additional 1 point of fire, ice, radiant, or electrical damage (DM's choice) on every hit.",
+    "After 1 hour, the weapon becomes a normal, nonmagical weapon of the same type it became when it was Awakened. {@i ({@adventure Everybody Conveniently Dies in a Cemetery|PartneredFPW1|4})}"
+   ]
+  },
+  "hasFluffImages": true
  },
  {
   "name": "Weapon of Verdict",

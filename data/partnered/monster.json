@@ -22517,6 +22517,60 @@
   "hasFluffImages": true
  },
  {
+  "name": "Banger Mash",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Bugbear Warrior",
+   "source": "XMM",
+   "_mod": {
+    "group": "remove",
+    "trait": [
+     {
+      "mode": "replaceTxt",
+      "replace": "the bugbear",
+      "with": "Banger Mash",
+      "flags": "i"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "it is grappling",
+      "with": "she is grappling"
+     }
+    ],
+    "action": {
+     "mode": "replaceArr",
+     "replace": "Light Hammer",
+     "items": {
+      "name": "Morningstar",
+      "entries": [
+       "{@atkr m} {@hit 5} (with {@variantrule Advantage|XPHB} if the target is {@condition Grappled|XPHB} by Banger Mash), reach 10 ft. {@h}12 ({@damage 2d8 + 3}) Piercing damage."
+      ]
+     }
+    },
+    "treasure": "remove"
+   }
+  },
+  "gear": [
+   "hide armor|xphb",
+   "morningstar|xphb"
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/tokens/Banger Mash.webp"
+  },
+  "damageTags": [
+   "B",
+   "P"
+  ],
+  "miscTags": [
+   "MA",
+   "MLW",
+   "RCH"
+  ]
+ },
+ {
   "name": "Bar Brawl",
   "source": "TalesFromTheShadows",
   "size": [
@@ -31635,6 +31689,111 @@
   ],
   "hasFluff": true,
   "hasFluffImages": true
+ },
+ {
+  "name": "Bob",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "size": [
+   "M"
+  ],
+  "type": {
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ]
+  },
+  "alignment": [
+   "C",
+   "N"
+  ],
+  "ac": [
+   14
+  ],
+  "hp": {
+   "average": 90,
+   "formula": "12d8 + 36"
+  },
+  "speed": {
+   "walk": 40
+  },
+  "str": 18,
+  "dex": 12,
+  "con": 17,
+  "int": 9,
+  "wis": 11,
+  "cha": 9,
+  "save": {
+   "str": "+7",
+   "dex": "+6",
+   "con": "+6"
+  },
+  "skill": {
+   "athletics": "+10"
+  },
+  "passive": 10,
+  "languages": [
+   "Common"
+  ],
+  "cr": "5",
+  "gear": [
+   {
+    "item": "battleaxe|xphb",
+    "quantity": 2
+   }
+  ],
+  "trait": [
+   {
+    "name": "Reckless",
+    "entries": [
+     "At the start of his turn, Bob can gain {@variantrule Advantage|XPHB} on all melee attack rolls during that turn, but attack rolls against him have {@variantrule Advantage|XPHB} until the start of his next turn."
+    ]
+   },
+   {
+    "name": "Brute",
+    "entries": [
+     "A melee weapon deals one extra die of its damage when Bob hits with it (included in the attack)."
+    ]
+   },
+   {
+    "name": "Unarmored Defense",
+    "entries": [
+     "While Bob is wearing no armor and wielding no shield, his AC includes his Constitution modifier."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "Bob makes three melee attacks with his Battleaxes \"Love\" and \"Hate.\""
+    ]
+   },
+   {
+    "name": "Battleaxe",
+    "entries": [
+     "{@atkr m} {@hit 7} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) Slashing damage."
+    ]
+   }
+  ],
+  "traitTags": [
+   "Brute",
+   "Reckless"
+  ],
+  "actionTags": [
+   "Multiattack"
+  ],
+  "languageTags": [
+   "C"
+  ],
+  "damageTags": [
+   "S"
+  ],
+  "miscTags": [
+   "MA",
+   "MLW"
+  ]
  },
  {
   "name": "Bodil",
@@ -65869,6 +66028,163 @@
   "hasFluff": true
  },
  {
+  "name": "Demogorgon",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Demogorgon",
+   "source": "MPMM"
+  },
+  "ac": [
+   22
+  ],
+  "senses": [
+   "Truesight 120 ft."
+  ],
+  "immune": [
+   "poison",
+   "bludgeoning",
+   "piercing",
+   "slashing"
+  ],
+  "languages": [
+   "all; telepathy 120 ft."
+  ],
+  "spellcasting": [
+   {
+    "name": "Spellcasting",
+    "type": "spellcasting",
+    "headerEntries": [
+     "Demogorgon casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 23}):"
+    ],
+    "will": [
+     "{@spell Detect Magic|XPHB}",
+     "{@spell Major Image|XPHB}"
+    ],
+    "daily": {
+     "3e": [
+      "{@spell Dispel Magic|XPHB}",
+      "{@spell Fear|XPHB}",
+      "{@spell Telekinesis|XPHB}"
+     ],
+     "1e": [
+      "{@spell Feeblemind}",
+      "{@spell Project Image|XPHB}"
+     ]
+    },
+    "ability": "cha",
+    "displayAs": "action"
+   }
+  ],
+  "trait": [
+   {
+    "name": "Legendary Resistance (3/Day)",
+    "entries": [
+     "If Demogorgon fails a saving throw, he can choose to succeed instead."
+    ]
+   },
+   {
+    "name": "Magic Resistance",
+    "entries": [
+     "Demogorgon has {@variantrule Advantage|XPHB} on saving throws against spells and other magical effects."
+    ]
+   },
+   {
+    "name": "Two Heads",
+    "entries": [
+     "Demogorgon has {@variantrule Advantage|XPHB} on saving throws against being {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, {@condition Stunned|XPHB}, or knocked {@condition Unconscious|XPHB}."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "Demogorgon makes two Tentacle attacks. He can replace one attack with a use of Gaze."
+    ]
+   },
+   {
+    "name": "Tentacle",
+    "entries": [
+     "{@atkr m} {@hit 17} to hit, reach 10 ft., one target. {@h}28 ({@damage 3d12 + 9}) Force damage. {@actSave con} {@dc 23}, if the target is a creature. {@actSaveFail} The target's {@variantrule Hit Points|XPHB|Hit Point} maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a {@variantrule Long Rest|XPHB}. The target dies if its {@variantrule Hit Points|XPHB|Hit Point} maximum is reduced to 0."
+    ]
+   },
+   {
+    "name": "Gaze",
+    "entries": [
+     "Demogorgon turns his magical gaze toward one creature he can see within 120 feet of him. {@actSave wis} {@dc 23}. {@actSaveFail} The target suffers one of the following effects (choose one or roll a {@dice d6}):",
+     {
+      "type": "list",
+      "style": "list-hang-notitle",
+      "items": [
+       {
+        "type": "item",
+        "name": "1–2: Beguiling Gaze",
+        "entries": [
+         "The target is {@condition Stunned|XPHB} until the start of Demogorgon's next turn or until Demogorgon is no longer within line of sight."
+        ]
+       },
+       {
+        "type": "item",
+        "name": "3–4: Confusing Gaze",
+        "entries": [
+         "The target suffers the effect of the {@spell Confusion|XPHB} spell without making a saving throw. The effect lasts until the start of Demogorgon's next turn. Demogorgon doesn't need to {@status Concentration|XPHB|Concentrate} on the spell."
+        ]
+       },
+       {
+        "type": "item",
+        "name": "5–6: Hypnotic Gaze",
+        "entries": [
+         "The target is {@condition Charmed|XPHB} by Demogorgon until the start of Demogorgon's next turn. Demogorgon chooses how the {@condition Charmed|XPHB} target uses its action, {@variantrule Reaction|XPHB}, and movement."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "legendary": [
+   {
+    "name": "Gaze",
+    "entries": [
+     "Demogorgon uses Gaze and must use either Beguiling Gaze or Confusing Gaze."
+    ]
+   },
+   {
+    "name": "Tail",
+    "entries": [
+     "{@atkr m} {@hit 17} to hit, reach 15 ft., one target. {@h}20 ({@damage 2d10 + 9}) Bludgeoning damage plus 11 ({@damage 2d10}) Necrotic damage."
+    ]
+   },
+   {
+    "name": "Cast a Spell (Costs 2 Uses)",
+    "entries": [
+     "Demogorgon uses Spellcasting."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Demogorgon",
+   "source": "MPMM"
+  },
+  "miscTags": [
+   "HPR",
+   "MA",
+   "RCH"
+  ],
+  "conditionInflictSpell": [
+   "frightened",
+   "restrained"
+  ],
+  "savingThrowForcedSpell": [
+   "intelligence",
+   "strength",
+   "wisdom"
+  ],
+  "hasFluff": true
+ },
+ {
   "name": "Demon Lord Akyishigal",
   "source": "ToB1-2023",
   "page": 74,
@@ -71767,6 +72083,63 @@
   }
  },
  {
+  "name": "Dolgaunt",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Dolgaunt",
+   "source": "ERLW",
+   "_mod": {
+    "trait": {
+     "mode": "replaceTxt",
+     "replace": "@condition incapacitated(?=\\x7d)",
+     "with": "@condition Incapacitated|XPHB",
+     "tagInsensitive": true
+    }
+   }
+  },
+  "ac": [
+   16
+  ],
+  "senses": [
+   "Blindsight 120 ft. (blind beyond this radius)"
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The dolgaunt makes two Tentacle attacks and two Unarmed Strikes. Up to two Tentacle attacks can be replaced by Vitality Drain."
+    ]
+   },
+   {
+    "name": "Tentacle",
+    "entries": [
+     "{@atkr m} {@hit 6} to hit, reach 15 ft., one target. {@h}7 ({@damage 1d6 + 4}) Bludgeoning damage. The target is {@condition Grappled|XPHB} (escape {@dc 12}) if it is a Large or smaller creature. Until this Grapple ends, the dolgaunt can't use the same tentacle on another target. The dolgaunt has two tentacles."
+    ]
+   },
+   {
+    "name": "Unarmed Strike",
+    "entries": [
+     "{@atkr m} {@hit 6} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d4 + 4}) Bludgeoning damage."
+    ]
+   },
+   {
+    "name": "Vitality Drain",
+    "entries": [
+     "{@actSave con} {@dc 11}, one creature {@condition Grappled|XPHB} by a tentacle of the dolgaunt. {@actSaveFail} The target takes 9 ({@damage 2d8}) Necrotic damage, and the dolgaunt regains a number of {@variantrule Hit Points|XPHB} equal to half the Necrotic damage taken."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Dolgaunt",
+   "source": "ERLW"
+  },
+  "miscTags": [
+   "MA",
+   "RCH"
+  ],
+  "hasFluffImages": true
+ },
+ {
   "name": "Dolguul",
   "source": "FoEQuickstone",
   "page": 197,
@@ -74051,6 +74424,49 @@
   "hasToken": true,
   "hasFluff": true,
   "hasFluffImages": true
+ },
+ {
+  "name": "Dragonnel",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Dragonnel",
+   "source": "FTD",
+   "_mod": {
+    "trait": {
+     "mode": "replaceTxt",
+     "replace": "opportunity attack",
+     "with": "{@action Opportunity Attack|XPHB}"
+    }
+   }
+  },
+  "ac": [
+   13
+  ],
+  "senses": [
+   "Blindsight 30 ft.",
+   "Darkvision 120 ft."
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The dragonnel makes two Rend attacks."
+    ]
+   },
+   {
+    "name": "Rend",
+    "entries": [
+     "{@atkr m} {@hit 5} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) Slashing damage."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Dragonnel",
+   "source": "FTD"
+  },
+  "miscTags": [
+   "MA"
+  ]
  },
  {
   "name": "Drakkenheim Sewer Gator",
@@ -78978,6 +79394,118 @@
   "hasFluff": true
  },
  {
+  "name": "Dyrrn",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Dyrrn",
+   "source": "ERLW",
+   "_mod": {
+    "trait": [
+     {
+      "mode": "replaceTxt",
+      "replace": "psychic damage",
+      "with": "Psychic damage"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "radiant damage",
+      "with": "Radiant damage"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "@condition stunned(?=\\x7d)",
+      "with": "@condition Stunned|XPHB",
+      "tagInsensitive": true
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "advantage",
+      "with": "{@variantrule Advantage|XPHB}"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "hit points",
+      "with": "{@variantrule Hit Points|XPHB}"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "bonus action",
+      "with": "{@variantrule Bonus Action|XPHB}"
+     }
+    ],
+    "damageTagsLegendary": "remove",
+    "conditionInflictLegendary": "remove",
+    "savingThrowForcedLegendary": "remove"
+   }
+  },
+  "ac": [
+   21
+  ],
+  "senses": [
+   "Truesight 120 ft."
+  ],
+  "languages": [
+   "Deep Speech; telepathy 120 ft."
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "Dyrrn makes one Tentacle Whip attack and uses its Corruption once. Dyrrn can replace its Tentacle Whip attack with Extract Brain if it has a creature {@condition Grappled|XPHB}."
+    ]
+   },
+   {
+    "name": "Tentacle Whip",
+    "entries": [
+     "{@atkr m} {@hit 15} to hit, reach 10 ft., one target. {@h}24 ({@damage 3d10 + 8}) Slashing damage. If the target is a Medium or smaller creature, it has the {@condition Grappled|XPHB} condition (escape {@dc 23}), is pulled into an unoccupied space within 5 feet of Dyrrn, and must succeed on a {@dc 23} Intelligence saving throw or have the {@condition Stunned|XPHB} condition until this Grapple ends. Dyrrn can't use the same Tentacle Whip on another target until this Grapple ends. Dyrrn has two tentacle whips."
+    ]
+   },
+   {
+    "name": "Corruption",
+    "entries": [
+     "{@actSave con} {@dc 23}, one creature Dyrrn can see within 60 feet of it. {@actSaveFail} 22 ({@damage 4d6 + 8}) Necrotic damage and the target becomes corrupted for 1 minute. A corrupted creature's flesh twists in alien ways. The creature has {@variantrule Disadvantage|XPHB} on attack rolls, its {@variantrule Speed|XPHB} is reduced by half, and if it tries to cast a spell, it must first succeed on a {@dc 15} Intelligence check or the spell fails and is wasted. The corrupted creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+    ]
+   },
+   {
+    "name": "Extract Brain",
+    "entries": [
+     "{@atkr m} {@hit 15} to hit, reach 5 ft., one {@condition Incapacitated|XPHB} creature {@condition Grappled|XPHB} by Dyrrn. {@h}55 ({@damage 10d10}) Piercing damage. If this damage reduces the target to 0 {@variantrule Hit Points|XPHB}, Dyrrn kills the target by extracting and devouring its brain."
+    ]
+   }
+  ],
+  "legendary": [
+   {
+    "name": "Tentacle Whip",
+    "entries": [
+     "Dyrrn makes one attack with its Tentacle Whip."
+    ]
+   },
+   {
+    "name": "Spawn Aberration (Costs 2 Uses)",
+    "entries": [
+     "Dyrrn regurgitates an {@creature intellect devourer|XMM} in an unoccupied space within 5 feet of it. The intellect devourer is under Dyrrn's control and acts immediately after Dyrrn in the {@variantrule Initiative|XPHB} order."
+    ]
+   },
+   {
+    "name": "Mind Blast (Costs 3 Uses)",
+    "entries": [
+     "{@actSave int} {@dc 23}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} emanating from Dyrrn. {@actSaveFail} 30 ({@damage 5d8 + 8}) Psychic damage and the target has the {@condition Stunned|XPHB} condition for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Dyrrn",
+   "source": "ERLW"
+  },
+  "miscTags": [
+   "MLW",
+   "RCH"
+  ],
+  "hasFluff": true
+ },
+ {
   "name": "Eala",
   "source": "ToB1-2023",
   "page": 152,
@@ -80525,6 +81053,79 @@
   "hasFluffImages": true
  },
  {
+  "name": "Elder Brain Dragon",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Elder Brain Dragon",
+   "source": "FTD"
+  },
+  "ac": [
+   17
+  ],
+  "senses": [
+   "Blindsight 120 ft."
+  ],
+  "languages": [
+   "Deep Speech",
+   "Draconic; telepathy 5 miles"
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The dragon makes one Bite attack, two Claw attacks, and one Tentacle attack."
+    ]
+   },
+   {
+    "name": "Bite",
+    "entries": [
+     "{@atkr m} {@hit 15} to hit, reach 15 ft., one target. {@h}19 ({@damage 2d10 + 8}) Piercing damage plus 11 ({@damage 2d10}) Psychic damage."
+    ]
+   },
+   {
+    "name": "Claw",
+    "entries": [
+     "{@atkr m} {@hit 15} to hit, reach 10 ft., one target. {@h}11 ({@damage 1d6 + 8}) Slashing damage."
+    ]
+   },
+   {
+    "name": "Tentacle",
+    "entries": [
+     "{@atkr m} {@hit 15} to hit, reach 15 ft., one creature. {@h}12 ({@damage 1d8 + 8}) Psychic damage. If the target is Huge or smaller, it is {@condition Grappled|XPHB} (escape {@dc 18}). The dragon can have up to four targets {@condition Grappled|XPHB} at a time."
+    ]
+   },
+   {
+    "name": "Tadpole Brine Breath {@recharge 5}",
+    "entries": [
+     "{@actSave con} {@dc 22}, each creature in a 120 foot {@variantrule Line [Area of Effect]|XPHB|Line} that is 15 feet wide. {@actSaveFail} 55 ({@damage 10d10}) Psychic damage. {@actSaveSuccess} Half damage. On a success or failure, if the creature isn't a Construct or an Undead, it becomes infested with illithid tadpoles. While infested, the creature takes 16 ({@damage 3d10}) Psychic damage at the start of each of its turns. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself after it succeeds on three of these saves. If the creature is targeted by magic that ends a curse or restores 40 {@variantrule Hit Points|XPHB} or more, the tadpoles infesting the creature are killed instantly, ending the effect on the creature. If a Humanoid is reduced to 0 {@variantrule Hit Points|XPHB} while infested, the creature is stable but remains {@condition Unconscious|XPHB} for {@dice 6d12} hours. When the period of Unconsciousness ends, the creature transforms into a {@creature mind flayer|XMM} (see the {@book Monster Manual|XMM}) with all its {@variantrule Hit Points|XPHB}. Casting a {@spell Wish|XPHB} spell on the {@condition Unconscious|XPHB} creature rids it of the infestation and prevents it from turning into a mind flayer."
+    ]
+   }
+  ],
+  "legendary": [
+   {
+    "name": "Tentacle",
+    "entries": [
+     "The dragon makes one Tentacle attack."
+    ]
+   },
+   {
+    "name": "Shatter Concentration (Costs 2 Uses)",
+    "entries": [
+     "The dragon targets a creature it is {@variantrule Grappling|XPHB}. The target's {@status Concentration|XPHB} on a spell it has cast or an ability it is maintaining ends, and the target takes 19 ({@damage 3d12}) Psychic damage."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Elder Brain Dragon",
+   "source": "FTD"
+  },
+  "miscTags": [
+   "MA",
+   "RCH"
+  ],
+  "hasFluff": true
+ },
+ {
   "name": "Elder Dragon Frog",
   "source": "ObojimaTallGrass",
   "page": 284,
@@ -80824,6 +81425,115 @@
   ],
   "savingThrowForced": [
    "dexterity"
+  ],
+  "hasFluff": true
+ },
+ {
+  "name": "Elder Oblex",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Elder Oblex",
+   "source": "MPMM",
+   "_mod": {
+    "alignmentPrefix": "remove",
+    "spellcasting": [
+     {
+      "mode": "replaceTxt",
+      "replace": "\\boblex\\b",
+      "with": "elder oblex"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "@spell ([^|\\x7d]+)(?=\\x7d)",
+      "with": "@spell $1|XPHB",
+      "props": [
+       "will",
+       "daily"
+      ],
+      "tagInsensitive": true
+     }
+    ],
+    "trait": [
+     {
+      "mode": "replaceTxt",
+      "replace": "\\boblex\\b",
+      "with": "elder oblex"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "fire damage",
+      "with": "Fire damage"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "disadvantage",
+      "with": "{@variantrule Disadvantage|XPHB}"
+     }
+    ],
+    "bonus": {
+     "mode": "replaceTxt",
+     "replace": "\\boblex\\b",
+     "with": "elder oblex"
+    }
+   }
+  },
+  "senses": [
+   "Blindsight 60 ft. (blind beyond this radius)"
+  ],
+  "languages": [
+   "Abyssal",
+   "Common",
+   "Deep Speech",
+   "Draconic",
+   "Dwarvish",
+   "Goblin",
+   "Infernal"
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The elder oblex makes two Pseudopod attacks, and it uses Eat Memories."
+    ]
+   },
+   {
+    "name": "Pseudopod",
+    "entries": [
+     "{@atkr m} {@hit 7} to hit, reach 10 ft., one target. {@h}17 ({@damage 4d6 + 3}) Bludgeoning damage plus 14 ({@damage 4d6}) Psychic damage."
+    ]
+   },
+   {
+    "name": "Eat Memories",
+    "entries": [
+     "{@actSave wis} {@dc 18}, one creature the elder oblex can see within 5 feet of it. {@actSaveFail} 44 ({@damage 8d10}) Psychic damage and the target becomes memory drained until it finishes a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB} or until it benefits from the {@spell Greater Restoration|XPHB} or {@spell Heal|XPHB} spell. Constructs, Oozes, Plants, and Undead succeed on the save automatically. While memory drained, the target must roll a {@dice d4} and subtract the number rolled from its ability checks and attack rolls. Each time the target is memory drained beyond the first, the die size increases by one: the {@dice d4} becomes a {@dice d6}, the {@dice d6} becomes a {@dice d8}, and so on until the die becomes a {@dice d20}, at which point the target becomes {@condition Unconscious|XPHB} for 1 hour. The effect then ends. The elder oblex learns all the languages a memory-drained target knows and gains all its skill proficiencies."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Elder Oblex",
+   "source": "MPMM"
+  },
+  "languageTags": [
+   "AB",
+   "C",
+   "D",
+   "DR",
+   "DS",
+   "GO",
+   "I"
+  ],
+  "miscTags": [
+   "MA",
+   "RCH"
+  ],
+  "conditionInflictSpell": [
+   "charmed",
+   "incapacitated",
+   "restrained"
+  ],
+  "savingThrowForcedSpell": [
+   "strength",
+   "wisdom"
   ],
   "hasFluff": true
  },
@@ -107753,6 +108463,79 @@
   "foundryTokenScale": 1.5
  },
  {
+  "name": "Giff",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Giff",
+   "source": "MPMM"
+  },
+  "ac": [
+   16
+  ],
+  "trait": [
+   {
+    "name": "Firearms Knowledge",
+    "entries": [
+     "The giff's mastery of its weapons enables it to ignore the {@itemProperty LD|XPHB|Loading} property of muskets and pistols."
+    ]
+   },
+   {
+    "name": "Headfirst Charge",
+    "entries": [
+     "The giff can try to knock a creature over; if the giff moves at least 20 feet in a straight line that ends within 5 feet of a Large or smaller creature, that creature must succeed on a {@dc 14} Strength saving throw or take 7 ({@damage 2d6}) Bludgeoning damage and be knocked {@condition Prone|XPHB}."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The giff makes two Longsword, Musket, or Pistol attacks."
+    ]
+   },
+   {
+    "name": "Longsword",
+    "entries": [
+     "{@atkr m} {@hit 6} to hit, reach 5 ft., one target. {@h}8 ({@damage 1d8 + 4}) Slashing damage, or 9 ({@damage 1d10 + 4}) Slashing damage if used with two hands."
+    ]
+   },
+   {
+    "name": "Musket",
+    "entries": [
+     "{@atkr r} {@hit 4} to hit, range 40/120 ft., one target. {@h}8 ({@damage 1d12 + 2}) Piercing damage."
+    ]
+   },
+   {
+    "name": "Pistol",
+    "entries": [
+     "{@atkr r} {@hit 4} to hit, range 30/90 ft., one target. {@h}7 ({@damage 1d10 + 2}) Piercing damage."
+    ]
+   },
+   {
+    "name": "Fragmentation Grenade (1/Day)",
+    "entries": [
+     "The giff throws a grenade up to 60 feet. {@actSave dex} {@dc 15}, each creature within 20 feet of the grenade's detonation. {@actSaveFail} 17 ({@damage 5d6}) Piercing damage. {@actSaveSuccess} Half damage."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Giff",
+   "source": "MPMM"
+  },
+  "attachedItems": [
+   "longsword|xphb",
+   "musket|dmg",
+   "pistol|dmg"
+  ],
+  "miscTags": [
+   "AOE",
+   "MA",
+   "MLW",
+   "RA",
+   "RNG"
+  ]
+ },
+ {
   "name": "Gil Hopper",
   "isNpc": true,
   "isNamedCreature": true,
@@ -127012,6 +127795,74 @@
   "hasFluffImages": true
  },
  {
+  "name": "Hemlock Harris (Adult Blue Dracolich)",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Dracolich",
+   "source": "XMM",
+   "_mod": {
+    "*": [
+     {
+      "mode": "replaceTxt",
+      "replace": "the dracolich(?= is destroyed| gains a new body)",
+      "with": "she"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "as it,",
+      "with": "as her,"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "\\(level 2 version\\)\\. The dracolich",
+      "with": "(level 2 version). She"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "the dracolich",
+      "with": "Hemlock",
+      "flags": "i"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "\\bit(?= can choose| makes one Rend attack)",
+      "with": "she"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "It can replace",
+      "with": "She can replace"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "(regaining all |half |the start of )its\\b",
+      "with": "$1her"
+     }
+    ],
+    "action": {
+     "mode": "appendArr",
+     "items": {
+      "name": "Shape-Shift",
+      "entries": [
+       "Hemlock shape-shifts to resemble a humanoid she has seen, or back into her true form. Her game statistics, other than her size and {@variantrule Speed|XPHB}, are the same in each form. Any equipment she is wearing or carrying isn't transformed. She reverts to her true form if she dies."
+      ]
+     }
+    },
+    "treasure": "remove",
+    "savingThrowForcedLegendary": "remove"
+   }
+  },
+  "size": [
+   "G"
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/tokens/Hemlock Harris (Adult Blue Dracolich).webp"
+  }
+ },
+ {
   "name": "Hemonculus",
   "source": "CrookedMoon24",
   "page": 587,
@@ -129274,6 +130125,47 @@
    "wisdom"
   ],
   "hasFluff": true,
+  "hasFluffImages": true
+ },
+ {
+  "name": "Hobgoblin Bouncer",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Hobgoblin Warrior",
+   "source": "XMM",
+   "_mod": {
+    "group": "remove",
+    "trait": {
+     "mode": "replaceTxt",
+     "replace": "The hobgoblin has",
+     "with": "The hobgoblin bouncer has"
+    },
+    "action": {
+     "mode": "removeArr",
+     "names": "Longbow"
+    },
+    "treasure": "remove"
+   }
+  },
+  "hp": {
+   "average": 16,
+   "formula": "3d8 + 3"
+  },
+  "gear": [
+   "half plate armor|xphb",
+   "longsword|xphb"
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/tokens/Hobgoblin Bouncer.webp"
+  },
+  "damageTags": [
+   "S"
+  ],
+  "miscTags": [
+   "MA",
+   "MLW"
+  ],
   "hasFluffImages": true
  },
  {
@@ -180311,6 +181203,92 @@
   "foundryTokenScale": 2
  },
  {
+  "name": "Mind Flayer Prophet",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Mind Flayer Prophet",
+   "source": "PaBTSO",
+   "_mod": {
+    "initiative": "remove",
+    "spellcasting": {
+     "mode": "replaceTxt",
+     "replace": "@spell ([^|\\x7d]+)(?=\\x7d)",
+     "with": "@spell $1|XPHB",
+     "props": [
+      "will",
+      "daily"
+     ],
+     "tagInsensitive": true
+    },
+    "trait": [
+     {
+      "mode": "replaceTxt",
+      "replace": "advantage",
+      "with": "{@variantrule Advantage|XPHB}"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "initiative",
+      "with": "{@variantrule Initiative|XPHB}"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "@condition incapacitated(?=\\x7d)",
+      "with": "@condition Incapacitated|XPHB",
+      "tagInsensitive": true
+     }
+    ]
+   }
+  },
+  "ac": [
+   17
+  ],
+  "senses": [
+   "Darkvision 120 ft."
+  ],
+  "languages": [
+   "Deep Speech",
+   "Undercommon; telepathy 120 ft."
+  ],
+  "action": [
+   {
+    "name": "Tentacles",
+    "entries": [
+     "{@atkr m} {@hit 8} to hit, reach 5 ft., one creature. {@h}16 ({@damage 2d10 + 5}) Psychic damage. If the target is Medium or smaller, it has the {@condition Grappled|XPHB} condition (escape {@dc 16}) and must succeed on a {@dc 16} Intelligence saving throw or have the {@condition Stunned|XPHB} condition until the Grapple ends."
+    ]
+   },
+   {
+    "name": "Extract Brain",
+    "entries": [
+     "{@atkr m} {@hit 8} to hit, reach 5 ft., one Humanoid {@condition Grappled|XPHB} by the mind flayer. {@h}55 ({@damage 10d10}) Piercing damage. If this damage reduces the target to 0 {@variantrule Hit Points|XPHB}, the mind flayer kills it by extracting and devouring its brain."
+    ]
+   },
+   {
+    "name": "Mind Whip {@recharge 5}",
+    "entries": [
+     "{@actSave int} {@dc 16}, up to two creatures it can see within 60 feet of itself. {@actSaveFail} 23 ({@damage 4d8 + 5}) Psychic damage and have the {@condition Stunned|XPHB} condition for 1 minute. A {@condition Stunned|XPHB} target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Mind Flayer Prophet",
+   "source": "PaBTSO"
+  },
+  "miscTags": [
+   "MA",
+   "MLW"
+  ],
+  "conditionInflict": [
+   "grappled",
+   "stunned"
+  ],
+  "savingThrowForcedSpell": [
+   "constitution",
+   "wisdom"
+  ],
+  "hasFluffImages": true
+ },
+ {
   "name": "Mind Leech",
   "source": "MonstersOfDrakkenheim",
   "page": 205,
@@ -209353,6 +210331,59 @@
   ]
  },
  {
+  "name": "Princess Rusa",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Rakshasa",
+   "source": "XMM",
+   "_mod": {
+    "*": {
+     "mode": "replaceTxt",
+     "replace": "the rakshasa",
+     "with": "Princess Rusa",
+     "flags": "i"
+    },
+    "spellcasting.0.daily.1e": {
+     "mode": "prependArr",
+     "items": "{@spell Dominate person|XPHB}"
+    },
+    "trait": [
+     {
+      "mode": "replaceTxt",
+      "replace": "(miss |observe )(?:it|the rakshasa)",
+      "with": "$1her"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "\\bits\\b",
+      "with": "her"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "\\bit\\b",
+      "with": "she"
+     }
+    ],
+    "treasure": "remove"
+   }
+  },
+  "vulnerable": [
+   {
+    "special": "Piercing damage from weapons wielded by creatures under the effect of a Bless spell"
+   }
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/tokens/Princess Rusa.webp"
+  },
+  "conditionInflictSpell": [
+   "charmed",
+   "invisible"
+  ]
+ },
+ {
   "name": "Principle of Growth",
   "source": "FleeMortals",
   "page": 98,
@@ -229613,6 +230644,112 @@
   ],
   "hasFluff": true,
   "hasFluffImages": true
+ },
+ {
+  "name": "Sam the Gazer",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Gazer",
+   "source": "MPMM",
+   "_mod": {
+    "alignmentPrefix": "remove",
+    "trait": [
+     {
+      "mode": "replaceTxt",
+      "replace": "the gazer",
+      "with": "Sam",
+      "flags": "i"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "@skill Insight(?=\\x7d)",
+      "with": "@skill Insight|XPHB",
+      "tagInsensitive": true
+     },
+     {
+      "mode": "prependArr",
+      "items": {
+       "name": "Aggressive",
+       "entries": [
+        "As a {@variantrule Bonus Action|XPHB}, Sam can move up to its {@variantrule Speed|XPHB} toward a hostile creature that it can see."
+       ]
+      }
+     }
+    ],
+    "bonus": "remove"
+   }
+  },
+  "int": 8,
+  "senses": [
+   "Darkvision 60 ft."
+  ],
+  "languages": [
+   "Common"
+  ],
+  "action": [
+   {
+    "name": "Bite",
+    "entries": [
+     "{@atkr m} {@hit 5} to hit, reach 5 ft., one target. {@h}1 Piercing damage."
+    ]
+   },
+   {
+    "name": "Eye Rays",
+    "entries": [
+     "Sam shoots two of the following magical eye rays at random (reroll duplicates), choosing one or two targets it can see within 60 feet of it:",
+     {
+      "type": "list",
+      "style": "list-hang-notitle",
+      "items": [
+       {
+        "type": "item",
+        "name": "1: Dazing Ray",
+        "entries": [
+         "{@actSave wis} {@dc 12}. {@actSaveFail} The target has the {@condition Charmed|XPHB} condition until the start of Sam's next turn. While the target is {@condition Charmed|XPHB} in this way, its {@variantrule Speed|XPHB} is halved, and it has {@variantrule Disadvantage|XPHB} on attack rolls."
+        ]
+       },
+       {
+        "type": "item",
+        "name": "2: Fear Ray",
+        "entries": [
+         "{@actSave wis} {@dc 12}. {@actSaveFail} The target has the {@condition Frightened|XPHB} condition until the start of Sam's next turn."
+        ]
+       },
+       {
+        "type": "item",
+        "name": "3: Frost Ray",
+        "entries": [
+         "{@actSave dex} {@dc 12}. {@actSaveFail} 10 ({@damage 3d6}) Cold damage."
+        ]
+       },
+       {
+        "type": "item",
+        "name": "4: Telekinetic Ray",
+        "entries": [
+         "{@actSave str} {@dc 17}. {@actSaveFail} The target is moved up to 30 feet directly away from Sam. If the target is an object weighing 10 pounds or less that isn't being worn or carried, Sam moves it up to 30 feet in any direction. Sam can also exert fine control on objects with this ray, such as manipulating a simple tool or opening a container."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/tokens/Sam the Gazer.webp"
+  },
+  "traitTags": [
+   "Aggressive",
+   "Mimicry"
+  ],
+  "languageTags": [
+   "C"
+  ],
+  "miscTags": [
+   "MA"
+  ]
  },
  {
   "name": "Sanctified Knight",
@@ -250745,6 +251882,63 @@
   ]
  },
  {
+  "name": "Society of Sensation Muse",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Society of Sensation Muse",
+   "source": "MPP",
+   "_mod": {
+    "spellcasting": {
+     "mode": "replaceTxt",
+     "replace": "@spell ([^|\\x7d]+)(?=\\x7d)",
+     "with": "@spell $1|XPHB",
+     "props": [
+      "will",
+      "daily"
+     ],
+     "tagInsensitive": true
+    }
+   }
+  },
+  "ac": [
+   14
+  ],
+  "gear": [
+   "leather armor|xphb"
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The muse makes two Beguiling Resonance attacks."
+    ]
+   },
+   {
+    "name": "Beguiling Resonance",
+    "entries": [
+     "{@atkr m,r} {@hit 5} to hit, reach 5 ft. or range 90 ft., one target. {@h}9 ({@damage 2d8}) Psychic damage. If the target is a creature, it must succeed on a {@dc 13} Charisma saving throw or have {@variantrule Disadvantage|XPHB} on the next attack roll it makes until the end of its next turn."
+    ]
+   }
+  ],
+  "bonus": [
+   {
+    "name": "Enchanting Presence",
+    "entries": [
+     "{@actSave wis} {@dc 13}, each creature within 30 feet of the muse. {@actSaveFail} The creature has the {@condition Charmed|XPHB} condition for 1 minute. {@actSaveSuccess} The creature becomes immune to any muse's Enchanting Presence for 24 hours. Whenever the muse deals damage to the {@condition Charmed|XPHB} creature, the {@condition Charmed|XPHB} creature can repeat the saving throw, ending the effect on itself on a success."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Society of Sensation Muse",
+   "source": "MPP"
+  },
+  "miscTags": [
+   "AOE",
+   "MA",
+   "RA"
+  ]
+ },
+ {
   "name": "Soda Slime",
   "source": "ObojimaTallGrass",
   "page": 320,
@@ -252263,6 +253457,96 @@
   "hasFluff": true,
   "hasFluffImages": true,
   "foundryTokenScale": 1.4
+ },
+ {
+  "name": "Space Clown",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Space Clown",
+   "source": "BAM",
+   "_mod": {
+    "spellcasting": {
+     "mode": "replaceTxt",
+     "replace": "@spell ([^|\\x7d]+)(?=\\x7d)",
+     "with": "@spell $1|XPHB",
+     "props": [
+      "will",
+      "daily"
+     ],
+     "tagInsensitive": true
+    },
+    "bonus": [
+     {
+      "mode": "replaceTxt",
+      "replace": "@status concentration\\|\\|concentrating(?=\\x7d)",
+      "with": "@status Concentration|XPHB|Concentrating",
+      "tagInsensitive": true
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "@status concentration(?=\\x7d)",
+      "with": "@status Concentration|XPHB",
+      "tagInsensitive": true
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "@skill Insight(?=\\x7d)",
+      "with": "@skill Insight|XPHB",
+      "tagInsensitive": true
+     }
+    ]
+   }
+  },
+  "senses": [
+   "Darkvision 60 ft."
+  ],
+  "trait": [
+   {
+    "name": "Dying Burst",
+    "entries": [
+     "When the clown drops to 0 {@variantrule Hit Points|XPHB}, it pops like a balloon, releasing a splash of putrid, corrosive ichor. {@actSave dex} {@dc 12}, each creature within 5 feet of the clown when it bursts. {@actSaveFail} 10 ({@damage 3d6}) Acid damage. {@actSaveSuccess} Half damage only."
+    ]
+   },
+   {
+    "name": "Squeakers",
+    "entries": [
+     "The clown wears shoes that squeak when it walks. The squeaking can be heard out to a range of 30 feet. The squeaking is Silenced while the clown's Phantasmal Form is in effect."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Shock",
+    "entries": [
+     "{@atkr m} {@hit 5} to hit, reach 5 ft., one target. {@h}17 ({@damage 4d6 + 3}) Lightning damage."
+    ]
+   },
+   {
+    "name": "Ray Gun",
+    "entries": [
+     "{@atkr r} {@hit 5} to hit, range 120 ft., one creature. {@h}7 ({@dice 2d6}) Psychic. {@actSave wis} {@dc 12}, if the target is a Humanoid with an Intelligence score of 3 or higher. {@actSaveFail} The target perceives everything it sees or hears as hilariously funny and is {@condition Incapacitated|XPHB} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Space Clown",
+   "source": "BAM"
+  },
+  "damageTags": [
+   "A",
+   "L"
+  ],
+  "miscTags": [
+   "AOE",
+   "MA",
+   "RA"
+  ],
+  "conditionInflictSpell": [
+   "charmed"
+  ],
+  "savingThrowForcedSpell": [
+   "wisdom"
+  ]
  },
  {
   "name": "Spark",
@@ -259035,6 +260319,196 @@
   "hasFluffImages": true
  },
  {
+  "name": "Storm Child",
+  "source": "PartneredFPW1",
+  "size": [
+   "S"
+  ],
+  "type": "elemental",
+  "alignment": [
+   "N"
+  ],
+  "ac": [
+   15
+  ],
+  "hp": {
+   "average": 45,
+   "formula": "6d10 + 12"
+  },
+  "speed": {
+   "walk": 10,
+   "fly": {
+    "number": 90,
+    "condition": "(hover)"
+   },
+   "canHover": true
+  },
+  "str": 10,
+  "dex": 20,
+  "con": 14,
+  "int": 8,
+  "wis": 10,
+  "cha": 6,
+  "senses": [
+   "Darkvision 60 ft."
+  ],
+  "passive": 10,
+  "resist": [
+   "bludgeoning",
+   "lightning",
+   "piercing",
+   "slashing"
+  ],
+  "immune": [
+   "poison",
+   "thunder"
+  ],
+  "conditionImmune": [
+   "exhaustion",
+   "grappled",
+   "paralyzed",
+   "petrified",
+   "poisoned",
+   "prone",
+   "restrained",
+   "unconscious"
+  ],
+  "languages": [
+   "Common",
+   "Giant",
+   "Primordial (Auran)"
+  ],
+  "cr": "2",
+  "trait": [
+   {
+    "name": "Air Form",
+    "entries": [
+     "The storm child can enter a creature's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The storm child makes two Thunderous Slam attacks."
+    ]
+   },
+   {
+    "name": "Thunderous Slam",
+    "entries": [
+     "{@atkr m} {@hit 6}, reach 5 ft. {@h}9 ({@damage 2d8}) Thunder damage."
+    ]
+   },
+   {
+    "name": "Whirlwind {@recharge 4}",
+    "entries": [
+     "{@actSave str} {@dc 13}, one Medium or smaller creature in the storm child's space. {@actSaveFail} 12 ({@damage 2d10 + 1}) Thunder damage, and the target is pushed up to 20 feet straight away from the storm child and has the {@condition Prone|XPHB} condition. {@actSaveSuccess} Half damage only."
+    ]
+   }
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/tokens/Storm Child.webp"
+  },
+  "senseTags": [
+   "D"
+  ],
+  "actionTags": [
+   "Multiattack"
+  ],
+  "languageTags": [
+   "AU",
+   "C",
+   "GI",
+   "P"
+  ],
+  "damageTags": [
+   "T"
+  ],
+  "miscTags": [
+   "MA"
+  ],
+  "conditionInflict": [
+   "prone"
+  ],
+  "savingThrowForced": [
+   "strength"
+  ],
+  "hasFluffImages": true
+ },
+ {
+  "name": "Storm Giant Quintessent",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Storm Giant Quintessent",
+   "source": "MPMM",
+   "_mod": {
+    "savingThrowForcedLegendary": "remove"
+   }
+  },
+  "alignmentPrefix": "typically ",
+  "senses": [
+   "Truesight 60 ft."
+  ],
+  "resist": [
+   "cold",
+   "bludgeoning",
+   "piercing",
+   "slashing"
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The giant makes two Lightning Sword attacks, or it uses Wind Javelin twice."
+    ]
+   },
+   {
+    "name": "Lightning Sword",
+    "entries": [
+     "{@atkr m} {@hit 14} to hit, reach 15 ft., one target. {@h}40 ({@damage 9d6 + 9}) Lightning damage."
+    ]
+   },
+   {
+    "name": "Wind Javelin",
+    "entries": [
+     "The giant coalesces wind into a javelin-like form and hurls it at a creature it can see within 600 feet of it. The javelin deals 19 ({@damage 3d6 + 9}) Force damage to the target, striking unerringly. The javelin disappears after it hits."
+    ]
+   }
+  ],
+  "legendary": [
+   {
+    "name": "Gust",
+    "entries": [
+     "{@actSave str} {@dc 18}, one creature it can see within 60 feet of it. The giant creates a magical gust of wind around the target. {@actSaveFail} The target is moved up to 20 feet in any horizontal direction the giant chooses."
+    ]
+   },
+   {
+    "name": "Thunderbolt (Costs 2 Uses)",
+    "entries": [
+     "{@actSave dex} {@dc 18}, one creature it can see within 600 feet of it. {@actSaveFail} 22 ({@damage 4d10}) Thunder damage Success: Half damage."
+    ]
+   },
+   {
+    "name": "One with the Storm (Costs 3 Uses)",
+    "entries": [
+     "The giant vanishes, dispersing itself into the storm surrounding its lair. The giant can end this effect at the start of any of its turns, becoming a giant once more and appearing in any location it chooses within its lair. While dispersed, the giant can't take any actions other than lair actions, and it can't be targeted by attacks, spells, or other effects. The giant can't use this ability outside its lair, nor can it use this ability if another creature is using a {@spell Control Weather|XPHB} spell or similar magic to quell the storm."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Storm Giant Quintessent",
+   "source": "MPMM"
+  },
+  "miscTags": [
+   "MA",
+   "MLW",
+   "RCH"
+  ],
+  "hasFluff": true
+ },
+ {
   "name": "Storm Spirit",
   "source": "GriffonsSaddlebag2",
   "page": 406,
@@ -259436,6 +260910,242 @@
    "dexterity"
   ],
   "hasFluff": true
+ },
+ {
+  "name": "Strahd von Zarovich",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Strahd von Zarovich",
+   "source": "CoS",
+   "_mod": {
+    "savingThrowForcedLegendary": "remove"
+   }
+  },
+  "type": "undead",
+  "ac": [
+   16
+  ],
+  "senses": [
+   "Darkvision 120 ft."
+  ],
+  "resist": [
+   "necrotic",
+   "bludgeoning",
+   "piercing",
+   "slashing"
+  ],
+  "spellcasting": [
+   {
+    "name": "Spellcasting",
+    "type": "spellcasting",
+    "headerEntries": [
+     "Strahd casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save {@dc 18}):"
+    ],
+    "daily": {
+     "4e": [
+      "{@spell comprehend languages|XPHB}",
+      "{@spell fog cloud|XPHB}",
+      "{@spell sleep|XPHB}"
+     ],
+     "3e": [
+      "{@spell detect thoughts|XPHB}",
+      "{@spell gust of wind|XPHB}",
+      "{@spell mirror image|XPHB}",
+      "{@spell animate dead|XPHB}",
+      "{@spell Fireball|XPHB}",
+      "{@spell nondetection|XPHB}",
+      "{@spell blight|XPHB}",
+      "{@spell greater invisibility|XPHB}",
+      "{@spell polymorph|XPHB}"
+     ],
+     "1e": [
+      "{@spell animate objects|XPHB}",
+      "{@spell scrying|XPHB}"
+     ]
+    },
+    "spells": {
+     "0": {
+      "spells": [
+       "{@spell mage hand|XPHB}",
+       "{@spell prestidigitation|XPHB}",
+       "{@spell ray of frost|XPHB}"
+      ]
+     }
+    },
+    "ability": "int"
+   }
+  ],
+  "trait": [
+   {
+    "name": "Shapechanger",
+    "entries": [
+     "If Strahd isn't in running water or sunlight, he can use his action to polymorph into a Tiny bat, a Medium wolf, or a Medium cloud of mist, or back into his true form. While in bat or wolf form, Strahd can't speak. In bat form, his walking {@variantrule Speed|XPHB} is 5 feet, and he has a flying {@variantrule Speed|XPHB} of 30 feet. In wolf form, his walking {@variantrule Speed|XPHB} is 40 feet. His statistics, other than his size and {@variantrule Speed|XPHB}, are unchanged. Anything he is wearing transforms with him, but nothing he is carrying does. He reverts to his true form if he dies. While in mist form, Strahd can't take any actions, speak, or manipulate objects. He is weightless, has a flying {@variantrule Speed|XPHB} of 20 feet, can hover, and can enter a hostile creature's space and stop there. In addition, if air can pass through a space, the mist can do so without squeezing, and he can't pass through water. He has {@variantrule Advantage|XPHB} on Strength, Dexterity, and Constitution saving throws, and he is immune to all nonmagical damage, except the damage he takes from sunlight."
+    ]
+   },
+   {
+    "name": "Legendary Resistance (3/Day)",
+    "entries": [
+     "If Strahd fails a saving throw, he can choose to succeed instead."
+    ]
+   },
+   {
+    "name": "Misty Escape",
+    "entries": [
+     "When Strahd drops to 0 {@variantrule Hit Points|XPHB} outside his coffin, he transforms into a cloud of mist (as in the Shapechanger trait) instead of falling {@condition Unconscious|XPHB}, provided that he isn't in running water or sunlight. If he can't transform, he is destroyed. While he has 0 {@variantrule Hit Points|XPHB} in mist form, he can't revert to his vampire form, and he must reach his coffin within 2 hours or be destroyed. Once in his coffin, he reverts to his vampire form. He is then {@condition Paralyzed|XPHB} until he regains at least 1 {@variantrule Hit Points|XPHB|Hit Point}. After 1 hour in his coffin with 0 {@variantrule Hit Points|XPHB}, he regains 1 {@variantrule Hit Points|XPHB|Hit Point}."
+    ]
+   },
+   {
+    "name": "Regeneration",
+    "entries": [
+     "Strahd regains 20 {@variantrule Hit Points|XPHB} at the start of his turn if he has at least 1 {@variantrule Hit Points|XPHB|Hit Point} and isn't in running water or sunlight. If he takes Radiant damage or damage from holy water, this trait doesn't function at the start of his next turn."
+    ]
+   },
+   {
+    "name": "Spider Climb",
+    "entries": [
+     "Strahd can climb difficult surfaces, including upside down on ceilings, without having to make an ability check."
+    ]
+   },
+   {
+    "name": "Vampire Weaknesses",
+    "entries": [
+     "Strahd has the following flaws:",
+     "{@spell Forbiddance|XPHB}. He can't enter a residence without an invitation from one of the occupants.",
+     "Harmed by Running Water. He takes 20 Acid damage if he ends his turn in running water.",
+     "Stake to the Heart. If a Piercing weapon made of wood is driven into his heart while he is {@condition Incapacitated|XPHB} in his coffin, he is {@condition Paralyzed|XPHB} until the stake is removed.",
+     "Sunlight Hypersensitivity. While in sunlight, Strahd takes 20 Radiant damage at the start of his turn, and he has {@variantrule Disadvantage|XPHB} on attack rolls and ability checks."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack (Vampire Form Only)",
+    "entries": [
+     "Strahd makes two attacks, only one of which can be a Bite attack."
+    ]
+   },
+   {
+    "name": "Unarmed Strike (Vampire or Wolf Form Only)",
+    "entries": [
+     "{@atkr m} {@hit 9} to hit, reach 5 ft., one target. {@h}8 ({@damage 1d8 + 4}) Slashing damage plus 14 ({@damage 4d6}) Necrotic damage. If the target is a creature, Strahd can Grapple it (escape {@dc 18}) instead of dealing the Slashing damage."
+    ]
+   },
+   {
+    "name": "Bite",
+    "entries": [
+     "{@atkr m} {@hit 9} to hit, reach 5 ft., one willing creature, or a creature that is {@condition Grappled|XPHB} by Strahd, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}. {@h}7 ({@damage 1d6 + 4}) Piercing damage plus 10 ({@damage 3d6}) Necrotic damage. The target's {@variantrule Hit Points|XPHB|Hit Point} maximum is reduced by an amount equal to the Necrotic damage taken, and Strahd regains {@variantrule Hit Points|XPHB} equal to that amount. The reduction lasts until the target finishes a {@variantrule Long Rest|XPHB}. The target dies if its {@variantrule Hit Points|XPHB|Hit Point} maximum is reduced to 0. A humanoid slain in this way and then buried in the ground rises the following night as a {@creature vampire spawn|XMM} under Strahd's control."
+    ]
+   },
+   {
+    "name": "Charm",
+    "entries": [
+     "{@actSave wis} {@dc 17}, one humanoid Strahd can see within 30 feet of him. {@actSaveFail} The target has the {@condition Charmed|XPHB} condition. The {@condition Charmed|XPHB} target regards Strahd as a trusted friend to be heeded and protected. The target isn't under Strahd's control, but it takes Strahd's requests and actions in the most favorable way and lets Strahd bite it. Each time Strahd or his companions do anything harmful to the target, it can repeat the saving throw, ending the effect on itself on a success. Otherwise, the effect lasts 24 hours or until Strahd is destroyed, is on a different plane of existence than the target, or takes a {@variantrule Bonus Action|XPHB} to end the effect."
+    ]
+   },
+   {
+    "name": "Children of the Night (1/Day)",
+    "entries": [
+     "Strahd magically calls {@dice 2d4} {@creature Swarm of Bats|XMM|swarms of bats} or {@creature Swarm of Rats|XMM|swarms of rats}, provided that the sun isn't up. While outdoors, Strahd can call {@dice 3d6} {@creature Wolf|XMM|wolves} instead. The called creatures arrive in {@dice 1d4} rounds, acting as allies of Strahd and obeying his spoken commands. The beasts remain for 1 hour, until Strahd dies, or until he dismisses them as a {@variantrule Bonus Action|XPHB}."
+    ]
+   }
+  ],
+  "legendary": [
+   {
+    "name": "Move",
+    "entries": [
+     "Strahd moves up to his {@variantrule Speed|XPHB} without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}."
+    ]
+   },
+   {
+    "name": "Unarmed Strike",
+    "entries": [
+     "Strahd makes one {@variantrule Unarmed Strike|XPHB}."
+    ]
+   },
+   {
+    "name": "Bite (Costs 2 Uses)",
+    "entries": [
+     "Strahd makes one Bite attack."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Strahd von Zarovich",
+   "source": "RHW"
+  },
+  "spellcastingTags": [
+   "O"
+  ],
+  "miscTags": [
+   "HPR",
+   "MA"
+  ],
+  "conditionInflictSpell": [
+   "incapacitated",
+   "invisible",
+   "unconscious"
+  ],
+  "hasFluff": true
+ },
+ {
+  "name": "Strahd Zombie",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Strahd Zombie",
+   "source": "CoS"
+  },
+  "senses": [
+   "Darkvision 60 ft."
+  ],
+  "languages": [
+   "understands Common plus one other language but can't speak"
+  ],
+  "trait": [
+   {
+    "name": "Loathsome Limbs",
+    "entries": [
+     "Whenever the zombie takes at least 5 Bludgeoning or Slashing damage at one time, roll a {@dice d20} to determine what else happens to it:",
+     "1–8: One leg is severed from the zombie if it has any legs left.",
+     "9–16: One arm is severed from the zombie if it has any arms left.",
+     "17–20: The zombie is decapitated.",
+     "If the zombie is reduced to 0 {@variantrule Hit Points|XPHB}, all parts of it die. Until then, a severed part acts on the zombie's {@variantrule Initiative|XPHB} and has its own action and movement. A severed part has AC 8. Any damage it takes is subtracted from the zombie's {@variantrule Hit Points|XPHB}. A severed leg is unable to attack and has a {@variantrule Speed|XPHB} of 5 feet. A severed arm has a {@variantrule Speed|XPHB} of 5 feet and can make one claw attack on its turn, with {@variantrule Disadvantage|XPHB} on the attack roll. Each time the zombie loses an arm, it loses a Claw attack. If its head is severed, the zombie loses its Bite attack and its body is {@condition Blinded|XPHB} unless the head can see it. The severed head has a {@variantrule Speed|XPHB} of 0 feet. It can make a Bite attack, but only against a target in its space. The zombie's {@variantrule Speed|XPHB} is halved if it's missing a leg. If it loses both legs, it falls {@condition Prone|XPHB}. If it has both arms, it can crawl. With only one arm, it can still crawl, but its {@variantrule Speed|XPHB} is halved. With no arms or legs, its {@variantrule Speed|XPHB} is 0 feet, and it can't benefit from bonuses to {@variantrule Speed|XPHB}."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The zombie makes three attacks: one with its Bite and two with its Claws."
+    ]
+   },
+   {
+    "name": "Bite",
+    "entries": [
+     "{@atkr m} {@hit 3} to hit, reach 5 ft., one target. {@h}3 ({@damage 1d4 + 1}) Piercing damage."
+    ]
+   },
+   {
+    "name": "Claw",
+    "entries": [
+     "{@atkr m} {@hit 3} to hit, reach 5 ft., one target. {@h}4 ({@damage 1d6 + 1}) Slashing damage."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Strahd Zombie",
+   "source": "CoS"
+  },
+  "languageTags": [
+   "C",
+   "CS",
+   "X"
+  ],
+  "miscTags": [
+   "MA"
+  ]
  },
  {
   "name": "Streetfighter",
@@ -274557,6 +276267,182 @@
   "hasFluffImages": true
  },
  {
+  "name": "The Lord of Blades",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "The Lord of Blades",
+   "source": "ERLW",
+   "_mod": {
+    "shortName": "remove"
+   }
+  },
+  "ac": [
+   19
+  ],
+  "conditionImmune": [
+   "charmed",
+   "exhaustion",
+   "frightened"
+  ],
+  "spellcasting": [
+   {
+    "name": "Spellcasting",
+    "type": "spellcasting",
+    "headerEntries": [
+     "The Lord of Blades casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save {@dc 18}):"
+    ],
+    "will": [
+     {
+      "entry": "{@spell Fire Bolt|XPHB}",
+      "hidden": true
+     }
+    ],
+    "daily": {
+     "4e": [
+      "{@spell expeditious retreat|XPHB}",
+      "{@spell sanctuary|XPHB}",
+      "{@spell Thunderwave|XPHB}"
+     ],
+     "3e": [
+      "{@spell blur|XPHB}",
+      "{@spell heat metal|XPHB}",
+      "{@spell scorching ray|XPHB}",
+      "{@spell see Invisibility|XPHB}",
+      "{@spell dispel magic|XPHB}",
+      "{@spell fly|XPHB}",
+      "{@spell haste|XPHB}",
+      "{@spell freedom of movement|XPHB}",
+      "{@spell Mordenkainen's faithful hound|XPHB}"
+     ],
+     "2e": [
+      "{@spell animate objects|XPHB}",
+      "{@spell wall of Force|XPHB}"
+     ]
+    },
+    "spells": {
+     "0": {
+      "spells": [
+       "{@spell Fire bolt|XPHB} (see \"Actions\" below)",
+       "{@spell mage hand|XPHB}",
+       "{@spell mending|XPHB}",
+       "{@spell prestidigitation|XPHB}"
+      ]
+     }
+    },
+    "ability": "int"
+   }
+  ],
+  "trait": [
+   {
+    "name": "Adamantine Plating",
+    "entries": [
+     "Any {@variantrule Critical Hit|XPHB} against the Lord of Blades becomes a normal hit."
+    ]
+   },
+   {
+    "name": "Bladed Armor",
+    "entries": [
+     "A creature that Grapples the Lord of Blades or is {@condition Grappled|XPHB} by him takes 13 ({@damage 3d8}) Slashing damage. A creature takes 13 ({@damage 3d8}) Slashing damage if it starts its turn grappling or being {@condition Grappled|XPHB} by the Lord of Blades."
+    ]
+   },
+   {
+    "name": "Charge",
+    "entries": [
+     "If the Lord of Blades moves at least 10 feet straight toward a target and then hits it with his adamantine sixblade on the same turn, the target takes an extra 11 ({@damage 2d10}) Slashing damage. {@actSave str} {@dc 19}, if the target is a creature. {@actSaveFail} The creature is pushed up to 10 feet away and has the {@condition Prone|XPHB} condition."
+    ]
+   },
+   {
+    "name": "Warforged Resilience",
+    "entries": [
+     "The Lord of Blades has {@variantrule Advantage|XPHB} on saving throws against being {@condition Poisoned|XPHB}, is immune to disease, and magic can't put him to sleep."
+    ]
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The Lord of Blades makes three attacks: two with his Adamantine Sixblade and one with his Bladed Wings."
+    ]
+   },
+   {
+    "name": "Adamantine Sixblade",
+    "entries": [
+     "{@atkr m} {@hit 11} to hit, reach 10 ft., one target. {@h}21 ({@damage 3d10 + 5}) Slashing damage plus 7 ({@damage 2d6}) Force damage."
+    ]
+   },
+   {
+    "name": "Bladed Wings",
+    "entries": [
+     "{@atkr m} {@hit 11} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}8 ({@damage 1d6 + 5}) Slashing damage."
+    ]
+   },
+   {
+    "name": "Fire Bolt (Cantrip)",
+    "entries": [
+     "{@atkr r} {@hit 10} to hit, range 120 ft., one target. {@h}22 ({@damage 4d10}) Fire damage."
+    ]
+   }
+  ],
+  "legendary": [
+   {
+    "name": "Attack",
+    "entries": [
+     "The Lord of Blades makes one Melee attack."
+    ]
+   },
+   {
+    "name": "Cantrip",
+    "entries": [
+     "The Lord of Blades casts one of his cantrips."
+    ]
+   },
+   {
+    "name": "Cast a Spell (Costs 2 Uses)",
+    "entries": [
+     "The Lord of Blades casts a spell of 2nd-level or lower from his spell list that takes 1 action to cast."
+    ]
+   },
+   {
+    "name": "Blade Dash (Costs 3 Uses)",
+    "entries": [
+     "The Lord of Blades moves up to his {@variantrule Speed|XPHB} without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}, then makes one attack with his Adamantine Sixblade. He can make one Bladed Wings attack against each creature he moves past."
+    ]
+   }
+  ],
+  "token": {
+   "name": "The Lord of Blades",
+   "source": "ERLW"
+  },
+  "damageTagsSpell": [
+   "B",
+   "F",
+   "O",
+   "P",
+   "S",
+   "T"
+  ],
+  "spellcastingTags": [
+   "O"
+  ],
+  "miscTags": [
+   "MA",
+   "RA",
+   "RCH"
+  ],
+  "conditionInflictSpell": [
+   "incapacitated"
+  ],
+  "savingThrowForcedSpell": [
+   "constitution",
+   "dexterity",
+   "wisdom"
+  ],
+  "hasFluff": true
+ },
+ {
   "name": "The Lord of Fools",
   "isNamedCreature": true,
   "source": "CrookedMoon24",
@@ -285686,6 +287572,65 @@
   "hasFluffImages": true
  },
  {
+  "name": "Uncle Marcus",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Flameskull",
+   "source": "XMM",
+   "_mod": {
+    "*": {
+     "mode": "replaceTxt",
+     "replace": "the flameskull",
+     "with": "Uncle Marcus",
+     "flags": "i"
+    },
+    "spellcasting.0.daily": "remove",
+    "spellcasting": {
+     "mode": "replaceTxt",
+     "replace": "one of the following spells",
+     "with": "the following spell"
+    },
+    "trait": [
+     {
+      "mode": "replaceTxt",
+      "replace": "\\bits\\b",
+      "with": "his"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "\\bit\\b",
+      "with": "he"
+     }
+    ],
+    "action": "remove",
+    "treasure": "remove",
+    "actionTags": "remove",
+    "damageTags": "remove",
+    "damageTagsSpell": "remove",
+    "savingThrowForcedSpell": "remove"
+   }
+  },
+  "languages": [
+   "Common",
+   "Elvish",
+   "Infernal"
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/tokens/Uncle Marcus.webp"
+  },
+  "languageTags": [
+   "C",
+   "E",
+   "I"
+  ],
+  "miscTags": [
+   "AOE"
+  ]
+ },
+ {
   "name": "Uncontained Growth",
   "source": "MonstersOfDrakkenheim",
   "page": 221,
@@ -289216,6 +291161,95 @@
    }
   },
   "hasFluff": true
+ },
+ {
+  "name": "Vashon Dumiay",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Champion",
+   "source": "MPMM",
+   "_mod": {
+    "*": {
+     "mode": "replaceTxt",
+     "replace": "the champion",
+     "with": "Vashon",
+     "flags": "i"
+    },
+    "trait": {
+     "mode": "appendArr",
+     "items": {
+      "name": "Special Equipment",
+      "entries": [
+       "Vashon wears a {@item Cloak of Misty Step|PartneredFPW1}. This cloak can hold up to 3 charges. While wearing it, he can use a {@variantrule Bonus Action|XPHB} to expend 1 of its charges to cast {@spell Misty Step|XPHB}. The cloak regains {@dice 1d3} expended charges daily at dawn."
+      ]
+     }
+    },
+    "bonus": {
+     "mode": "replaceTxt",
+     "replace": "hit points",
+     "with": "{@variantrule Hit Points|XPHB}"
+    },
+    "attachedItems": "remove"
+   }
+  },
+  "type": {
+   "type": "humanoid",
+   "tags": [
+    "human"
+   ]
+  },
+  "alignment": [
+   "L",
+   "G"
+  ],
+  "ac": [
+   18
+  ],
+  "languages": [
+   "Common",
+   "Goblin"
+  ],
+  "gear": [
+   "longsword|xphb",
+   "plate armor|xphb",
+   "shortbow|xphb"
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "Vashon makes three Longsword or Shortbow attacks."
+    ]
+   },
+   {
+    "name": "+3 Longsword",
+    "entries": [
+     "{@atkr m} {@hit 12} to hit, reach 5 ft., one target. {@h}12 ({@damage 1d8 + 8}) Slashing damage, plus 7 ({@damage 2d6}) Slashing damage if Vashon has more than half of his total {@variantrule Hit Points|XPHB} remaining."
+    ]
+   },
+   {
+    "name": "Shortbow",
+    "entries": [
+     "{@atkr r} {@hit 6} to hit, range 80/320 ft., one target. {@h}5 ({@damage 1d6 + 2}) Piercing damage, plus 7 ({@damage 2d6}) Piercing damage if Vashon has more than half of his total {@variantrule Hit Points|XPHB} remaining."
+    ]
+   }
+  ],
+  "tokenHref": {
+   "type": "external",
+   "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/tokens/Vashon Dumiay.webp"
+  },
+  "languageTags": [
+   "C",
+   "GO"
+  ],
+  "miscTags": [
+   "MA",
+   "MLW",
+   "RA",
+   "RNG"
+  ]
  },
  {
   "name": "Vedaja",
@@ -298586,6 +300620,139 @@
   ]
  },
  {
+  "name": "Warforged Warrior",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Warforged Warrior",
+   "source": "VEoR",
+   "_mod": {
+    "reaction": {
+     "mode": "replaceTxt",
+     "replace": "disadvantage",
+     "with": "{@variantrule Disadvantage|XPHB}"
+    }
+   }
+  },
+  "ac": [
+   16
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The warforged makes two Armblade attacks."
+    ]
+   },
+   {
+    "name": "Armblade",
+    "entries": [
+     "{@atkr m} {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) Slashing damage."
+    ]
+   },
+   {
+    "name": "Javelin",
+    "entries": [
+     "{@atkr r} {@hit 5} to hit, reach 5 ft. or range 30/120 ft., one target. {@h}6 ({@damage 1d6 + 3}) Piercing damage."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Warforged Warrior",
+   "source": "VEoR"
+  },
+  "attachedItems": [
+   "javelin|xphb"
+  ],
+  "miscTags": [
+   "MA",
+   "MLW",
+   "RA",
+   "THW"
+  ]
+ },
+ {
+  "name": "Warlock of the Archfey",
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Warlock of the Archfey",
+   "source": "MPMM",
+   "_mod": {
+    "reaction": {
+     "mode": "replaceTxt",
+     "replace": "@condition invisible(?=\\x7d)",
+     "with": "@condition Invisible|XPHB",
+     "tagInsensitive": true
+    }
+   }
+  },
+  "type": "humanoid",
+  "ac": [
+   16
+  ],
+  "spellcasting": [
+   {
+    "name": "Spellcasting",
+    "type": "spellcasting",
+    "headerEntries": [
+     "The warlock casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 14}):"
+    ],
+    "will": [
+     "{@spell Dancing Lights|XPHB}",
+     "{@spell Disguise Self|XPHB}",
+     "{@spell Mage Armor|XPHB} (included in AC)",
+     "{@spell Mage Hand|XPHB}",
+     "{@spell Minor Illusion|XPHB}",
+     "{@spell Prestidigitation|XPHB}",
+     "{@spell Speak With Animals|XPHB}"
+    ],
+    "daily": {
+     "1e": [
+      "{@spell charm person|XPHB}",
+      "{@spell dimension door|XPHB}",
+      "{@spell hold monster|XPHB}"
+     ]
+    },
+    "ability": "cha",
+    "displayAs": "action"
+   }
+  ],
+  "action": [
+   {
+    "name": "Multiattack",
+    "entries": [
+     "The warlock makes two Rapier attacks, or it uses Bewildering Word twice."
+    ]
+   },
+   {
+    "name": "Rapier",
+    "entries": [
+     "{@atkr m} {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) Piercing damage plus 7 ({@damage 2d6}) Force damage."
+    ]
+   },
+   {
+    "name": "Bewildering Word",
+    "entries": [
+     "{@actSave wis} {@dc 14}, one creature it can see within 60 feet of it. {@actSaveFail} 9 ({@damage 2d8}) Psychic damage and the target has {@variantrule Disadvantage|XPHB} on attack rolls until the end of the warlock's next turn."
+    ]
+   }
+  ],
+  "token": {
+   "name": "Warlock of the Archfey",
+   "source": "MPMM"
+  },
+  "attachedItems": [
+   "rapier|xphb"
+  ],
+  "miscTags": [
+   "MA",
+   "MLW"
+  ],
+  "conditionInflictSpell": [
+   "charmed",
+   "paralyzed"
+  ]
+ },
+ {
   "name": "Warlock of the Rat God",
   "source": "DungeonsDrakkenheim",
   "page": 202,
@@ -307154,6 +309321,39 @@
   "savingThrowForced": [
    "constitution"
   ],
+  "hasFluff": true,
+  "hasFluffImages": true
+ },
+ {
+  "name": "Xanathar (Beholder)",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PartneredFPW1",
+  "_copy": {
+   "name": "Beholder",
+   "source": "XMM",
+   "_mod": {
+    "*": {
+     "mode": "replaceTxt",
+     "replace": "the beholder",
+     "with": "Xanathar",
+     "flags": "i"
+    },
+    "group": "remove",
+    "action": {
+     "mode": "replaceTxt",
+     "replace": "magical force",
+     "with": "magical Force"
+    },
+    "treasure": "remove",
+    "conditionInflictLegendary": "remove",
+    "savingThrowForcedLegendary": "remove"
+   }
+  },
+  "token": {
+   "name": "Xanathar",
+   "source": "WDH"
+  },
   "hasFluff": true,
   "hasFluffImages": true
  },
