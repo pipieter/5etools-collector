@@ -7698,7 +7698,8 @@
     ]
    }
   ],
-  "hasFluff": true
+  "hasFluff": true,
+  "hasFluffImages": true
  },
  {
   "name": "Healing Hands",

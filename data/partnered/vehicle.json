@@ -105,6 +105,95 @@
   "hasFluffImages": true
  },
  {
+  "name": "Cod is Great",
+  "source": "PartneredFPW1",
+  "vehicleType": "SHIP",
+  "capCrew": 4,
+  "weapon": [
+   {
+    "name": "Ballista",
+    "ac": 15,
+    "hp": 50,
+    "entries": [
+     "{@atkr r} {@hit 6} to hit, range 120/480 ft., one target. {@h}16 ({@damage 3d10}) Piercing damage."
+    ]
+   }
+  ],
+  "_copy": {
+   "name": "Keelboat",
+   "source": "GoS",
+   "_mod": {
+    "action": [
+     {
+      "mode": "replaceTxt",
+      "replace": "(?:On its turn, )?the keelboat",
+      "with": "Cod is Great",
+      "flags": "i",
+      "props": [
+       null,
+       "items"
+      ]
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "Fire Ballista$",
+      "with": "Fire Ballistas",
+      "props": [
+       "items"
+      ]
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "@object ballista(?=\\x7d)",
+      "with": "@object Ballista|XDMG|ballistas",
+      "props": [
+       "items"
+      ],
+      "tagInsensitive": true
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "DMG, ch\\. 8",
+      "with": "DMG, ch.3",
+      "props": [
+       "items"
+      ]
+     }
+    ],
+    "control": [
+     {
+      "mode": "replaceTxt",
+      "replace": "speed of one of its",
+      "with": "Speed of one of the ship's"
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "keelboat",
+      "with": "ship"
+     }
+    ],
+    "movement": [
+     {
+      "mode": "replaceTxt",
+      "replace": "25 damage taken",
+      "with": "20 damage taken",
+      "props": [
+       "hpNote"
+      ]
+     },
+     {
+      "mode": "replaceTxt",
+      "replace": "wind\\.$",
+      "with": "wind",
+      "props": [
+       "speed"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
   "name": "Dog Sled",
   "source": "NorthlandsWorldbook",
   "vehicleType": "SHIP",

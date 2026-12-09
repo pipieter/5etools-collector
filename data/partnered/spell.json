@@ -29538,7 +29538,8 @@
   },
   "duration": [
    {
-    "type": "special"
+    "type": "special",
+    "concentration": true
    }
   ],
   "entries": [

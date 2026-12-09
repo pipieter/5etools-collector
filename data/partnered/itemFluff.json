@@ -7147,6 +7147,38 @@
   ]
  },
  {
+  "name": "Weapon of Cruelty",
+  "source": "PartneredFPW1",
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/items/Weapon of Cruelty.webp"
+    },
+    "width": 850,
+    "height": 2730,
+    "credit": "Rick Hershey"
+   }
+  ]
+ },
+ {
+  "name": "Weapon of Unrealized Ambition",
+  "source": "PartneredFPW1",
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/items/Weapon of Unrealized Ambition.webp"
+    },
+    "width": 850,
+    "height": 1651,
+    "credit": "Rick Hershey"
+   }
+  ]
+ },
+ {
   "name": "Welders Shawl",
   "source": "ObojimaTalesYatamon",
   "images": [

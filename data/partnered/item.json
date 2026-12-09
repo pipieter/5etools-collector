@@ -575,6 +575,23 @@
   ]
  },
  {
+  "name": "Advanced Sensory Stone",
+  "source": "PartneredFPW1",
+  "rarity": "rare",
+  "wondrous": true,
+  "entries": [
+   "This small, smooth stone contains the essence of the wielder's experiences over a set time limit.",
+   "As an action, you can touch the stone and experience the sensations recorded within it. The illusory experience telepathically projected into your mind lasts up to 1 hour and is harmless, however real it might feel in the moment.",
+   {
+    "type": "entries",
+    "name": "Record Experiences",
+    "entries": [
+     "You can use an action to activate the stone. When you do, it records all sensations you experience for 1 hour, infusing the essence of those sensations into the stone. This replaces any sensations already stored within the stone. {@i ({@adventure Everybody Dies at the Slurping Spa|PartneredFPW1|11})}"
+    ]
+   }
+  ]
+ },
+ {
   "name": "Adventurer's Overcoat",
   "source": "GriffonsSaddlebag2",
   "page": 32,
@@ -1092,6 +1109,15 @@
   "charges": 3,
   "entries": [
    "This gaming die is carved from a fragment of powerful psionic crystal and resonates with a remnant of its power. This die has 3 charges and regains all expended charges daily at dawn. When you make an ability check, attack roll, or saving throw, you can expend 1 charge to roll a {@dice d6} and add the number rolled to the {@dice d20} roll. Immediately after the ability check, attack roll, or saving throw is resolved, you take psychic damage equal to twice the number you rolled on the {@dice d6}."
+  ]
+ },
+ {
+  "name": "Amulet of Arcane Blade",
+  "source": "PartneredFPW1",
+  "rarity": "unknown (magic)",
+  "wondrous": true,
+  "entries": [
+   "This simple amulet of unfinished steel features a pair of {@item Longsword|XPHB|Longswords} crossed over a heart. Any weapons you wield become bathed in an arcane aura, casting {@variantrule Dim Light|XPHB} in a 5-foot radius. Treat the weapon(s) as magical. {@i ({@adventure Everybody Dies as a Surprise|PartneredFPW1|6})}"
   ]
  },
  {
@@ -5152,6 +5178,22 @@
   }
  },
  {
+  "name": "Ballista, Goblin",
+  "source": "PartneredFPW1",
+  "rarity": "rare",
+  "entries": [
+   "A goblin ballista is a mounted crossbow that's about 2/3 the size of a typical ballista. It is a Large object with an AC of 15, HP 30, and {@variantrule Immunity|XPHB} to Poison and Psychic damage. While smaller, goblin ballista bolts are infused by goblin hexers with magic similar to that in their hex sticks, adding Psychic damage to the result.",
+   "Before it can be fired, the goblin ballista must be loaded and aimed. It takes one action to load the weapon, one action to aim it, and one action to fire it.",
+   {
+    "type": "entries",
+    "name": "Hexer bolt",
+    "entries": [
+     "{@i Ranged Attack Roll:} +6 to hit, range 80/320 ft., one target. {@i Hit:} 11 ({@damage 2d10}) Piercing damage and 7 ({@damage 1d8 + 3}) Psychic damage. {@i ({@adventure Everybody Dies in a Dungeon|PartneredFPW1|13})}"
+    ]
+   }
+  ]
+ },
+ {
   "name": "Balm of Shifting Form",
   "source": "WhereEvilLives",
   "page": 127,
@@ -5562,6 +5604,18 @@
   "entries": [
    "This ivory music box is inlaid with silver decorations depicting tiny scenes of gruesome violence. If a creature holds the box for at least one minute, they can use a {@action Magic|XPHB} action to mentally command the box to make a sound or phrase of their choosing, lasting up to one minute. Once the lid is open, that sound or phrase continues to play on a loop until the box is closed. If the person who created the repeating sound travels more than 300 feet away from the box, the lid closes and the music box ceases to play.",
    "The box can create any soundscape, like haunting piano music, the sounds of a lively party, a spoken phrase, or a continuous series of screams. When the {@action Magic|XPHB} action is used to create the sounds, the user can also choose whether the sound is audible in an {@variantrule Emanation [Area of Effect]|XPHB|Emanation} with a 5-foot radius, a 30-foot radius, or a 120-foot radius."
+  ]
+ },
+ {
+  "name": "Barbarian in a Box",
+  "source": "PartneredFPW1",
+  "rarity": "unknown (magic)",
+  "wondrous": true,
+  "entries": [
+   "Twice per day you can use your action to activate this small, featureless, metal cube by pressing a button on one of its sides. When you activate the cube, a warrior appears. The warrior is {@creature Bob|PartneredFPW1}, a single-minded barbarian. {@creature Bob|PartneredFPW1} carries two {@item Battleaxe|XPHB|Battleaxes} (named Love and Hate) and attacks anyone or anything the wielder of the cube commands. When engaged in combat, {@creature Bob|PartneredFPW1} fights to the death.",
+   "While inside, {@creature Bob|PartneredFPW1} exists in an extradimensional space where he does not age and doesn't need to eat, drink, or sleep. {@creature Bob|PartneredFPW1} has no way to exit the box on his own and is confined until it is activated.",
+   "Absent commands to attack, {@creature Bob|PartneredFPW1} writes or recites poetry until the wielder uses an action to press the button on the cube again to return him to the box.",
+   "If the cube is activated twice in 24 hours, when {@creature Bob|PartneredFPW1} completes his second assignment, he is free from the box. He does not return to it even if the button on the cube is pressed. Instead, he wanders off to work on his poetry. {@i ({@adventure Everybody Dies on a Lightning Train|PartneredFPW1|14})}"
   ]
  },
  {
@@ -6540,6 +6594,15 @@
    }
   },
   "hasFluffImages": true
+ },
+ {
+  "name": "Beret of Boundaries",
+  "source": "PartneredFPW1",
+  "rarity": "unknown (magic)",
+  "wondrous": true,
+  "entries": [
+   "This stylish black hat is made of plush velvet and is designed to sit jauntily on the side of the head. You gain a +1 bonus to {@variantrule Armor Class|XPHB} and saving throws. {@i ({@adventure Everybody Dies as a Surprise|PartneredFPW1|6})}"
+  ]
  },
  {
   "name": "Berserker's Mead",
@@ -14189,6 +14252,16 @@
   ],
   "miscTags": [
    "CNS"
+  ]
+ },
+ {
+  "name": "Cloak of Misty Step",
+  "source": "PartneredFPW1",
+  "rarity": "uncommon",
+  "reqAttune": true,
+  "wondrous": true,
+  "entries": [
+   "This cloak can hold up to 3 charges. While wearing it, you can use a {@variantrule Bonus Action|XPHB} to expend 1 of its charges to cast {@spell Misty Step|XPHB}. The cloak regains {@dice 1d3} expended charges daily at dawn. {@i ({@adventure Everybody Dies in a Dungeon|PartneredFPW1|13})}"
   ]
  },
  {
@@ -23760,6 +23833,15 @@
   "hasFluffImages": true
  },
  {
+  "name": "Feather Token (Feather Fall)",
+  "source": "PartneredFPW1",
+  "rarity": "common",
+  "wondrous": true,
+  "entries": [
+   "This small metal disk is inscribed with the image of a feather. When you fall at least 20 feet while the token is on your person, you descend 60 feet per round and take no damage from falling. The token's magic is expended after you land, whereupon the disk becomes nonmagical. {@i ({@adventure Everybody Dies on a Lightning Train|PartneredFPW1|14})}"
+  ]
+ },
+ {
   "name": "Feather Token (Raven)",
   "source": "NorthlandsWorldbook",
   "rarity": "uncommon",
@@ -25792,6 +25874,15 @@
   "wondrous": true,
   "entries": [
    "The firm prongs of this rake are designed to remove dead leaves, wilted flowers, and dirt from a floral dragon. When you spend 10 minutes using this rake to groom a willing floral dragon, you have {@variantrule Advantage|XPHB} on Wisdom ({@skill Animal Handling|XPHB}) checks made to interact with the floral dragon for the next 24 hours. Additionally, the dragon makes all Dexterity and Constitution saving throws with {@variantrule Advantage|XPHB} for the next 24 hours."
+  ]
+ },
+ {
+  "name": "Flower of Foresight",
+  "source": "PartneredFPW1",
+  "rarity": "unknown (magic)",
+  "wondrous": true,
+  "entries": [
+   "This delicate pin bears a single yellow flower that never dies. When worn, the pin gives you {@variantrule Advantage|XPHB} on all {@variantrule Initiative|XPHB} rolls, as well as all rolls to find traps. {@i ({@adventure Everybody Dies as a Surprise|PartneredFPW1|6})}"
   ]
  },
  {
@@ -28883,6 +28974,16 @@
   ],
   "miscTags": [
    "CNS"
+  ]
+ },
+ {
+  "name": "Glyph of Wayward Travels",
+  "source": "PartneredFPW1",
+  "rarity": "common",
+  "wondrous": true,
+  "entries": [
+   "This 2-inch square, white, ceramic tile is embossed with an arcane glyph. When the wielder stands in a specific teleportation circle and breaks the tile as a {@variantrule Bonus Action|XPHB}, the circle activates, and the creature is teleported to a predetermined location. Upon arrival, the tile crumbles to dust.",
+   "If the creator of a teleportation circle stands within 10 feet of it, they can use an action to link a number of {@i Glyphs of Wayward Travels} up to their {@variantrule Proficiency|XPHB|Proficiency Bonus} to that circle. {@i ({@adventure Everybody Dies in the Heart of the Storm|PartneredFPW1|9})}"
   ]
  },
  {
@@ -44514,6 +44615,16 @@
   "hasFluffImages": true
  },
  {
+  "name": "Mirror of Insight",
+  "source": "PartneredFPW1",
+  "rarity": "very rare",
+  "wondrous": true,
+  "entries": [
+   "This simple silver mirror is 6 inches tall and 3 inches wide. The mirror weighs 2 pounds and has AC 10, HP 3, {@variantrule Immunity|XPHB} to Poison and Psychic damage, and {@variantrule Vulnerability|XPHB} to Bludgeoning damage. It shatters and is destroyed when reduced to 0 {@variantrule Hit Points|XPHB}.",
+   "If you view the mirror directly and are within 5 feet of it, the mirror's surface will show images of either your greatest fear or your greatest desire. The mirror is never wrong, but the scenes it depicts are not always literal; for instance, a viewer whose greatest desire is a decadent meal might see a lion feasting on a gazelle. Once shown, the mirror will never repeat a scene for any individual, but they might see a different scene on a future viewing if their greatest fear or desire were to change. {@i ({@adventure Everybody Dies in Barovia|PartneredFPW1|2})}"
+  ]
+ },
+ {
   "name": "Mirrorlight Edge",
   "source": "24GriffonsSaddlebag1",
   "baseItem": "scimitar|xphb",
@@ -53269,6 +53380,15 @@
     }
    ]
   }
+ },
+ {
+  "name": "Quickstep Clogs",
+  "source": "PartneredFPW1",
+  "rarity": "unknown (magic)",
+  "wondrous": true,
+  "entries": [
+   "These ponderous wooden shoes appear oversized and heavy, belying their true nature. When worn, they are no heavier or louder than a normal pair of slippers, and you can cast the {@spell Haste|XPHB} spell on yourself. Once cast, you may not use this ability again until you finish a {@variantrule Long Rest|XPHB}. {@i ({@adventure Everybody Dies as a Surprise|PartneredFPW1|6})}"
+  ]
  },
  {
   "name": "Quickstone Boomstick",

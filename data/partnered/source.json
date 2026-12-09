@@ -56,6 +56,14 @@
   "category": "partnered"
  },
  {
+  "source": "PartneredFPW1",
+  "name": "Faster, Purple Worm! Everybody Dies, Vol. 1",
+  "abbreviation": "FPW1",
+  "published": "2025-04-26",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
   "source": "FleeMortals",
   "name": "Flee, Mortals!",
   "abbreviation": "FM!",
@@ -128,6 +136,62 @@
   "category": "partnered"
  },
  {
+  "source": "PartneredLoGDoG",
+  "name": "Legends of Greyhawk: Dreams of the Chained God",
+  "abbreviation": "LoGDoG",
+  "published": "2026-08-25",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
+  "source": "PartneredLoGEER",
+  "name": "Legends of Greyhawk: Elemental Evil Rising",
+  "abbreviation": "LoGEER",
+  "published": "2026-04-21",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
+  "source": "PartneredLoGHOO",
+  "name": "Legends of Greyhawk: Heralds of the Old One",
+  "abbreviation": "LoGHOO",
+  "published": "2026-10-05",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
+  "source": "PartneredLoGSoS",
+  "name": "Legends of Greyhawk: Saviors of Safeton",
+  "abbreviation": "LoGSoS",
+  "published": "2026-07-28",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
+  "source": "PartneredLoGSFC",
+  "name": "Legends of Greyhawk: Secrets of the Free City",
+  "abbreviation": "LoGSFC",
+  "published": "2026-06-05",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
+  "source": "PartneredLoGTTC",
+  "name": "Legends of Greyhawk: Tales from Turtleback Cove",
+  "abbreviation": "LoGTTC",
+  "published": "2026-05-19",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
+  "source": "PartneredLoGTSI",
+  "name": "Legends of Greyhawk: The Tear-Stained Idol",
+  "abbreviation": "LoGTSI",
+  "published": "2026-09-09",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
   "source": "MonstersOfDrakkenheim",
   "name": "Monsters of Drakkenheim",
   "abbreviation": "MoDk",
@@ -168,17 +232,33 @@
   "category": "partnered"
  },
  {
+  "source": "PartneredOSWCst",
+  "name": "One-Shot Wonders: 10 Coastal One-Shot Adventures",
+  "abbreviation": "OSWCst",
+  "published": "2023-10-17",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
+  "source": "PartneredOSWDst",
+  "name": "One-Shot Wonders: 10 Desert One-Shot Adventures",
+  "abbreviation": "OSWDst",
+  "published": "2023-10-17",
+  "legacy": false,
+  "category": "partnered"
+ },
+ {
   "source": "OneShotWonders10Forest",
-  "name": "One Shot Wonders - 10 Forest One Shot Adventures",
-  "abbreviation": "OSW:F",
-  "published": "2025-05-20",
+  "name": "One-Shot Wonders: 10 Forest One-Shot Adventures",
+  "abbreviation": "OSWFrst",
+  "published": "2023-10-17",
   "legacy": false,
   "category": "partnered"
  },
  {
   "source": "OneShotWondersHolidayPack",
-  "name": "One Shot Wonders: Holiday Adventures Pack",
-  "abbreviation": "OSW:HAP",
+  "name": "One-Shot Wonders: Holiday Adventure Pack",
+  "abbreviation": "OSWHAP",
   "published": "2025-12-03",
   "legacy": false,
   "category": "partnered"

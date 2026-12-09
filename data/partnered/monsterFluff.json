@@ -21833,6 +21833,19 @@
   ]
  },
  {
+  "name": "Demogorgon",
+  "source": "PartneredFPW1",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "Prince of Demons, the Sibilant Beast, and Master of the Spiraling Depths, {@creature Demogorgon|PartneredFPW1} is the embodiment of chaos, confusion, and destruction, seeking to corrupt all that is good and undermine order in the multiverse.",
+     "The demon lord is a meld of different forms. He has a saurian lower body and clawed, webbed feet; suckered tentacles sprout from the shoulders of his great apelike torso, which is surmounted by two hideous simian heads named Aameul and Hathradiah."
+    ]
+   }
+  ]
+ },
+ {
   "name": "Demon Lord Akyishigal",
   "source": "ToB1-2023",
   "entries": [
@@ -23521,6 +23534,22 @@
       ]
      }
     ]
+   }
+  ]
+ },
+ {
+  "name": "Dolgaunt",
+  "source": "PartneredFPW1",
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/bestiary/Dolgaunt.webp"
+    },
+    "width": 850,
+    "height": 1066,
+    "credit": "Dave Allsop"
    }
   ]
  },
@@ -25607,6 +25636,18 @@
   ]
  },
  {
+  "name": "Dyrrn",
+  "source": "PartneredFPW1",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "{@creature Dyrrn|PartneredFPW1} is known to its followers as the Corruptor, the Stealer of Thoughts, the Slithering Lord, and the Foul Labyrinth. In the lore of the Gatekeepers, it is said that {@creature Dyrrn|PartneredFPW1} plants thoughts in the weak minded—the seeds of terrible ideas that fester and grow. Those who are particularly brilliant often draw the attention of the Foul Labyrinth, which hungers to consume unique minds."
+    ]
+   }
+  ]
+ },
+ {
   "name": "Eala",
   "source": "ToB1-2023",
   "entries": [
@@ -26132,6 +26173,18 @@
   ]
  },
  {
+  "name": "Elder Brain Dragon",
+  "source": "PartneredFPW1",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "One of the few consolations available to those who must contend with a mind flayer colony is the limit of its reach, which spreads only as far as the influence of the colony's elder brain. But this small solace withers away when a colony manages to capture a dragon. Teams of mind flayers bind the dragon, which is subject to a gruesome transformation as the elder brain latches onto the dragon's back and digs its tentacles into the dragon's brain. An elder brain dragon is the nightmarish result."
+    ]
+   }
+  ]
+ },
+ {
   "name": "Elder Dragon Frog",
   "source": "ObojimaTallGrass",
   "_copy": {
@@ -26158,6 +26211,18 @@
   "source": "GriffonsSaddlebag2",
   "entries": [
    "Occasionally, a lava wurm will live long enough and grow their vestigial wings large enough to become an elder. These creatures are an order of magnitude more dangerous than the young wurms, as their small but now functional wings allow them to more readily and swiftly follow their prey through molten rock and the open air. With their sheer bulk and love for fine granite, elder lava wurms are an infrequent but greatly feared invader of Heavensteppe, usually requiring many Steel Hawk lives to drive away."
+  ]
+ },
+ {
+  "name": "Elder Oblex",
+  "source": "PartneredFPW1",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "By experimenting on the slimes, jellies, and puddings that infest the depths of the Underdark, mind flayers created a special breed of Ooze, the oblex—a slime capable of assaulting the minds of other creatures. These pools of jelly are cunning hunters that feed on thoughts and memories. The sharper the mind, the better the meal, so oblexes hunt targets more likely to be intelligent, such as wizards and other spellcasters. When suitable fare comes within reach, an oblex draws its body up to engulf its victim. As it withdraws, it plunders the creature's mind, leaving its prey befuddled and confused—or dead."
+    ]
+   }
   ]
  },
  {
@@ -40848,6 +40913,22 @@
   ]
  },
  {
+  "name": "Hobgoblin Bouncer",
+  "source": "PartneredFPW1",
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/bestiary/Hobgoblin Bouncer.webp"
+    },
+    "width": 850,
+    "height": 1380,
+    "credit": "Lars Weiler"
+   }
+  ]
+ },
+ {
   "name": "Hofgir",
   "source": "NorthlandsSagas",
   "entries": [
@@ -54832,6 +54913,22 @@
     },
     "width": 1700,
     "height": 1114
+   }
+  ]
+ },
+ {
+  "name": "Mind Flayer Prophet",
+  "source": "PartneredFPW1",
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/bestiary/Mind Flayer Prophet.webp"
+    },
+    "width": 850,
+    "height": 1331,
+    "credit": "Sara Olsen"
    }
   ]
  },
@@ -78644,6 +78741,36 @@
   ]
  },
  {
+  "name": "Storm Child",
+  "source": "PartneredFPW1",
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/bestiary/Storm Child.webp"
+    },
+    "width": 1700,
+    "height": 2083,
+    "credit": "Claudio Pozas"
+   }
+  ]
+ },
+ {
+  "name": "Storm Giant Quintessent",
+  "source": "PartneredFPW1",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "To forestall the inevitable, some storm giants approaching the end of their natural life spans seek an escape from death. They plumb the depths of their powerful connection to the elements and disperse themselves into nature, transforming into semiconscious storms. The blizzard that rages unendingly around a mountain peak, the vortex that swirls around a remote island, or the thunderstorm that howls ceaselessly up and down a rugged coastline could, in fact, be the undying form of a storm giant clinging to existence.",
+     "A storm giant quintessent sheds their armor and weapons but gains the power to form makeshift weapons out of thin air. When the giant has no further use of these elemental weapons, or when the giant dies, the weapons disappear.",
+     "A storm giant quintessent can revert to their true giant form temporarily and can maintain that form long enough for the giant to communicate with a mortal, carry out a short task, or defend their home against aggressors."
+    ]
+   }
+  ]
+ },
+ {
   "name": "Storm Spirit",
   "source": "GriffonsSaddlebag2",
   "entries": [
@@ -78832,6 +78959,20 @@
        }
       ]
      }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Strahd von Zarovich",
+  "source": "PartneredFPW1",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "Strahd believes his soul is lost to evil. He feels neither pity nor remorse, neither love nor hate. He doesn't suffer anguish or wallow in indignation. He believes, and has always believed, that he is the master of his own fate.",
+     "In life, Strahd lived to conquer. In undeath, he conquers still—not realms, but people, driving good souls to become corrupt and destroying those who won't yield. Characters who try to appeal to Strahd's humanity will be gravely disappointed, because there is little humanity left in him.",
+     "Strahd can be seductive and subtle when he chooses to be, especially if a person is clever or attractive. Men and women of beauty and cunning amuse Strahd for a time—playthings to possess or discard as he desires."
     ]
    }
   ]
@@ -84382,6 +84523,25 @@
     "width": 1200,
     "height": 680,
     "credit": "Humble Squid Creatives"
+   }
+  ]
+ },
+ {
+  "name": "The Lord of Blades",
+  "source": "PartneredFPW1",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "{@creature The Lord of Blades|PartneredFPW1} is a warforged warlord who has broken all ties with his former masters. No one knows what {@creature the Lord of Blades|PartneredFPW1} plans for his followers, but many fear that he intends to build a legion of warforged zealots, primed to march from the Mournland to unleash destruction on their former masters.",
+     {
+      "type": "entries",
+      "name": "Warforged Nature",
+      "entries": [
+       "{@creature The Lord of Blades|PartneredFPW1} doesn't require air, food, drink, or sleep."
+      ]
+     }
+    ]
    }
   ]
  },
@@ -94294,6 +94454,39 @@
     },
     "width": 1000,
     "height": 652
+   }
+  ]
+ },
+ {
+  "name": "Xanathar (Beholder)",
+  "source": "PartneredFPW1",
+  "entries": [
+   {
+    "type": "entries",
+    "entries": [
+     "Xanathar is the name given to the beholder crime lord that lives in the dungeons under Waterdeep. It isn't the first beholder to claim this mantle, nor will it be the last.",
+     "Like all beholders, Xanathar is a paranoid tyrant that charms and bullies its minions into servitude. The Xanathar Guild is made up of some of Waterdeep's most disreputable folk, as well as monsters forced into subservience or drawn to the beholder by the promise of treasure, food, or power. Treachery within the ranks of the guild is common as servants vie for the beholder's favor and affection. Such boons are fleeting, though, as the beholder is quick to distrust those who finagle their way into its good graces.",
+     "The beholder is caught up in the unbreakable grip of its own paranoia. It sees enemies everywhere, and lashes out at anyone it suspects of being a Zhentarim spy or assassin. Adventurers who attract its attention by dealing with known or suspected Black Network operatives are quickly branded as enemies that must be destroyed.",
+     {
+      "type": "entries",
+      "name": "Game Statistics",
+      "entries": [
+       "Xanathar is a beholder that wears magic rings on three of its eyestalks. It is attuned to all three rings, which don't alter the beholder's challenge rating. It wears a {@item ring of invisibility|XDMG} on its fear ray eyestalk, a {@item ring of mind shielding|XDMG} on its sleep ray eyestalk, and a {@item Ring of Force Resistance|XDMG|ring of resistance} (Force) on its slowing ray eyestalk."
+      ]
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "type": "image",
+    "href": {
+     "type": "external",
+     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredFPW1/bestiary/Xanathar (Beholder).webp"
+    },
+    "width": 1700,
+    "height": 3837,
+    "credit": "Jason Juta"
    }
   ]
  },
