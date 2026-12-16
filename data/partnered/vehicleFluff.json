@@ -12,7 +12,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/Bicycle.webp"
-    }
+    },
+    "width": 404,
+    "height": 289
    }
   ]
  },
@@ -38,7 +40,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/116-05-003.longship.webp"
-    }
+    },
+    "width": 850,
+    "height": 924
    }
   ]
  },
@@ -56,6 +60,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/Flying_Broom.webp"
     },
+    "width": 674,
+    "height": 363,
     "title": "The recognizable sound of broom bells are used to notify those nearby that the rider is landing. The bustle/head is made from finely crafted Shuro (Hemp Palm) or collections of old fabric; on very fine brooms, Sheep Dragon Wool is used instead."
    }
   ]
@@ -80,6 +86,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/Flying_Lantern.webp"
     },
+    "width": 738,
+    "height": 1295,
     "title": "Going \"up a wick\" or \"down a wick\" commonly refers to the pilot of a flying lantern lighting or extinguishing one of the Kyojin candles' three core wicks. Doing so will add or remove heat from the lantern's interior and cause the lantern to gain or lose elevation accordingly. As the Kyojin candle burns away, a crank and gear system can be used to raise the candle's height and maintain the needed heat in the core of the lantern."
    }
   ]
@@ -97,7 +105,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/K-Truck.webp"
-    }
+    },
+    "width": 760,
+    "height": 446
    }
   ]
  },
@@ -128,7 +138,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/Motorcycle.webp"
-    }
+    },
+    "width": 411,
+    "height": 278
    }
   ]
  },
@@ -145,7 +157,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Items/115-05-002.ogre-war-sled.webp"
-    }
+    },
+    "width": 1700,
+    "height": 1118
    }
   ]
  },
@@ -162,7 +176,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/Scooter_Vespa.webp"
-    }
+    },
+    "width": 375,
+    "height": 288
    }
   ]
  },
@@ -186,7 +202,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/Small_Car.webp"
-    }
+    },
+    "width": 582,
+    "height": 329
    }
   ]
  },
@@ -226,6 +244,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/The_Doomspine.webp"
     },
+    "width": 1227,
+    "height": 1429,
     "title": "An original drawing of the first Pointue, which features the nose spine that now decorates the Doomspine."
    }
   ]
@@ -243,6 +263,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Items/The_Pointue.webp"
     },
+    "width": 894,
+    "height": 707,
     "title": "Although it's not desired, the Pointue's sharpened nose spike is designed in such a way that breaking it off in battle would not cause the submersible to sink."
    },
    {

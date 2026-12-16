@@ -12,6 +12,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/039-03-021.assimar-eberron.webp"
     },
+    "width": 1700,
+    "height": 1228,
     "credit": "Júlio Azevedo"
    }
   ]
@@ -29,6 +31,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/039-03-021.assimar-eberron.webp"
     },
+    "width": 1700,
+    "height": 1228,
     "credit": "Júlio Azevedo"
    }
   ]
@@ -338,6 +342,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/races/Bariaur.webp"
     },
+    "width": 420,
+    "height": 499,
     "credit": "Alejandro Pacheco"
    }
   ]
@@ -361,7 +367,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/102-04-017.baugsmidr-dwarf.webp"
-    }
+    },
+    "width": 850,
+    "height": 1176
    }
   ]
  },
@@ -461,7 +469,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/097-04-012.bearfolk.webp"
-    }
+    },
+    "width": 850,
+    "height": 995
    }
   ]
  },
@@ -503,7 +513,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/098-04-013.beastkin.webp"
-    }
+    },
+    "width": 850,
+    "height": 1077
    }
   ]
  },
@@ -1183,6 +1195,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/048-04-008.dhakaani-trio.webp"
     },
+    "width": 1920,
+    "height": 1280,
     "credit": "Olie Boldador"
    }
   ]
@@ -1200,6 +1214,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/048-04-008.dhakaani-trio.webp"
     },
+    "width": 1920,
+    "height": 1280,
     "credit": "Olie Boldador"
    }
   ]
@@ -1217,6 +1233,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/048-04-008.dhakaani-trio.webp"
     },
+    "width": 1920,
+    "height": 1280,
     "credit": "Olie Boldador"
    }
   ]
@@ -1392,6 +1410,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/DnDBeyondDrops/races/Duskling.webp"
     },
+    "width": 420,
+    "height": 499,
     "credit": "Alejandro Pacheco"
    }
   ]
@@ -1702,14 +1722,18 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/Alfar_Elf.webp"
-    }
+    },
+    "width": 420,
+    "height": 499
    },
    {
     "type": "image",
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/Ice_Elf.webp"
-    }
+    },
+    "width": 900,
+    "height": 1200
    }
   ]
  },
@@ -2039,7 +2063,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/Fjord_Dwarf.webp"
-    }
+    },
+    "width": 420,
+    "height": 499
    }
   ]
  },
@@ -2093,6 +2119,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FGoFD24/107-23-000.floral-dragons.webp"
     },
+    "width": 1700,
+    "height": 1342,
     "title": "{@style {@font Apple Tree Dragonborn, Wisteria Dragonborn, and Succulent Dragonborn|Amina}|large}",
     "credit": "Kin Wald"
    },
@@ -2102,6 +2130,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FGoFD24/108-23-008.apple-blossoms.webp"
     },
+    "width": 1700,
+    "height": 1710,
     "title": "{@style {@font A peony dragonborn and a cherry blossom dragonborn moving a great harvest apple.|Amina}|large}",
     "credit": "Kin Wald"
    }
@@ -2195,6 +2225,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FoEQuickstone/Book/067-04-013.gargoyles-carolina.webp"
     },
+    "width": 1700,
+    "height": 1304,
     "credit": "Carolina Cesario"
    }
   ]
@@ -2277,7 +2309,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/099-04-014.giantkin-lineage-group.webp"
-    }
+    },
+    "width": 1700,
+    "height": 1228
    }
   ]
  },
@@ -2335,6 +2369,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/100-06-010.gnoll-sniper.webp"
     },
+    "width": 850,
+    "height": 649,
     "credit": "Olie Boldador"
    }
   ]
@@ -2353,6 +2389,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FoEQuickstone/Book/011-01-012.eberrongnolls-mso.webp"
     },
+    "width": 850,
+    "height": 780,
     "credit": "Mariana Suarez Otero"
    }
   ]
@@ -2559,6 +2597,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FoEQuickstone/Book/068-04-014.harpy-kb.webp"
     },
+    "width": 850,
+    "height": 1071,
     "credit": "Júlio Azevedo"
    }
   ]
@@ -2951,6 +2991,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/047-04-007.mur-taal.webp"
     },
+    "width": 850,
+    "height": 846,
     "credit": "Kristóf Köteles"
    }
   ]
@@ -2968,6 +3010,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/116-08-005.merfolk-stormcaller.webp"
     },
+    "width": 850,
+    "height": 1390,
     "credit": "Ekaterina Yastrubetskaya"
    }
   ]
@@ -3305,6 +3349,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/SGEHPP/Species/003-01-001.manikins.webp"
     },
+    "width": 1700,
+    "height": 1150,
     "credit": "Ilya Baydin Orfii"
    }
   ]
@@ -3455,6 +3501,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FoEQuickstone/Book/069-04-015.essra-magic.webp"
     },
+    "width": 850,
+    "height": 911,
     "credit": "Matthew Johnson"
    }
   ]
@@ -4064,6 +4112,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/051-04-010.eberron-dwarves.webp"
     },
+    "width": 1700,
+    "height": 1196,
     "credit": "David Bircham"
    }
   ]
@@ -4082,6 +4132,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ExploringEberron24/Book/118-08-008.shaargon.webp"
     },
+    "width": 850,
+    "height": 548,
     "credit": "Vincentius Matthew"
    }
   ]
@@ -4261,6 +4313,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/SGEHPP/Species/004-01-003.scourgeborne.webp"
     },
+    "width": 850,
+    "height": 1215,
     "credit": "Roman Kuzmin"
    },
    {
@@ -4269,6 +4323,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/SGEHPP/Species/006-01-006.cervus-scourgeborne.webp"
     },
+    "width": 1700,
+    "height": 2143,
     "credit": "Roman Kuzmin"
    },
    {
@@ -4277,6 +4333,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/SGEHPP/Species/005-01-004.aranea-scourgeborne.webp"
     },
+    "width": 1700,
+    "height": 2416,
     "credit": "Dark Lord Studios"
    },
    {
@@ -4285,6 +4343,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/SGEHPP/Species/007-01-005.vespertilio-scourgeborne.webp"
     },
+    "width": 1700,
+    "height": 1549,
     "credit": "Carl Hassler"
    }
   ]
@@ -4686,6 +4746,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FoEQuickstone/Book/070-04-016.tieflings-maybe.webp"
     },
+    "width": 1700,
+    "height": 1687,
     "credit": "Júlio Azevedo"
    }
   ]
@@ -4704,7 +4766,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/100-04-015.trollkin.webp"
-    }
+    },
+    "width": 850,
+    "height": 1267
    }
   ]
  },
@@ -4903,7 +4967,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/NorthlandsWorldbook/Species/101-04-016.werekin-lineage.webp"
-    }
+    },
+    "width": 850,
+    "height": 1089
    }
   ]
  },
@@ -4921,6 +4987,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FoEQuickstone/Book/071-04-017.worg.webp"
     },
+    "width": 850,
+    "height": 900,
     "credit": "Júlio Azevedo"
    }
   ]

@@ -2463,6 +2463,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FoEQuickstone/Book/066-04-012.image.webp"
     },
+    "width": 850,
+    "height": 959,
     "credit": "Fat Goblin Games"
    }
   ]
@@ -2487,6 +2489,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/SGEHPP/Book/017-03-004.marked-for-death.webp"
     },
+    "width": 1700,
+    "height": 2212,
     "credit": "Carl Hassler"
    }
   ]
@@ -2809,7 +2813,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/PlayersOptions/138.webp"
-    }
+    },
+    "width": 1080,
+    "height": 377
    }
   ]
  },
@@ -3085,7 +3091,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/PlayersOptions/138-1.webp"
-    }
+    },
+    "width": 1073,
+    "height": 479
    }
   ]
  },
@@ -3936,7 +3944,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/PlayersOptions/137.webp"
-    }
+    },
+    "width": 1080,
+    "height": 535
    }
   ]
  },

@@ -250,6 +250,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/BoundByBlood/Class/Kindred.webp"
     },
+    "width": 1701,
+    "height": 1920,
     "credit": "Micah Ulrich"
    }
   ]
@@ -276,6 +278,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/Magus2024/Class/Magus.webp"
     },
+    "width": 819,
+    "height": 1059,
     "credit": "Mick Cortes"
    }
   ]
@@ -375,6 +379,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/Pugilist2024/Class/Pugilist.webp"
     },
+    "width": 1700,
+    "height": 2397,
     "credit": "Fil Cieplak"
    }
   ]
@@ -462,8 +468,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Classes/Tamer.webp"
     },
-    "width": 1200,
-    "height": 800
+    "width": 1118,
+    "height": 1000
    }
   ]
  },
