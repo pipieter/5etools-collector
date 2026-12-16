@@ -402,6 +402,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/171-16-006.aphaeleon-emblem.webp"
    },
+   "width": 850,
+   "height": 850,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -640,6 +642,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/176-16-010.beleth-emblem.webp"
    },
+   "width": 850,
+   "height": 850,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -678,6 +682,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/129-06-004.bengta-symbol.webp"
    },
+   "width": 850,
+   "height": 878,
    "title": "Bengta"
   },
   "favoredWeapons": "Battleaxe, Greataxe",
@@ -957,6 +963,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/130-06-005.boreas-symbol.webp"
    },
+   "width": 850,
+   "height": 991,
    "title": "Boreas"
   },
   "favoredWeapons": "War Pick",
@@ -1224,6 +1232,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/169-16-004.empyreus-emblem.webp"
    },
+   "width": 850,
+   "height": 615,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -1280,6 +1290,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/132-06-006.freyr-freyja-symbol.webp"
    },
+   "width": 850,
+   "height": 850,
    "title": "Freyr and Freyja"
   },
   "favoredWeapons": "Sickle (Freyr), Longsword (Freyja)",
@@ -1461,6 +1473,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/182-16-015.gorodyn-emblem.webp"
    },
+   "width": 850,
+   "height": 825,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -2192,6 +2206,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/134-06-008.loki-symbol.webp"
    },
+   "width": 850,
+   "height": 819,
    "title": "Loki"
   },
   "favoredWeapons": "Dagger, Net",
@@ -2258,6 +2274,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/179-16-013.malikir-emblem.webp"
    },
+   "width": 850,
+   "height": 768,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -2277,6 +2295,8 @@
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/180-16-003.zealots-gathering.webp"
       },
+      "width": 1700,
+      "height": 1073,
       "title": "A Zealous Gathering",
       "credit": "Remi Jacquot"
      }
@@ -2303,6 +2323,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/175-16-009.miklas-emblem.webp"
    },
+   "width": 850,
+   "height": 995,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -2339,6 +2361,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/174-16-008.moreal-emblem.webp"
    },
+   "width": 850,
+   "height": 1331,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -2781,6 +2805,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/137-06-011.sif-symbol.webp"
    },
+   "width": 850,
+   "height": 1949,
    "title": "Sif"
   },
   "favoredWeapons": "Bow, Longsword",
@@ -2831,6 +2857,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/178-16-012.sitri-emblem.webp"
    },
+   "width": 850,
+   "height": 1106,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -2882,6 +2910,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/172-16-007.solyma-emblem.webp"
    },
+   "width": 850,
+   "height": 991,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -2903,6 +2933,8 @@
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/173-16-002.fiendish-contract.webp"
       },
+      "width": 1700,
+      "height": 1458,
       "title": "A Fiendish Offer",
       "credit": "Logan Feliciano"
      }
@@ -2937,6 +2969,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/All-Hammer.webp"
    },
+   "width": 364,
+   "height": 355,
    "altText": "A holy symbol shaped like two hammers, back to back, and in profile, with a rectangular ruby in the center between them. The face of each hammer is shaped to look like the head of a bearded dwarf.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3009,6 +3043,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/ArchHeart.webp"
    },
+   "width": 431,
+   "height": 500,
    "altText": "A silver holy symbol of two, blue crescent moons atop a four-pointed star with intricate elvish designs.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3081,6 +3117,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/ChainedOblivion.webp"
    },
+   "width": 347,
+   "height": 392,
    "altText": "A holy symbol carved into a stone tablet. The symbol is of a jagged spiral surrounded by a barbed, silver chain.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3155,6 +3193,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Changebringer.webp"
    },
+   "width": 301,
+   "height": 388,
    "altText": "A holy symbol of the Changebringer that shows the profile of a beautiful woman on a gold coin. She bears an intricate and ornate headpiece.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3226,6 +3266,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/CloakedSerpent.webp"
    },
+   "width": 321,
+   "height": 336,
    "altText": "A circular holy symbol of black silver with golden filigree upon it. Composing the entirety of its center is a coiled, golden snake - its fangs bared, its eyes green.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3298,6 +3340,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/CrawlingKing.webp"
    },
+   "width": 414,
+   "height": 473,
    "altText": "A circular copper holy symbol with a black void in the centre and three twisted pale hands extending from the void.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3371,6 +3415,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Dawnfather.webp"
    },
+   "width": 351,
+   "height": 351,
    "altText": "A circular holy symbol made of stained glass depicting a yellow sun with eight silver rays emanating from it.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3444,6 +3490,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Everlight.webp"
    },
+   "width": 203,
+   "height": 371,
    "altText": "A holy symbol of a feminine, silver phoenix atop a yellow flame, her wings encircling a red ruby overhead.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3604,6 +3652,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/KnowingMentor.webp"
    },
+   "width": 341,
+   "height": 409,
    "altText": "A holy symbol that is a mossy stone with faded runes in the shape of a face with three eyes.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3676,6 +3726,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Lawbearer.webp"
    },
+   "width": 367,
+   "height": 406,
    "altText": "A double axe with golden scales engraved onto the blade.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3749,6 +3801,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/LordHells.webp"
    },
+   "width": 464,
+   "height": 387,
    "altText": "A black crown with four red horns ascending from the top of it and two black and red horns curving out on the sides. Five black gems are embossed into the crown, with one lone black horn rising from the center.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3839,6 +3893,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/MatronOfRavens.webp"
    },
+   "width": 245,
+   "height": 337,
    "altText": "A porcelain mask with several cracks, outlined by a black raven.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -3913,6 +3969,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Moonweaver.webp"
    },
+   "width": 363,
+   "height": 367,
    "altText": "A circular holy symbol with a crescent moon outlining the bottom of it, it's face upwards towards a starry, purple and white-blue borealis within. Two arrows curve over the top and bottom of the circle.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4070,6 +4128,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/PlatinumDragon.webp"
    },
+   "width": 117,
+   "height": 202,
    "altText": "A dark blue heraldry of the profile of a platinum dragon.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4142,6 +4202,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Ruiner.webp"
    },
+   "width": 374,
+   "height": 374,
    "altText": "A black heraldry torn and ragged at the bottom. In its center is one, lone bleeding eye with one large drop of blood emanating from the bottom.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4216,6 +4278,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/ScaledTyrant.webp"
    },
+   "width": 319,
+   "height": 343,
    "altText": "A black circular holy symbol with red runes outlining its entire circumference. In the center lies a piece of parchment with black markings upon it, made to look like a dragon's talon.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4310,6 +4374,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/SpiderQueen.webp"
    },
+   "width": 284,
+   "height": 433,
    "altText": "A pendant of a blue spider with red markings on its black. Its abdomen is marked with a golden crown.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4382,6 +4448,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Stormlord.webp"
    },
+   "width": 341,
+   "height": 350,
    "altText": "A round holy symbol that appears like a shield with four blue strikes of lightning crossing under a red diamond in the centre.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4454,6 +4522,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/StrifeEmperor.webp"
    },
+   "width": 325,
+   "height": 339,
    "altText": "A raised armoured fist holding a copper chain that wraps around it.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4524,6 +4594,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Traveler.webp"
    },
+   "width": 572,
+   "height": 726,
    "altText": "An arch covered in emerald green vines with purple and orange flowers. Through the arch is a winding dirt path leading through a valley into a sunrise on the horizon.",
    "credit": "{@link Clara Daly|https://tinyraptors.com/}"
   },
@@ -4561,6 +4633,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/WhisperedOne.webp"
    },
+   "width": 357,
+   "height": 342,
    "altText": "A light gold circular holy symbol with an upside-down five-pointed star. Sitting atop the star is a skull with one lone green light smoking from its left eye.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4634,6 +4708,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/deities/Wildmother.webp"
    },
+   "width": 294,
+   "height": 437,
    "altText": "A wreath of golden wheat with green leaves and red berries sprouting out of it. A wooden shepherd's staff is in the centre of the wreath, entwined with some vines.",
    "credit": "{@link Conceptopolis, LLC|https://conceptopolis.com/}"
   },
@@ -4701,6 +4777,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/139-06-013.thor-symbol.webp"
    },
+   "width": 850,
+   "height": 1133,
    "title": "Thor"
   },
   "favoredWeapons": "Warhammer",
@@ -4752,6 +4830,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/181-16-014.tormach-emblem.webp"
    },
+   "width": 850,
+   "height": 848,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -5054,6 +5134,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/177-16-011.venin-emblem.webp"
    },
+   "width": 850,
+   "height": 755,
    "credit": "Suzanne Helmigh"
   },
   "entries": [
@@ -5108,6 +5190,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/141-06-015.volund-symbol.webp"
    },
+   "width": 850,
+   "height": 348,
    "title": "Volund"
   },
   "favoredWeapons": "Hammer (all types), Battleaxe (among dwarves)",
@@ -5178,6 +5262,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Book/143-06-017.wotan-symbol.webp"
    },
+   "width": 850,
+   "height": 807,
    "title": "Wotan"
   },
   "favoredWeapons": "Spear",
@@ -5229,6 +5315,8 @@
     "type": "external",
     "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowCG24/170-16-005.zabriel-emblem.webp"
    },
+   "width": 850,
+   "height": 640,
    "credit": "Suzanne Helmigh"
   },
   "entries": [

@@ -509,7 +509,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Cooking_Fun.webp"
-      }
+      },
+      "width": 515,
+      "height": 1000
      },
      {
       "type": "quote",
@@ -577,7 +579,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Mushroom_Melange.webp"
-      }
+      },
+      "width": 1000,
+      "height": 1000
      }
     ]
    },
@@ -924,14 +928,18 @@
             "href": {
              "type": "external",
              "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Jello_Shot.webp"
-            }
+            },
+            "width": 1000,
+            "height": 1000
            },
            {
             "type": "image",
             "href": {
              "type": "external",
              "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Tongue_Twister_Tart.webp"
-            }
+            },
+            "width": 1000,
+            "height": 1000
            }
           ]
          },
@@ -1132,21 +1140,27 @@
             "href": {
              "type": "external",
              "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Magnetite_Curry.webp"
-            }
+            },
+            "width": 1000,
+            "height": 1000
            },
            {
             "type": "image",
             "href": {
              "type": "external",
              "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Dumpleyengs.webp"
-            }
+            },
+            "width": 1000,
+            "height": 1000
            },
            {
             "type": "image",
             "href": {
              "type": "external",
              "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Tar-rasque_Marrow_Broth.webp"
-            }
+            },
+            "width": 1000,
+            "height": 1000
            }
           ]
          }
@@ -1715,7 +1729,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Monster_Fruit_Bowl.webp"
-      }
+      },
+      "width": 826,
+      "height": 1000
      }
     ]
    },
@@ -1875,7 +1891,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Stirge_Still_Life.webp"
-      }
+      },
+      "width": 1263,
+      "height": 882
      }
     ]
    },
@@ -2205,7 +2223,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Bark.webp"
-      }
+      },
+      "width": 1107,
+      "height": 1000
      },
      {
       "type": "table",
@@ -2343,7 +2363,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Cockitrice_Still_Life.webp"
-      }
+      },
+      "width": 1296,
+      "height": 925
      }
     ]
    },
@@ -2387,7 +2409,9 @@
     "href": {
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Fishdragon.webp"
-    }
+    },
+    "width": 379,
+    "height": 1000
    },
    {
     "type": "entries",
@@ -2457,7 +2481,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Anvil.webp"
-      }
+      },
+      "width": 1222,
+      "height": 996
      },
      {
       "type": "entries",
@@ -2526,7 +2552,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Quiver.webp"
-          }
+          },
+          "width": 1235,
+          "height": 734
          }
         ]
        },
@@ -2814,7 +2842,9 @@
         "href": {
          "type": "external",
          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Leather_Hanger.webp"
-        }
+        },
+        "width": 1138,
+        "height": 919
        },
        {
         "type": "entries",
@@ -2825,21 +2855,27 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Manufacturing.webp"
-          }
+          },
+          "width": 2040,
+          "height": 623
          },
          {
           "type": "image",
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Enchanting.webp"
-          }
+          },
+          "width": 2045,
+          "height": 811
          },
          {
           "type": "image",
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Forging.webp"
-          }
+          },
+          "width": 1800,
+          "height": 1000
          }
         ]
        }
@@ -3050,7 +3086,9 @@
         "href": {
          "type": "external",
          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Hunter_Spear.webp"
-        }
+        },
+        "width": 224,
+        "height": 1000
        }
       ]
      },
@@ -3244,7 +3282,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Arrow.webp"
-          }
+          },
+          "width": 2604,
+          "height": 218
          },
          {
           "type": "table",
@@ -3360,7 +3400,9 @@
         "href": {
          "type": "external",
          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Coat.webp"
-        }
+        },
+        "width": 563,
+        "height": 1000
        }
       ]
      },
@@ -3392,7 +3434,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Magitech_Revolver.webp"
-          }
+          },
+          "width": 1808,
+          "height": 955
          }
         ]
        },
@@ -3413,7 +3457,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Nunchucks.webp"
-          }
+          },
+          "width": 673,
+          "height": 1000
          }
         ]
        },
@@ -3442,7 +3488,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Tetherhook.webp"
-          }
+          },
+          "width": 783,
+          "height": 1000
          }
         ]
        },
@@ -3463,7 +3511,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Twinblade.webp"
-          }
+          },
+          "width": 432,
+          "height": 1000
          }
         ]
        },
@@ -3484,7 +3534,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Crafting/Tommybow.webp"
-          }
+          },
+          "width": 1376,
+          "height": 817
          },
          {
           "type": "table",
@@ -11731,6 +11783,8 @@
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Harvesting/Humperdinks_Cocktail_Dolly.webp"
       },
+      "width": 1164,
+      "height": 988,
       "title": "Humperdink's Cocktail Dolly"
      }
     ]
@@ -11789,7 +11843,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Harvesting/Harvesting_Tools.webp"
-      }
+      },
+      "width": 696,
+      "height": 1000
      }
     ]
    },
@@ -12450,7 +12506,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Harvesting/Brain_in_Jar.webp"
-          }
+          },
+          "width": 619,
+          "height": 1000
          }
         ]
        },
@@ -12650,7 +12708,9 @@
           "href": {
            "type": "external",
            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Harvesting/Incense.webp"
-          }
+          },
+          "width": 333,
+          "height": 1000
          }
         ]
        }
@@ -12690,7 +12750,9 @@
       "href": {
        "type": "external",
        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Harvesting/Knife.webp"
-      }
+      },
+      "width": 1294,
+      "height": 694
      },
      {
       "type": "entries",
@@ -15350,6 +15412,8 @@
      "type": "external",
      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TalDoreiCampaignSettingReborn/book/Chapter3-Skyship.webp"
     },
+    "width": 640,
+    "height": 906,
     "altText": "A skyship, its white sails entirely unfurled, flies through a dusky, red sky. The ship emanates a glowing, blue arcane magic below it, keeping it aloft.",
     "credit": "{@link Svetoslav Petrov|https://artstation.com/svetoslavpetrov}"
    }

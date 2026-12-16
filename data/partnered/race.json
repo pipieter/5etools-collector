@@ -2019,7 +2019,9 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/cnidaran_0.webp"
-     }
+     },
+     "width": 670,
+     "height": 1280
     }
    ]
   }
@@ -2429,14 +2431,18 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/cyclopian_0.webp"
-     }
+     },
+     "width": 1050,
+     "height": 900
     },
     {
      "type": "image",
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/cyclopian_1.webp"
-     }
+     },
+     "width": 601,
+     "height": 730
     }
    ]
   }
@@ -6768,7 +6774,9 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/gobboc_0.webp"
-     }
+     },
+     "width": 1000,
+     "height": 800
     }
    ]
   }
@@ -6904,7 +6912,9 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/golynn_0.webp"
-     }
+     },
+     "width": 1100,
+     "height": 800
     }
    ]
   }
@@ -8661,7 +8671,9 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/lotol_0.webp"
-     }
+     },
+     "width": 700,
+     "height": 900
     }
    ]
   }
@@ -9962,14 +9974,18 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/mycelian_0.webp"
-     }
+     },
+     "width": 1000,
+     "height": 950
     },
     {
      "type": "image",
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/mycelian_1.webp"
-     }
+     },
+     "width": 700,
+     "height": 1570
     }
    ]
   }
@@ -10396,7 +10412,9 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/ombrask_0.webp"
-     }
+     },
+     "width": 520,
+     "height": 1300
     }
    ]
   }
@@ -10560,7 +10578,9 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/oozeskin_0.webp"
-     }
+     },
+     "width": 951,
+     "height": 1000
     }
    ]
   }
@@ -10691,6 +10711,8 @@
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/opteran_0.webp"
      },
+     "width": 975,
+     "height": 960,
      "credit": "Jesse Jackdaw Burns"
     },
     {
@@ -10698,7 +10720,9 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/opteran_1.webp"
-     }
+     },
+     "width": 1100,
+     "height": 581
     }
    ]
   }
@@ -11149,7 +11173,9 @@
      "href": {
       "type": "external",
       "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/HelianasGuidetoMonsterHunting/images/Races/rakin_0.webp"
-     }
+     },
+     "width": 1245,
+     "height": 690
     }
    ]
   }
