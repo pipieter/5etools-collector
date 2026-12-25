@@ -26,13 +26,6 @@
   "entries": [
    {
     "type": "entries",
-    "name": "Ability Score Increase",
-    "entries": [
-     "Increase your Strength or Dexterity by 1, to a maximum of 20."
-    ]
-   },
-   {
-    "type": "entries",
     "name": "Catch Jaws",
     "entries": [
      "If a creature hits you with an attack that uses its mouth (i.e. a bite or maw attack), you can use your {@variantrule Reaction|XPHB} to reduce any incoming damage by {@dice 1d10} + your level."
@@ -421,35 +414,28 @@
   "entries": [
    {
     "type": "entries",
-    "name": "Ability Score Increase",
-    "entries": [
-     "Increase your Intelligence, Wisdom, or Charisma by 1, to a maximum of 20."
-    ]
-   },
-   {
-    "type": "entries",
     "name": "Enchant",
     "entries": [
-     "As an {@variantrule Action|XPHB}, you can select an item you can see and touch, and enchant it. You may only have a single item enchanted at any given point, and when you use this {@variantrule Action|XPHB}, any previous enchants you have made end. The item gains one of the following enchantments based on its type:"
-    ]
-   },
-   {
-    "type": "list",
-    "items": [
+     "As an {@variantrule Action|XPHB}, you can select an item you can see and touch, and enchant it. You may only have a single item enchanted at any given point, and when you use this {@variantrule Action|XPHB}, any previous enchants you have made end. The item gains one of the following enchantments based on its type:",
      {
-      "type": "item",
-      "name": "Weapon",
-      "entry": "For the next minute that weapon deals {@damage 1d6} additional damage of any damage type that your spells can deal. At level 16, you may add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to this additional damage."
-     },
-     {
-      "type": "item",
-      "name": "Armour",
-      "entry": "For the next minute that armour provides the wearer with {@variantrule Resistance|XPHB} to one damage type that your spells can deal. At level 16, you may select two damage types that this armour provides {@variantrule Resistance|XPHB} to."
-     },
-     {
-      "type": "item",
-      "name": "Wondrous",
-      "entry": "For the next minute, that item provides the bearer {@variantrule Advantage|XPHB} on Saving Throws and checks to prevent or end a condition of your choice. At level 16, you may select two conditions that this item provides {@variantrule Advantage|XPHB} for."
+      "type": "list",
+      "items": [
+       {
+        "type": "item",
+        "name": "Weapon",
+        "entry": "For the next minute that weapon deals {@damage 1d6} additional damage of any damage type that your spells can deal. At level 16, you may add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to this additional damage."
+       },
+       {
+        "type": "item",
+        "name": "Armour",
+        "entry": "For the next minute that armour provides the wearer with {@variantrule Resistance|XPHB} to one damage type that your spells can deal. At level 16, you may select two damage types that this armour provides {@variantrule Resistance|XPHB} to."
+       },
+       {
+        "type": "item",
+        "name": "Wondrous",
+        "entry": "For the next minute, that item provides the bearer {@variantrule Advantage|XPHB} on Saving Throws and checks to prevent or end a condition of your choice. At level 16, you may select two conditions that this item provides {@variantrule Advantage|XPHB} for."
+       }
+      ]
      }
     ]
    }
@@ -835,13 +821,6 @@
    }
   ],
   "entries": [
-   {
-    "type": "entries",
-    "name": "Ability Score Increase",
-    "entries": [
-     "Increase your Intelligence by 1, to a maximum of 20."
-    ]
-   },
    {
     "type": "entries",
     "name": "Animal Behaviour Expert",
@@ -3727,13 +3706,6 @@
   "entries": [
    {
     "type": "entries",
-    "name": "Ability Score Increase",
-    "entries": [
-     "Increase your Strength or Constitution by 1, to a maximum of 20."
-    ]
-   },
-   {
-    "type": "entries",
     "name": "\"What a beauty!\"",
     "entries": [
      "You have {@variantrule Advantage|XPHB} on {@skill Animal Handling|XPHB} checks and Beasts that you attempt to {@variantrule Grappling|XPHB|Grapple} have {@variantrule Disadvantage|XPHB} on their saving throw to resist that Grapple."
@@ -5291,7 +5263,7 @@
     "type": "entries",
     "name": "Fading Target",
     "entries": [
-     "When an enemy misses you with an attack roll, you can take a {@variantrule Reaction|XPHB} to gain the {@condition Invisible|XPHB} condition until the start of your next turn or until immediately after you make an attack roll, deal damage, or cast a spell. Once you use this benefit, you can't do so again until you finish a {@variantrule Long Rest|XPHB}."
+     "When an enemy you can see misses you with an attack roll, you can take a {@variantrule Reaction|XPHB} to gain the {@condition Invisible|XPHB} condition until the start of your next turn. Once you use this benefit, you can't do so again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
     ]
    },
    {
@@ -5355,8 +5327,8 @@
     "type": "entries",
     "name": "Faerie Time Warp",
     "entries": [
-     "As a {@variantrule Bonus Action|XPHB}, choose up to three creatures you can see within 60 feet of yourself. Each target makes a Wisdom saving throw (DC 8 plus the ability modifier of the score increased by this feat and your {@variantrule Proficiency|XPHB|Proficiency Bonus}). On a failed save, the target's {@variantrule Speed|XPHB} is reduced by 10 feet, and it takes a -2 penalty to AC until the end of your next turn.",
-     "Once you use this benefit, you can't use it again until you finish a {@variantrule Long Rest|XPHB}."
+     "As a {@variantrule Bonus Action|XPHB}, choose one creature you can see within 60 feet of you. The target must succeed on a Wisdom saving throw (DC 8 plus the ability modifier of the score increased by this feat and your {@variantrule Proficiency|XPHB|Proficiency Bonus}) or have its {@variantrule Speed|XPHB} reduced by 10 feet and take a −2 penalty to AC until the start of your next turn.",
+     "You can use this benefit a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, regaining all expended uses when you finish a {@variantrule Long Rest|XPHB}."
     ]
    },
    {
@@ -8211,7 +8183,7 @@
     "type": "entries",
     "name": "Devil's Favor",
     "entries": [
-     "You can call on your infernal patron to aid you. When you make a {@variantrule D20 Test|XPHB}, you can add a +2 bonus to the roll. Once you use this benefit, you can't do so again until you finish a {@variantrule Long Rest|XPHB}."
+     "You can call on your infernal patron to aid you. When you make a {@variantrule D20 Test|XPHB}, you can add the modifier of the ability score increased by this feat to the roll. You can use this benefit a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, regaining all expended uses when you finish a {@variantrule Long Rest|XPHB}."
     ]
    },
    {
@@ -8250,7 +8222,7 @@
     }
    }
   ],
-  "senses": [
+  "bonusSenses": [
    {
     "darkvision": 30
    }
@@ -8268,7 +8240,7 @@
     "type": "entries",
     "name": "Infernal Sight",
     "entries": [
-     "You gain {@sense Darkvision|XPHB} with a range of 30 feet. This {@sense Darkvision|XPHB} is unimpeded by magical {@variantrule Darkness|XPHB}."
+     "You gain {@sense Darkvision|XPHB} with a range of 30 feet. If you already have {@sense Darkvision|XPHB}, add 30 feet to its range. Your {@sense Darkvision|XPHB} is unimpeded by magical {@variantrule Darkness|XPHB}."
     ]
    },
    {
@@ -9887,7 +9859,7 @@
    }
   ],
   "entries": [
-   "When you make a melee attack with a weapon or an {@variantrule Unarmed Strike|XPHB} against a creature, you gain a +1 bonus to the damage roll if at least one of your allies is within 5 feet of the creature and the ally doesn't have the {@condition Incapacitated|XPHB} condition. If at least one ally within 5 feet of the creature also has this feat and doesn't have the {@condition Incapacitated|XPHB} condition, this bonus increases to +2."
+   "When you damage a creature with a melee attack, add half your {@variantrule Proficiency|XPHB|Proficiency Bonus} to the damage if at least one of your allies within 5 feet of the target doesn't have the {@condition Incapacitated|XPHB} condition. If at least one such ally also has this feat, add your full {@variantrule Proficiency|XPHB|Proficiency Bonus} instead."
   ]
  },
  {
@@ -11045,7 +11017,7 @@
     "type": "entries",
     "name": "Shroud of Shadows",
     "entries": [
-     "You can take a {@variantrule Bonus Action|XPHB} to radiate a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} of {@variantrule Dim Light|XPHB} around you for 1 minute. It ends early if you dismiss it (no action required) or you have the {@condition Incapacitated|XPHB} condition. Once you use this benefit, you can't use it again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
+     "You can take a {@variantrule Bonus Action|XPHB} to radiate a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} of {@variantrule Dim Light|XPHB} around you for 1 minute. It ends early if you dismiss it (no action required) or you have the {@condition Incapacitated|XPHB} condition. You can use this feature a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, regaining all expended uses when you finish a {@variantrule Long Rest|XPHB}."
     ]
    }
   ]
@@ -11086,7 +11058,7 @@
     "type": "entries",
     "name": "Sorrowful Embrace",
     "entries": [
-     "At the start of its turn, a creature {@condition Grappled|XPHB} by you must succeed on a Wisdom saving throw (DC equals 8 plus the ability modifier of the score increased by this feat and your {@variantrule Proficiency|XPHB|Proficiency Bonus}) or take Psychic damage equal to {@dice 1d4} plus the ability modifier of the score increased by this feat."
+     "At the start of its turn, a creature {@condition Grappled|XPHB} by you must succeed on a Wisdom saving throw (DC equals 8 plus the ability modifier of the score increased by this feat and your {@variantrule Proficiency|XPHB|Proficiency Bonus}) or take Psychic damage equal to half your character level plus the ability modifier of the score increased by this feat."
     ]
    }
   ]
@@ -11134,7 +11106,7 @@
     "type": "entries",
     "name": "Create Shadow",
     "entries": [
-     "You always have the {@spell Darkness|XPHB} spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a {@variantrule Long Rest|XPHB}. You can also cast the spell using any spell slots you have of the appropriate level. The spell's spellcasting ability is the ability increased by this feat."
+     "You always have the {@spell Darkness|XPHB} spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a {@variantrule Long Rest|XPHB}. You can also cast the spell using any spell slots you have of the appropriate level. The spell's spellcasting ability is the ability increased by this feat. When you cast {@spell Darkness|XPHB}, you can choose a number of creatures you can see equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}. Until the spell ends, you and the chosen creatures can see normally through the magical {@variantrule Darkness|XPHB} it creates."
     ]
    },
    {
@@ -11438,7 +11410,7 @@
     "type": "entries",
     "name": "Fearless Leap",
     "entries": [
-     "When you make a {@variantrule Long Jump|XPHB}, moving at least 10 feet immediately before the jump, and land in a space within 5 feet of two or more enemies, attack rolls made against you have {@variantrule Disadvantage|XPHB} until the start of your next turn."
+     "When you make a {@variantrule Long Jump|XPHB} and land in a space within 5 feet of two or more enemies, attack rolls made against you have {@variantrule Disadvantage|XPHB} until the start of your next turn."
     ]
    }
   ]
@@ -12044,13 +12016,6 @@
    }
   ],
   "entries": [
-   {
-    "type": "entries",
-    "name": "Ability Score Increase",
-    "entries": [
-     "Increase your Wisdom by 1, to a maximum of 20."
-    ]
-   },
    {
     "type": "entries",
     "name": "Stone Whisper",
@@ -14120,13 +14085,6 @@
    "fire"
   ],
   "entries": [
-   {
-    "type": "entries",
-    "name": "Ability Score Increase",
-    "entries": [
-     "Increase your Intelligence or Constitution by 1, to a maximum of 20."
-    ]
-   },
    {
     "type": "entries",
     "name": "Heat Handler",

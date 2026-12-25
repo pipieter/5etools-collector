@@ -114129,7 +114129,7 @@
    {
     "name": "Greatclub",
     "entries": [
-     "{@atkr m} {@hit 11}, reach 10 ft. {@h}19 ({@damage 3d8 + 6}) Bludgeoning damage, and the target must succeed on a {@dc 19} Strength saving throw or have the {@condition Prone|XPHB} condition."
+     "{@atkr m} {@hit 11}, reach 10 ft. {@h}19 ({@damage 3d8 + 6}) Bludgeoning damage. A Large or smaller target has the {@condition Prone|XPHB} condition."
     ]
    },
    {
@@ -171646,7 +171646,7 @@
    {
     "name": "Magical Redirection",
     "entries": [
-     "{@actTrigger} A spell or other magical effect targets the bonded spellcaster while the bonded spellcaster is within 10 feet of the mageguard sphere. {@actResponse} The mageguard sphere becomes the target instead. If the redirected spell or magical effect used a spell slot, the mageguard sphere also regains 1 {@variantrule Hit Points|XPHB|Hit Point} per spell slot."
+     "{@actTrigger} A spell or other magical effect targets the bonded spellcaster while the bonded spellcaster is within 10 feet of the mageguard sphere. {@actResponse} The mageguard sphere becomes the target instead. If the redirected spell or magical effect used a spell slot, the mageguard sphere regains {@variantrule Hit Points|XPHB} equal to the level of that slot."
     ]
    }
   ],
@@ -289850,7 +289850,8 @@
    "formula": "22d8 + 44"
   },
   "speed": {
-   "walk": 30
+   "walk": 30,
+   "fly": 50
   },
   "initiative": {
    "proficiency": 1
