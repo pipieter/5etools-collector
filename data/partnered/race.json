@@ -935,7 +935,7 @@
     "type": "entries",
     "name": "Ram",
     "entries": [
-     "When you move 10 feet or more straight toward a creature and hit it with an {@variantrule Unarmed Strike|XPHB} as part of the {@action Attack|XPHB} action on your turn, you can use both the Damage and Shove options. You can only use this benefit once per turn."
+     "When you move at least 10 feet straight toward a creature and hit it on your turn with the Shove option of an {@variantrule Unarmed Strike|XPHB}, it has {@variantrule Disadvantage|XPHB} on the saving throw to resist the Shove."
     ]
    },
    {

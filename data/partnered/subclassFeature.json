@@ -12978,8 +12978,7 @@
   "header": 2,
   "entries": [
    "When you use {@classFeature Tactical Shift|Fighter|XPHB|5}, you can teleport to an unoccupied space you can see within 30 feet of yourself instead of moving.",
-   "Immediately after you reappear, you can briefly take on the appearance of creatures' fears, visible only to those creatures. Each creature of your choice within a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you makes a Wisdom saving throw (DC equals 8 plus your Wisdom modifier and your {@variantrule Proficiency|XPHB|Proficiency Bonus}). On a failed save, a target takes Psychic damage equal to a roll of your Despairing Strike die and has the {@condition Frightened|XPHB} condition until the end of your next turn. On a successful save, it takes half damage only.",
-   "Once you take on this appearance, you can't do so again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
+   "Immediately after you reappear, you can briefly take on the appearance of creatures' fears, visible only to those creatures. Each creature of your choice within a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you makes a Wisdom saving throw (DC equals 8 plus your Wisdom modifier and your {@variantrule Proficiency|XPHB|Proficiency Bonus}). On a failed save, a target takes Psychic damage equal to a roll of your Despairing Strike die and has the {@condition Frightened|XPHB} condition until the end of your next turn. On a successful save, it takes half damage only."
   ]
  },
  {
@@ -39971,7 +39970,7 @@
     "type": "entries",
     "name": "Biting Menace",
     "entries": [
-     "If the swarm is occupying another creature's space when the swarm ends its turn, that creature takes {@damage 1d10} Piercing damage."
+     "If the swarm is occupying another creature's space when the swarm ends its turn, that creature takes {@damage 1d10} Piercing damage. This effect deals no damage to your allies or other creatures you designate."
     ]
    },
    {

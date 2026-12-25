@@ -8096,7 +8096,7 @@
    "type": "emanation",
    "distance": {
     "type": "feet",
-    "amount": 20
+    "amount": 10
    }
   },
   "components": {
@@ -8114,7 +8114,7 @@
    }
   ],
   "entries": [
-   "A wave of cold fog radiates in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} from you for the duration of the spell. When you cast the spell, you can designate one or more creatures. You and creatures you designate can see normally within the {@variantrule Emanation [Area of Effect]|XPHB|Emanation}. The {@variantrule Emanation [Area of Effect]|XPHB|Emanation} is {@variantrule Heavily Obscured|XPHB} for all other creatures.",
+   "A wave of cold fog radiates in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} from you for the duration of the spell. When you cast the spell, you can designate one or more creatures. You and creatures you designate can see normally within the {@variantrule Emanation [Area of Effect]|XPHB|Emanation}. For all other creatures, the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} is {@variantrule Lightly Obscured|XPHB}, and they have {@variantrule Disadvantage|XPHB} on ranged attacks against targets within it.",
    "Additionally, all creatures within the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} have {@variantrule Resistance|XPHB} to Fire damage."
   ],
   "entriesHigherLevel": [
