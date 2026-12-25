@@ -2837,6 +2837,15 @@
     },
     "width": 1500,
     "height": 973
+   },
+   {
+    "type": "image",
+    "href": {
+     "type": "internal",
+     "path": "bestiary/PotA/Aerisi Kalinoth 2.webp"
+    },
+    "width": 608,
+    "height": 1000
    }
   ]
  },
@@ -27181,7 +27190,7 @@
     "name": "Imposing Devils",
     "page": 239,
     "entries": [
-     "As greater devils, paeliryons are particularly large, often weighing more than 4000 pounds. Like hags, their skin is covered in boils and warts of varying colors, and they have massive bellies and leathery wings. Despite their physical drawbacks, corruption devils are quite formidable in combat. Rather than fight themselves, however, they use followers and lesser devils as fodder."
+     "As greater devils, paeliryons are particularly large, often weighing more than 4,000 pounds. Like hags, their skin is covered in boils and warts of varying colors, and they have massive bellies and leathery wings. Despite their physical drawbacks, corruption devils are quite formidable in combat. Rather than fight themselves, however, they use followers and lesser devils as fodder."
     ]
    },
    {
@@ -52008,6 +52017,15 @@
     },
     "width": 1311,
     "height": 1700
+   },
+   {
+    "type": "image",
+    "href": {
+     "type": "internal",
+     "path": "bestiary/PotA/Gar Shatterkeel 2.webp"
+    },
+    "width": 564,
+    "height": 1000
    }
   ]
  },
@@ -67234,7 +67252,7 @@
     "type": "table",
     "caption": "Akroan Hoplite Unit Names",
     "colLabels": [
-     "D8",
+     "d8",
      "Name"
     ],
     "colStyles": [
@@ -67280,7 +67298,7 @@
     "type": "table",
     "caption": "Meletian Hoplite Unit Names",
     "colLabels": [
-     "D8",
+     "d8",
      "Name"
     ],
     "colStyles": [
@@ -82773,6 +82791,15 @@
     },
     "width": 1312,
     "height": 1700
+   },
+   {
+    "type": "image",
+    "href": {
+     "type": "internal",
+     "path": "bestiary/PotA/Marlos Urnrayle 2.webp"
+    },
+    "width": 795,
+    "height": 1000
    }
   ]
  },
@@ -130192,6 +130219,15 @@
     },
     "width": 1311,
     "height": 1700
+   },
+   {
+    "type": "image",
+    "href": {
+     "type": "internal",
+     "path": "bestiary/PotA/Vanifer 2.webp"
+    },
+    "width": 634,
+    "height": 1000
    }
   ]
  },
